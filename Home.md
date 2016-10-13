@@ -25,4 +25,4 @@ All the source files are licensed under the terms of the GNU General Public Lice
 TODO
 
 # Release plan
-TODO
+[Here](https://github.com/bkamins/SilverDecisions/wiki/Release-plan) if a development status of SilverDecisions.
