@@ -1,0 +1,28 @@
+# Welcome!
+
+SilverDecisions is a software for creating and analysing [decision trees](http://en.wikipedia.org/wiki/Decision_tree).
+
+You can run SilverDecisions by visiting its [website](http://silverdecisions.pl).
+
+If you have any comments or questions please write an e-mail to `silverdecisions [@] sgh.waw.pl`.
+
+The project is developed at [Decision Support and Analysis Division](http://kolegia.sgh.waw.pl/pl/kae/struktura/ie/struktura/zwiad/Strony/default.aspx), [Warsaw School of Economics](http://www.sgh.waw.pl/en/Pages/default.aspx).
+
+This is a rewrite in JavaScript of old SilverDecisions that was developed using Microsoft Silverlight and is currently not maintained. If you liked the Silverlight version you can run it [here](XXX) and its repository [here](https://bitbucket.org/bkamins/silverdecisions/).
+
+The current JavaScript version is developed as a part of [ROUTE-TO-PA Project](http://routetopa.eu/) that has received funding from the European Union’s Horizon 2020 research and innovation programme under grant agreement No 645860. Its aim is to allow a transparent communication between public administration and citizens regarding public data about decision making processes performed by public administration.
+
+All the source files are licensed under the terms of the GNU General Public License version 3.
+
+# Project team:
+* [Bogumił Kamiński](http://bogumilkaminski.pl) (project manager)
+* [Przemysław Szufel](http://akson.sgh.waw.pl/~pszufe/) (deputy project manager)
+* Michał Wasiluk (developer)
+* Marcin Czupryna (tester)
+* [Michał Jakubczyk](http://www.michaljakubczyk.pl/) (tester)
+
+# Documentation (pre alpha)
+TODO
+
+# Release plan
+TODO
