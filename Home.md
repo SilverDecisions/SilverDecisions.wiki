@@ -21,8 +21,8 @@ All the source files are licensed under the terms of the GNU General Public Lice
 * Marcin Czupryna (tester)
 * [Michał Jakubczyk](http://www.michaljakubczyk.pl/) (tester)
 
-# Documentation (pre alpha)
-TODO
+# Documentation
+If you are a user of SilverDecisions you can find documentation [here](https://github.com/bkamins/SilverDecisions/wiki/Documentation).
 
 # Release plan
-[Here](https://github.com/bkamins/SilverDecisions/wiki/Release-plan) if a development status of SilverDecisions.
+[Here](https://github.com/bkamins/SilverDecisions/wiki/Release-plan) is a development status of SilverDecisions.
