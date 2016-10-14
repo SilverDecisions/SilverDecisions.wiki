@@ -1,7 +1,7 @@
 This page is used to maintain requirements for functionalities of SilverDecisions.
 
 # First public release
-- [ ] Application must run in major web browsers (Chrome, Firefox, Internet Explorer)
+- [ ] Application must run in major web browsers; tested: Chrome, Firefox, Edge; should work: Safari; it is not guaranteed that all visual elements will work properly on Internet Explorer
 - [x] Data model in JSON
 - Actions available in GUI
     * change metadata
