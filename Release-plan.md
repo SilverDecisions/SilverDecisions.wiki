@@ -2,9 +2,12 @@ This page is used to maintain requirements for functionalities of SilverDecision
 
 # First public release
 - [ ] Application must run in major web browsers (Chrome, Firefox, Internet Explorer)
-- [ ] Data model (preferably JSON or exportable to JSON) separated from visualization engine
+- [x] Data model in JSON
 - Actions available in GUI
-    * [ ] change metadata (graphical and computational, eg. which objective function should be used for selection of the best path in a tree - payoffs for all algorithms should be internally computed but only one should be shown corresponding to the metadata; how numbers should be presented - precision, currency etc.)
+    * change metadata
+        - [ ] which objective function should be used for selection of the best path in a tree - payoffs for all algorithms should be internally computed but only one should be shown corresponding to the metadata
+        - [x] number precision
+        - [x] currency
     * [x] undo/redo
     * [x] auto layout
     * [x] manual layout (moving a node moves also subtree)
