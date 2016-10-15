@@ -64,6 +64,7 @@ This page is used to maintain requirements for functionalities of SilverDecision
 - in the future is is possible that numerical values will be stored as variables set in metadata (eg. in some edge we set a payoff "p", which is a symbol defined in a symbol list in tree metadata); this might be used as an option in GUI to e.g. find "p" that has some property
 - in the future apart from the tree payoffs additional visualizations might be done (eg. some plots of sensitivity analysis) or even some automatic transformations of the tree (e.g. inversion of the tree using Bayes rule)
 - add support for tablet/mobile
+- allow adding "floating text fields" to canvas (e.g. diagram caption)
 
 # Development requirements
 - code should be reasonably documented
