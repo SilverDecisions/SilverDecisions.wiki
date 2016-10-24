@@ -16,7 +16,7 @@ All the source files are licensed under the terms of the GNU General Public Lice
 
 # Project team:
 * [Bogumił Kamiński](http://bogumilkaminski.pl) (project manager)
-* [Przemysław Szufel](http://akson.sgh.waw.pl/~pszufe/) (deputy project manager)
+* [Przemysław Szufel](https://szufel.pl/) (deputy project manager)
 * Michał Wasiluk (developer)
 * Marcin Czupryna (tester)
 * [Michał Jakubczyk](http://www.michaljakubczyk.pl/) (tester)
