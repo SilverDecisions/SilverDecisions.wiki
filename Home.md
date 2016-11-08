@@ -26,3 +26,7 @@ If you are a user of SilverDecisions you can find documentation [here](https://g
 
 # Release plan
 [Here](https://github.com/bkamins/SilverDecisions/wiki/Release-plan) is a development status of SilverDecisions.
+
+
+# Developer's guide
+[Here](https://github.com/bkamins/SilverDecisions/wiki/Developer's-guide) is a guide for SilverDecisions developers.
