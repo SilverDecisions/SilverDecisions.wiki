@@ -14,6 +14,8 @@ Technologies for Public Administrations
 - terminal node
 
 # Apllication requirements
+
+# Application settings
 - supported perating systems
 - supported browser types (see issues)
 
