@@ -23,16 +23,16 @@ Simply go to the web site...
 
 
 # Mouse actions:
-left mouse button: node selection
-right mouse button: context menu (adding/manipulating nodes)
-left mouse dbclick on a node: select a subtree
+- left mouse button: node selection
+- right mouse button: context menu (adding/manipulating nodes)
+- left mouse dbclick on a node: select a subtree
 
 # Keyboard shortcuts
-Del: delete selected nodes
-Ctrl-C/X: copy/cut selected nodes
-Ctrl-V: paste copied nodes as a subtree of a selected node
-Ctrl-Y/Z: undo/redo
-Ctrl-Alt-D/C/T: add new Decision/Chance/Terminal subnode of a selected node
+- Del: delete selected nodes
+- Ctrl-C/X: copy/cut selected nodes
+- Ctrl-V: paste copied nodes as a subtree of a selected node
+- Ctrl-Y/Z: undo/redo
+- Ctrl-Alt-D/C/T: add new Decision/Chance/Terminal subnode of a selected node
 
 # Exporting decision tree (file, image)
 
