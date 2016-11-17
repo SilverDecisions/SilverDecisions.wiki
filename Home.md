@@ -24,9 +24,5 @@ All the source files are licensed under the terms of the GNU General Public Lice
 # Documentation
 If you are a user of SilverDecisions you can find documentation [here](https://github.com/bkamins/SilverDecisions/wiki/Documentation).
 
-# Release plan
-[Here](https://github.com/bkamins/SilverDecisions/wiki/Release-plan) is a development status of SilverDecisions.
-
-
 # Developer's guide
 [Here](https://github.com/bkamins/SilverDecisions/wiki/Developer's-guide) is a guide for SilverDecisions developers.
