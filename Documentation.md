@@ -17,7 +17,7 @@ todo: <definition, how ther are used etc>
 
 # Starting the application
 
-Simply go to the web site...
+Simply go to the web site http://silverdecisions.pl/SilverDecisions.html
 
 # Creating a decision tree
 
