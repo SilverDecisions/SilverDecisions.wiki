@@ -9,7 +9,9 @@ Technologies for Public Administrations
 </kbd>
 
 # Decision trees
-todo: <definition, how ther are used etc>
+- decision node
+- chance 
+- terminal node
 
 # Apllication requirements
 - supported perating systems
