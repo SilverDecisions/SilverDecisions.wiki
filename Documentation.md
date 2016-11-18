@@ -3,8 +3,6 @@ Sequentiality and uncertainty are inherent in practical decision making. The for
 
 A simple decision tree created with SilverDecisions is presented below (SilverDecisions file containing this tree is located [here](https://github.com/bkamins/SilverDecisions/wiki/decisiontree@2016.11.18_23.38.14.json)).
 
-![A simple decision tree](https://github.com/bkamins/SilverDecisions/wiki/decisiontree@2016.11.18_23.38.09.png)
-
 ... we are working on this guide ...
 
 # How to start using SilverDecisions?
