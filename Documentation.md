@@ -1,58 +1,64 @@
-# Decision trees
+# What is a decision tree?
+Sequentiality and uncertainty are inherent in practical decision making. The former means that decision makers have to consider multi-staged strategies, encompassing several actions following one another, rather than only a single action. The latter, that a decision makers's payoffs depend not only on actions but also on exogenous events (states of the world), which may often be perceived as random. The actions and reactions are usually intertwined, further complicating the picture. Decision trees are used as a model that helps to discover, understand, and communicate the structure of such decision problems.
 
-Decision tree is a type of decision support model that uses a tree-shaped graph of decisions and their consequences. It is structured as a schematic, directed diagram within which one may investigate the sequence of actions/reactions in the decision problem and possible outcomes of choosing different options.
+... we are working on this guide ...
 
-## Structure
+# How to start using SilverDecisions?
 
-Decision trees are produced by algorithms that identify various ways of splitting the data set into two or more homogeneous segments based on most significant differentiator in input variables. These segments form an inverted decision tree that illustrates every possible outcome of a decision. At the top of the tree there is a **root node** which represents entire data set. The root node gets divided into two or more sub-nodes in a process called **splitting**. Sub-nodes that splits into further sub-nodes are called **decision nodes**. **Terminal nodes** or **leaves** represents the nodes that do not split. Finally, **prunning** is a process of reducing the size of a tree by removing its sub-nodes. Each *decision node* represents the test on an attribute, each *branch* represents the the outcome of the test and each terminal node represents a decision. The paths from root to leaf represent **decision rules**.
+The application runs in the browser. Simply go to SilverDecisions site http://silverdecisions.pl/SilverDecisions.html and run it.
 
-Decision trees can be applied for both regression and classification problems. Decision trees with categorical target variable are called **classification trees** and those with continuous dependent variable are called **regression trees**.
+The software was tested under Windows, Linux and OS X and should work on them. The default browser we develop for is Chrome, however it should also work under other major browsers (Firefox, Safari, Opera, IE, Edge). If you find a bug under your browser please file an [issue](https://github.com/bkamins/SilverDecisions/issues). Currently there are known problems with several functionalities on IE and Edge and we are working on them.
 
-## Decision tree algorithm
-- stopping rule
-- evaluation
-- constraints on tree size
-- tree pruning
+# Creating your first decision tree
+... we are working on this guide ...
 
-## Advantages & disadvantages
-### Advantages
-- Decision trees are easy to understand and interpret. Their graphical representation is very intuitive and simple to explain.
-- They are not influenced by outliers and missing values to a fair degree. They requires less data preparation compared to some other modeling techniques. 
-- Decision trees are considered to be a non-parametric method, which means that they have no assumptions about the space distribution and the classifier structure.
-- Nonlinear relationships between parameters do not affect tree performance
-- They can be combined with other decision techniques.
-
-### Disadvantages
-- *Over-fitting* -  learning algorithm tend to create over-complex trees that do not generalize the data well
-- *Instability* - even a small change in input data can cause large changes in the tree   
-
-
-# Apllication requirements
-
-# Application settings
-- supported operating systems
-- supported browser types (see issues)
-
-# Starting the application
-
-Simply go to the web site http://silverdecisions.pl/SilverDecisions.html
-
-# Creating a decision tree
-
-
-# Mouse actions:
+# Basic actions supported by SilverDecisions
+## Mouse actions:
 - left mouse button: node selection
 - right mouse button: context menu (adding/manipulating nodes)
-- left mouse dbclick on a node: select a subtree
+- left mouse double click on a node: select a subtree
 
-# Keyboard shortcuts
+## Keyboard shortcuts
 - Del: delete selected nodes
 - Ctrl-C/X: copy/cut selected nodes
 - Ctrl-V: paste copied nodes as a subtree of a selected node
 - Ctrl-Y/Z: undo/redo
 - Ctrl-Alt-D/C/T: add new Decision/Chance/Terminal subnode of a selected node
 
-# Exporting decision tree (file, image)
+# Actions in right pane
 
+## Layout
+... we are working on this guide ...
 
+## Details
+... we are working on this guide ...
 
+## Decision/Chance/Terminal Node
+Is shown only if node is selected
+
+... we are working on this guide ...
+
+## Edge
+Is shown only if edge is selected
+
+... we are working on this guide ...
+
+# Toolbar actions
+- New diagram: clears canvas and starts an empty new diagram
+- Open existing diagram: loads existing diagram from disk
+- Save current diagram: saves current diagram to disk
+- PNG: saves current diagram in PNG format
+- SVG: saves current diagram in SVG format
+- MANUAL: allow manual positioning of nodes of the tree
+- TREE: default, automatic layout of nodes of the tree aligned to the left
+- CLUSTER: automatic layout of nodes of the tree aligned to the right
+- Undo: undo last action
+- Redo: redo action that was undone
+- Settings: open diagram settings dialog box
+- About: open dialog box containing concise information about SilverDecisions 
+
+## Important note about saving files
+Saving diagram, export to PNG/SVG use default browser settings for saving files. The default saved file name format is `decisiontree@YYYY.MM.DD_HH.MM.SS.[JSON|PNG|SVG]`. If you want to change this name (_save as_ action) you have to adjust settings of your browser (e.g. in Chrome this is enabled in Settings/Advanced settings/Downloads section).
+
+# Settings
+... we are working on detailed options guide ...
