@@ -1,6 +1,6 @@
 # Decision trees
 
-Decision tree is a type of supervised learning model that uses a tree-shaped graph of decisions and their consequences. It is structured as a schematic, directed diagram within which one may investigate the sequence of actions/reactions in the decision problem and possible outcomes of choosing different options.
+Decision tree is a type of decision support model that uses a tree-shaped graph of decisions and their consequences. It is structured as a schematic, directed diagram within which one may investigate the sequence of actions/reactions in the decision problem and possible outcomes of choosing different options.
 
 ## Structure
 
