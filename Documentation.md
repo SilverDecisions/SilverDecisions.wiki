@@ -1,18 +1,19 @@
 # What is a decision tree?
+
 Sequentiality and uncertainty are inherent in practical decision making. The former means that decision makers have to consider multi-staged strategies, encompassing several actions following one another, rather than only a single action. The latter, that a decision makers's payoffs depend not only on actions but also on exogenous events (states of the world), which may often be perceived as random. The actions and reactions are usually intertwined, further complicating the picture. Decision trees are used as a model that helps to discover, understand, and communicate the structure of such decision problems.
 
 A simple decision tree created with SilverDecisions is presented below (SilverDecisions file containing this tree is located [here](https://github.com/bkamins/SilverDecisions/wiki/decisiontree@2016.11.18_23.38.14.json)).
 
 ![A simple decision tree](https://github.com/bkamins/SilverDecisions/wiki/decisiontree@2016.11.18_23.51.49.png)
    
-Decision tree model describes and visualizes *a sequential decision problems under uncertainty* in a tree-like diagram. This means that decision trees may be used in problems within which:
+Decision tree model describes and visualizes *a sequential decision problems under uncertainty* in a tree-like diagram. This means that decision trees may be usefull in such problems:
 - the decision maker takes several actions following one another,
 - the states of the world may differ based on the decisions that have already been made,
 - some decisions may result in more accurate probability estimates.
 
-The tree-like diagram presents the decisions to be made, exogenous events that may happen, and the outcomes associated with combinations of those decisions and events. There are two parameters that must be determined: **the probabilities of events** and **the values**. The former represents the probability that the specified state of world happens. As the possible states of world within one reaction are in fact competing events, the sum of their probabilities must be equal to 1. Then, *the values* stand for payoffs as the consequence of a decision or a state of world. It might be either profit or loss. Decision tree model includes one more concept: **expected value** (or expected utility). It is calculated as the probability-weighted average of the values for competing decision and event sets. Expected value indicates how much one may earn or loose by making optimal decisions (this means such decisions that maximize gains and minimize losses). Finally, *outcome associated with decisions and events* represents the total consequence of a set of decisions and events. It might be interpreted as a decision maker's payoff. A main goal of decision tree model is to determine the best possible decision, which represents the highest payoff or the slightest loss. 
+The tree-like diagram presents the decisions to be made, exogenous events that may happen, and the outcomes associated with combinations of those decisions and events. There are two parameters that must be determined: **the probabilities of events** and **the values**. The former represents the probability that the specified state of world happens. As the possible states of world within one reaction are in fact competing events, the sum of their probabilities must be equal to 1. Then, *the values* stand for payoffs as the consequence of a decision or a state of world. It might be either profit or loss. Decision tree model includes one more concept: **expected value** (or expected utility). It is calculated as the probability-weighted average of the values for competing decision-and-event sets. Expected value indicates how much one may earn or loose by making optimal decisions (this means such decisions that maximize gains and minimize losses). Finally, *outcome associated with decisions and events* represents the total consequence of a set of decisions-and-events. It might be interpreted as a decision maker's payoff. 
 
-
+Decision trees with their highly effective structure are excellent tools for decision analysis problems. They enable investigating the possible decision outcomes and they help to choose between several courses of action. A main goal of decision tree model is to determine the best possible decision, which represents the highest payoff or the slightest loss. 
 
 ## Decision tree structure
 Decision tree is constructed using a directed graph from left to right with set of nodes that split into three disjoint sets: 
@@ -20,7 +21,7 @@ Decision tree is constructed using a directed graph from left to right with set 
 - **chance nodes** - represented as circles,
 - **terminal nodes** - represented as triangles. 
 
-The leftmost node is called **root node** and it is the first decision note (first red square from the left - see *A simple investment decision model* above). In decision nodes it is the decision maker who makes the choice, that is selects exactly one of the branches emanating from this decision node. Those **branches** represent the set of available decision alternatives. In a chance node (yellow circles - see *A simple investment decision model* above) one of the edges stemming from it - a reaction - is selected randomly with a given probability of event. Terminal nodes (blue triangles on *A simple investment decision model* above) represent the outcome of a sequence of actions/reactions from root node to that particular terminal node. Terminal node is the endpoint: no decisions can be made an no events may occur afterwards.
+The leftmost node is called **root node** and it is the first decision note (first red square from the left - see *A simple investment decision model* above). In *decision nodes* it is the decision maker who makes the choice, that is selects exactly one of the branches emanating from this decision node. Those **branches** represent the set of available decision alternatives. In a *chance node* (yellow circles - see *A simple investment decision model* above) one of the edges stemming from it - a reaction - is selected randomly with a given probability of event. *Terminal nodes* (blue triangles on *A simple investment decision model* above) represent the outcome of a sequence of actions/reactions from root node to that particular terminal node. Terminal node is the endpoint: no decisions can be made an no events may occur afterwards.
 
 ... we are working on this guide ...   
 
@@ -51,7 +52,7 @@ The software was tested under Windows, Linux and OS X and should work on them. T
 - Ctrl-Y/Z: undo/redo
 - Ctrl-Alt-D/C/T: add new Decision/Chance/Terminal subnode of a selected node
 
-# Actions in right pane
+# Actions in right panel
 
 ## Layout
 ... we are working on this guide ...
@@ -88,3 +89,4 @@ Saving diagram, export to PNG/SVG use default browser settings for saving files.
 
 # Settings
 ... we are working on detailed options guide ...
+
