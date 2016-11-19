@@ -56,7 +56,7 @@ Terminal nodes are annotated in a bit different way. To their right we get two v
 
 Finally we have the values on the edges. They represent thespectively the payoff of selecting the given edge and the probability that the edge will be selected from its parent node. In chance nodes this value can be edited. In decision nodes this value is a result of optimization.
 
-*Notice* If there are several branches coming out of a decision node that are equally good (have the same expected value) _all of them_ will be highlighted as optimal and _all of the edges_ coming out from this decision node will have probability set to 1.00.
+**Notice**: If there are several branches coming out of a decision node that are equally good (have the same expected value) _all of them_ will be highlighted in green by default as optimal and _all of the edges_ coming out from this decision node that are on optimal path will have their probability set to 1.00.
 
 # Basic actions supported by SilverDecisions
 ## Mouse actions:
