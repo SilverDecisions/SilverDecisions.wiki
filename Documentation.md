@@ -41,12 +41,15 @@ In SilverDecisions application the probabilities of events and the values associ
 
 Note, that each edge is combined with two nodes: the one on the left, from which the edge comes out is called **parent node** and the second one on the right is called **child node**. **Subtree** is an another term associated with decision trees - it represents that part of the tree which starts in any child node and alltogether with its descendants it forms a subtree. For instance, the subtree staring in the root node is the entire tree.
 
+[Back to top](https://github.com/bkamins/SilverDecisions/wiki/Documentation#table-of-contents)
 
 # Getting started
 
 The application runs in the browser. Simply go to SilverDecisions site http://www.silverdecisions.pl/SilverDecisions.html to run it.
 
 The software was tested under Windows, Linux and OS X and should work on them. The default browser we develop for is Chrome, however it should also work under other major browsers (Firefox, Safari, Opera, IE, Edge). If you find a bug under your browser please file an [issue](https://github.com/bkamins/SilverDecisions/issues). Currently there are known problems with several functionalities on IE and Edge and we are working on them.
+
+[Back to top](https://github.com/bkamins/SilverDecisions/wiki/Documentation#table-of-contents)
 
 # Creating your first decision tree
 
@@ -78,7 +81,6 @@ Finally we have the values on the edges. They represent respectively the payoff 
 
 **Notice**: If there are several branches coming out of a decision node that are equally good (have the same expected value) _all of them_ will be highlighted in green by default as optimal and _all of the edges_ coming out from this decision node that are on optimal path will have their probability set to 1.00.
 
-
 ## How to change the layout of the tree?
 Once you have built the tree and you know how to read it, it is time to learn some layout options.
 Look at the toolbar. There are three layout options on the right: `manual`, `tree` (default) and `cluster`. Click on the first one. Now, you are allowed to manually place the nodes. Just left-click on any node and hold the button: now you can move this node. Then, let us try to change the position of the whole tree. Place the mouse cursor somewhere on the canvas, click and hold down the left button of the mouse and select and entire tree. When entire graph is selected the colors of its nodes get darker. Now just left-click on any node, hold the button and move the tree. Note that you are allowed to position the nodes and the tree only if `MANUAL` layout is selected. `TREE` and `CLUSTER` are automatic layouts of nodes of the tree aligned respectively to the left or to the right. By changing the layout again to `TREE` or`CLUSTER` your decision tree will be automatically aligned again.
@@ -92,6 +94,7 @@ Some advanced layout options may be found in `SETTINGS` panel in toolbar.
 - In `Edge` section analogous changes can be made.
 - Finally, the `Diagram title` includes the font, margin and subtitle options.
 
+[Back to top](https://github.com/bkamins/SilverDecisions/wiki/Documentation#table-of-contents)
 
 # Basic actions supported by SilverDecisions
 ## Mouse actions:
@@ -105,6 +108,8 @@ Some advanced layout options may be found in `SETTINGS` panel in toolbar.
 - Ctrl-V: paste copied nodes as a subtree of a selected node
 - Ctrl-Y/Z: undo/redo
 - Ctrl-Alt-D/C/T: add new Decision/Chance/Terminal subnode of a selected node
+
+[Back to top](https://github.com/bkamins/SilverDecisions/wiki/Documentation#table-of-contents)
 
 # Actions in left panel
 
@@ -140,6 +145,8 @@ Is shown only if edge is selected
 - Payoff: type the value of specified action/reaction
 - Probability: type the probability of specified reaction *(is shown only for chance nodes)*
 
+[Back to top](https://github.com/bkamins/SilverDecisions/wiki/Documentation#table-of-contents)
+
 # Toolbar actions
 - New diagram: clears canvas and starts an empty new diagram
 - Open existing diagram: loads existing diagram from disk
@@ -156,6 +163,8 @@ Is shown only if edge is selected
 
 ## Important note about saving files
 Saving diagram, export to PNG/SVG use default browser settings for saving files. The default saved file name format is `decisiontree@YYYY.MM.DD_HH.MM.SS.[JSON|PNG|SVG]`. If you want to change this name (_save as_ action) you have to adjust settings of your browser (e.g. in Chrome this is enabled in Settings/Advanced settings/Downloads section).
+
+[Back to top](https://github.com/bkamins/SilverDecisions/wiki/Documentation#table-of-contents)
 
 # Settings
 - General
@@ -239,6 +248,10 @@ Saving diagram, export to PNG/SVG use default browser settings for saving files.
 
 ... we are working on detailed options guide ...
 
+[Back to top](https://github.com/bkamins/SilverDecisions/wiki/Documentation#table-of-contents)
+
 # Tips and tricks
 
 ... we are working on detailed list of tips and tricks ...
+
+[Back to top](https://github.com/bkamins/SilverDecisions/wiki/Documentation#table-of-contents)
