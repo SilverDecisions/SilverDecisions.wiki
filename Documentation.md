@@ -25,6 +25,10 @@ The leftmost node is called **root node** and it is the first decision note (fir
 
 In SilverDecisions application the probabilities of events and the values associated with those events or decisions are defined in edges. Expected values calculated for every set of decisions-and-events are displayed in each decision/chance node, while terminal nodes show the outcomes and the probabilities that one end up in a specified terminal node. 
 
+Note, that each edge is combined with two nodes: the one on the left, from which the edge comes out is called **parent node**. The second one on the right is called **child node**.
+
+
+
 # How to start using SilverDecisions?
 
 The application runs in the browser. Simply go to SilverDecisions site http://silverdecisions.pl/SilverDecisions.html and run it.
