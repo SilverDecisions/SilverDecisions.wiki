@@ -33,7 +33,7 @@ Note, that each edge is combined with two nodes: the one on the left, from which
 
 # How to start using SilverDecisions?
 
-The application runs in the browser. Simply go to SilverDecisions site http://www.silverdecisions.pl/SilverDecisions.html and run it.
+The application runs in the browser. Simply go to SilverDecisions site http://www.silverdecisions.pl/SilverDecisions.html to run it.
 
 The software was tested under Windows, Linux and OS X and should work on them. The default browser we develop for is Chrome, however it should also work under other major browsers (Firefox, Safari, Opera, IE, Edge). If you find a bug under your browser please file an [issue](https://github.com/bkamins/SilverDecisions/issues). Currently there are known problems with several functionalities on IE and Edge and we are working on them.
 
