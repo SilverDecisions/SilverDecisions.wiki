@@ -21,9 +21,8 @@ Decision tree is constructed using a directed graph from left to right with set 
 - **chance nodes** - represented as circles,
 - **terminal nodes** - represented as triangles. 
 
-The leftmost node is called **root node** and it is the first decision note (first red square from the left - see *A simple investment decision model* above). In *decision nodes* it is the decision maker who makes the choice, that is selects exactly one of the branches emanating from this decision node. Those **branches** represent the set of available decision alternatives. In a *chance node* (yellow circles - see *A simple investment decision model* above) one of the edges stemming from it - a reaction - is selected randomly with a given probability of event. *Terminal nodes* (blue triangles on *A simple investment decision model* above) represent the outcome of a sequence of actions/reactions from root node to that particular terminal node. Terminal node is the endpoint: no decisions can be made an no events may occur afterwards.
+The leftmost node is called **root node** and it is the first decision note (first red square from the left - see *A simple investment decision model* above). In *decision nodes* it is the decision maker who makes the choice, that is selects exactly one of the branches emanating from this decision node. Those **branches** represent the set of available decision alternatives (actions). In a *chance node* (yellow circles - see *A simple investment decision model* above) one of the edges stemming from it - a reaction - is selected randomly with a given probability of event. *Terminal nodes* (blue triangles on *A simple investment decision model* above) represent the outcome of a sequence of actions/reactions from root node to that particular terminal node. Terminal node is the endpoint: no decisions can be made an no events may occur afterwards.
 
-... we are working on this guide ...   
 
 # How to start using SilverDecisions?
 
@@ -52,23 +51,39 @@ The software was tested under Windows, Linux and OS X and should work on them. T
 - Ctrl-Y/Z: undo/redo
 - Ctrl-Alt-D/C/T: add new Decision/Chance/Terminal subnode of a selected node
 
-# Actions in right panel
+# Actions in left panel
 
 ## Layout
-... we are working on this guide ...
+- Horizontal margin: set horizontal margin of the diagram
+- Vertical margin: set vertical margin of the diagram
+- Node size: set the size of all the nodes
+- Edge slant (max): set the maximum edges' slant
+- Width: weight of the tree
+- Height: height of the tree
 
 ## Details
-... we are working on this guide ...
+- Title: type the title for the diagram
+- Description: type the description for the diagram - it is displayed right under the title in a smaller font size
 
 ## Decision/Chance/Terminal Node
 Is shown only if node is selected
 
-... we are working on this guide ...
+### Decision Node
+- Label: type the *decision name*
+- Labels and payoffs of specified edges *(is shown only if some edges emanate from the decision node)*
+
+### Chance Node
+- Label: type the *event name*
+- Connections: Labels, payoffs and probabilities of specified edges *(is shown only if some edges emanate from the chance node)*
+
+### Terminal Node
+- Label: type the *endpoint name*
 
 ## Edge
 Is shown only if edge is selected
-
-... we are working on this guide ...
+- Label: type *action name* or *reaction name*   
+- Payoff: type the value of specified action/reaction
+- Probability: type the probability of specified reaction *(is shown only for chance nodes)*
 
 # Toolbar actions
 - New diagram: clears canvas and starts an empty new diagram
