@@ -4,8 +4,6 @@ Users are welcome to submit proposals to publish their trees here. If you would 
 ## Examples of decision trees
 
 ### Investment in stock decision model
-Author: [Bogumił Kamiński](http://bogumilkaminski.pl/)
-
-Publising date: 2016/11/12
-
-Decision tree JSON file: [download](https://github.com/bkamins/SilverDecisions/wiki/examples/decisiontree@2016.11.19_13.04.34.json)
+Author: [Bogumił Kamiński](http://bogumilkaminski.pl/),
+publising date: 2016/11/12,
+decision tree JSON file: [download](https://github.com/bkamins/SilverDecisions/wiki/examples/decisiontree@2016.11.19_13.04.34.json)
