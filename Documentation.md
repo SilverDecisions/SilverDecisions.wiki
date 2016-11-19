@@ -44,10 +44,19 @@ Here we describe basic steps that lead to creation of the _A Simple Investmen De
 7. Now that you know how to add and edit the nodes of the tree the last thing to learn how to edit the edges of the decision tree. There are two ways to do it. Observe that now the decision node is still selected. Therefore in left panel you can notice that you have a list of all edges coming out of it. You can edit their payoffs and labels. The other way to edit edge properties is to simply left-click on the edge you want to edit. It then becomes highlighted and in left panel a *Edge* dialog appears that allows to edit the properties of this edge.
 8. Now you can finish creating the tree presented in this guide by adding the remaining terminal nodes and assigning proper values to the payoffs and probabilities of the edges.
 
-This is all you have to know to start using SilverDecisions. You can learn all the advanced options of SilverDecisions by reading the descriptions below (there are a lot of options that speed up editing of the tree: copy/paste functionality, keyboard shortcuts, undo/redo, changing the look-and-feel of the tree, saving it as a JSON file or image etc.).
+This is all you have to know to start using SilverDecisions. You can learn all the advanced options of SilverDecisions by reading the descriptions below (there are a lot of options that speed up editing of the tree: copy/paste functionality, keyboard shortcuts, undo/redo, changing the look-and-feel of the tree, saving it as a JSON file or image, changing the layout of the tree etc.).
 
 ## How to read the output of the optimization of the tree
-... we are working on this guide ...
+Currently SilverDecisions supports only maximization of expected value of decisions.
+When you look at the tree, if it is proper, the optimal path in the tree is highlighted in green by default. In our example above it is the upper branch.
+
+Under the decision and chance nodes of the tree the presented number is the expected value of the payoff in this node collected from their subtree assuming the optimal decision is taken. For instance in the leftmost decision node we have $25, which means that under the optimal decision we can expect to get this value in our problem. Similarly value of $90 under lower chance node means that the expected payoff from the subtree starting in this node is 90.
+
+Terminal nodes are annotated in a bit different way. To their right we get two values the higher is an aggregate payoff in the tree starting from the root that would be collected if we ended up in a given node (e.g. $200 in the third node from the top on our example tree). The lower value is the probability that we will actually end up in this terminal node. It is 0.00 in the third node from the top as it is not on the optimal path (it will be never selected because the upper branch of the tree is optimal). On the other hand the probabilities in upper two terminal nodes are positive as they can be selected.
+
+Finally we have the values on the edges. They represent thespectively the payoff of selecting the given edge and the probability that the edge will be selected from its parent node. In chance nodes this value can be edited. In decision nodes this value is a result of optimization.
+
+*Notice* If there are several branches coming out of a decision node that are equally good (have the same expected value) _all of them_ will be highlighted as optimal and _all of the edges_ coming out from this decision node will have probability set to 1.00.
 
 # Basic actions supported by SilverDecisions
 ## Mouse actions:
