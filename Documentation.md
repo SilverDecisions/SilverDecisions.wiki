@@ -6,14 +6,18 @@ A simple decision tree created with SilverDecisions is presented below (SilverDe
 ![A simple decision tree](https://github.com/bkamins/SilverDecisions/wiki/decisiontree@2016.11.18_23.51.49.png)
    
 Decision tree model describes and visualizes *a sequential decision problems under uncertainty* in a tree-like diagram. This means that decision trees may be used in problems within which:
-- the decision maker takes several actions following one another
-- the states of the world may differ based on the decisions that have already been made
-- some decisions may result in more accurate probability estimates
+- the decision maker takes several actions following one another,
+- the states of the world may differ based on the decisions that have already been made,
+- some decisions may result in more accurate probability estimates.
 
 The tree-like diagram presents the decisions to be made, exogenous events that may happen, and the outcomes associated with combinations of those decisions and events. There are the probabilities of event and the values must be defined for each outcome. Expected values (or expected utility) are then calculated for competing decision sets. A main goal of decision tree model is to determine the best possible decision, which represents the highest payoff or the slightest loss.   
 
 ## Decision tree structure
-Decision tree is constructed using a directed graph from left to right with set of nodes that split into three disjoint sets: decision nodes, chance nodes and terminal nodes. The leftmost node is called **root node** and it is the first decision note. In decision nodes it is the decision maker who makes the choice, that is selects exactly one of the branches emanating from this decision node. Those **branches** represent the set of available decision alternatives. 
+Decision tree is constructed using a directed graph from left to right with set of nodes that split into three disjoint sets: 
+- decision nodes - typically represented as squares, 
+- chance nodes - represented as circles,
+- terminal nodes - represented as triangles. 
+The leftmost node is called **root node** and it is the first decision note (first red square from the left - see *A simple decision tree* above). In decision nodes it is the decision maker who makes the choice, that is selects exactly one of the branches emanating from this decision node. Those **branches** represent the set of available decision alternatives. In a chance node (yellow circles - see *A simple decision tree* above) one of the edges stemming from it - a reaction - is selected randomly with a given probability of event. Terminal nodes (blue triangles on *A simple decision tree* above) represent the outcome of a sequence of actions/reactions from root node to that particular terminal node. 
 
 
 
