@@ -5,13 +5,17 @@ A simple decision tree created with SilverDecisions is presented below (SilverDe
 
 ![A simple decision tree](https://github.com/bkamins/SilverDecisions/wiki/decisiontree@2016.11.18_23.51.49.png)
    
-Decision tree model describes and visualizes *a sequential decision problems under uncertainty* in a tree-like diagram. This diagram presents the decisions to be made, exogenous events that may happen, and the outcomes associated with combinations of those decisions and events. Decision trees may be used in problems within which:
-- decision maker takes several actions following one another
-- 
+Decision tree model describes and visualizes *a sequential decision problems under uncertainty* in a tree-like diagram. This means that decision trees may be used in problems within which:
+- the decision maker takes several actions following one another
+- the states of the world may differ based on the decisions that have already been made
+- some decisions may result in more accurate probability estimates
 
-Probabilities - evenets
-values - outcome 
-goal is to identify the best decisions
+The tree-like diagram presents the decisions to be made, exogenous events that may happen, and the outcomes associated with combinations of those decisions and events. There are the probabilities of event and the values must be defined for each outcome. Expected values (or expected utility) are then calculated for competing decision sets. A main goal of decision tree model is to determine the best possible decision, which represents the highest payoff or the slightest loss.   
+
+## Decision tree structure
+Decision tree is constructed by 
+
+
 
 ... we are working on this guide ...
 
