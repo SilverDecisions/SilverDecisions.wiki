@@ -36,6 +36,8 @@ The software was tested under Windows, Linux and OS X and should work on them. T
 
 # Creating your first decision tree
 
+In this section you will learn how to built, edit, and interpret the decision tree in SilverDecisions. You'll see how to change the layout and some other options. Finally, you will save your first tree to disk and then you will try to load it to the application again.
+
 ## How to edit the tree
 Here we describe basic steps that lead to creation of the _A Simple Investmen Decision Model_ tree presented at the beginning of this guide.
 
@@ -61,6 +63,17 @@ Terminal nodes are annotated in a bit different way. To their right we get two v
 Finally we have the values on the edges. They represent respectively the payoff of selecting the given edge and the probability that the edge will be selected from its parent node. In chance nodes this value can be edited. In decision nodes this value is a result of optimization.
 
 **Notice**: If there are several branches coming out of a decision node that are equally good (have the same expected value) _all of them_ will be highlighted in green by default as optimal and _all of the edges_ coming out from this decision node that are on optimal path will have their probability set to 1.00.
+
+## How to change the layout of the tree?
+Once you have built the tree and you know how to read it, it is time to learn some layout options.
+Look at the toolbar. There are three layout options on the right: manual, tree (default) and cluster. Click on the first one. Now, you are allowed to manually place the nodes. Just left-click on any node and hold the button: now you can move this node. Then, let us try to change the position of the whole tree. Place the mouse cursor somewhere on the canvas, click and hold down the left button of the mouse and select and entire tree. When entire graph is selected the colors of its nodes get darker. Now just left-click on any node, hold the button and move the tree. Note that you are allowed to position the nodes and the tree only if <kbd>MANUAL</kbd> layout is selected. <kbd>TREE</kbd> and <kbd>CLUSTER</kbd> are automatic layouts of nodes of the tree aligned respectively to the left or to the right.
+
+
+
+
+
+
+## Saving the tree to disk
 
 # Basic actions supported by SilverDecisions
 ## Mouse actions:
