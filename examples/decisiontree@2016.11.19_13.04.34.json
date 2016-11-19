@@ -1,0 +1,288 @@
+{
+  "SilverDecisions": "0.2.0",
+  "lng": "en",
+  "rule": "expected-value-maximization",
+  "title": "Investment in stock decision model",
+  "description": "The diagram shows how one can use the Layout dialog\nto modify the presentation of the tree",
+  "format": {
+    "locales": "en",
+    "payoff": {
+      "style": "currency",
+      "currency": "USD",
+      "currencyDisplay": "symbol",
+      "minimumFractionDigits": 0,
+      "maximumFractionDigits": 2,
+      "useGrouping": true
+    },
+    "probability": {
+      "style": "decimal",
+      "minimumFractionDigits": 2,
+      "maximumFractionDigits": 3,
+      "useGrouping": true
+    }
+  },
+  "treeDesigner": {
+    "margin": {
+      "left": 25,
+      "right": 25,
+      "top": 25,
+      "bottom": 25
+    },
+    "layout": {
+      "type": "cluster",
+      "nodeSize": 40,
+      "limitNodePositioning": true,
+      "gridHeight": 85,
+      "gridWidth": 240,
+      "edgeSlantWidthMax": 75
+    },
+    "fontFamily": "sans-serif",
+    "fontSize": "12px",
+    "fontWeight": "normal",
+    "fontStyle": "normal",
+    "node": {
+      "strokeWidth": "1px",
+      "optimal": {
+        "stroke": "#006f00",
+        "strokeWidth": "1.5px"
+      },
+      "label": {
+        "fontSize": "1em",
+        "color": "back"
+      },
+      "payoff": {
+        "fontSize": "1em",
+        "color": "black",
+        "negativeColor": "#b60000"
+      },
+      "decision": {
+        "fill": "#ff7777",
+        "stroke": "#660000",
+        "selected": {
+          "fill": "#aa3333"
+        }
+      },
+      "chance": {
+        "fill": "#ffff44",
+        "stroke": "#666600",
+        "selected": {
+          "fill": "#aaaa00"
+        }
+      },
+      "terminal": {
+        "fill": "#44ff44",
+        "stroke": "black",
+        "selected": {
+          "fill": "#00aa00"
+        },
+        "payoff": {
+          "fontSize": "1em",
+          "color": "black",
+          "negativeColor": "#b60000"
+        }
+      }
+    },
+    "edge": {
+      "stroke": "#424242",
+      "strokeWidth": "1.5",
+      "optimal": {
+        "stroke": "#006f00",
+        "strokeWidth": "2.4"
+      },
+      "selected": {
+        "stroke": "#045ad1",
+        "strokeWidth": "3.5"
+      },
+      "label": {
+        "fontSize": "1em",
+        "color": "back"
+      },
+      "payoff": {
+        "fontSize": "1em",
+        "color": "black",
+        "negativeColor": "#b60000"
+      }
+    },
+    "probability": {
+      "fontSize": "1em",
+      "color": "#0000d7"
+    },
+    "title": {
+      "fontSize": "16px",
+      "fontWeight": "bold",
+      "fontStyle": "normal",
+      "color": "#000000",
+      "margin": {
+        "top": 15,
+        "bottom": 10
+      }
+    },
+    "description": {
+      "show": true,
+      "fontSize": "12px",
+      "fontWeight": "bold",
+      "fontStyle": "normal",
+      "color": "#000000",
+      "margin": {
+        "top": 5,
+        "bottom": 10
+      }
+    }
+  },
+  "trees": [
+    {
+      "computed": {
+        "expected-value-maximization": {
+          "childrenPayoff": "2",
+          "payoff": "2",
+          "optimal": true
+        }
+      },
+      "childEdges": [
+        {
+          "computed": {
+            "expected-value-maximization": {
+              "probability": 0,
+              "optimal": false
+            }
+          },
+          "name": "Do nothing",
+          "payoff": "0",
+          "childNode": {
+            "computed": {
+              "expected-value-maximization": {
+                "aggregatedPayoff": "0",
+                "probabilityToEnter": 0,
+                "payoff": "0"
+              }
+            },
+            "childEdges": [],
+            "name": "",
+            "location": {
+              "x": 500,
+              "y": 20
+            },
+            "type": "terminal"
+          }
+        },
+        {
+          "computed": {
+            "expected-value-maximization": {
+              "probability": 1,
+              "optimal": true
+            }
+          },
+          "name": "Buy stock",
+          "payoff": "-100",
+          "childNode": {
+            "computed": {
+              "expected-value-maximization": {
+                "childrenPayoff": "102",
+                "payoff": "2",
+                "optimal": true
+              }
+            },
+            "childEdges": [
+              {
+                "computed": {
+                  "expected-value-maximization": {
+                    "probability": "3/10",
+                    "optimal": true
+                  }
+                },
+                "name": "Good\nconditions",
+                "probability": "0.3",
+                "payoff": "120",
+                "childNode": {
+                  "computed": {
+                    "expected-value-maximization": {
+                      "aggregatedPayoff": "20",
+                      "probabilityToEnter": "3/10",
+                      "payoff": "120",
+                      "optimal": true
+                    }
+                  },
+                  "childEdges": [],
+                  "name": "",
+                  "location": {
+                    "x": 500,
+                    "y": 122
+                  },
+                  "type": "terminal"
+                }
+              },
+              {
+                "computed": {
+                  "expected-value-maximization": {
+                    "probability": "3/10",
+                    "optimal": true
+                  }
+                },
+                "name": "Neutral\nconditions",
+                "probability": "0.3",
+                "payoff": "100",
+                "childNode": {
+                  "computed": {
+                    "expected-value-maximization": {
+                      "aggregatedPayoff": "0",
+                      "probabilityToEnter": "3/10",
+                      "payoff": "100",
+                      "optimal": true
+                    }
+                  },
+                  "childEdges": [],
+                  "name": "",
+                  "location": {
+                    "x": 500,
+                    "y": 207.00000000000003
+                  },
+                  "type": "terminal"
+                }
+              },
+              {
+                "computed": {
+                  "expected-value-maximization": {
+                    "probability": "2/5",
+                    "optimal": true
+                  }
+                },
+                "name": "Bad\nconditions",
+                "probability": "0.4",
+                "payoff": "90",
+                "childNode": {
+                  "computed": {
+                    "expected-value-maximization": {
+                      "aggregatedPayoff": "-10",
+                      "probabilityToEnter": "2/5",
+                      "payoff": "90",
+                      "optimal": true
+                    }
+                  },
+                  "childEdges": [],
+                  "name": "",
+                  "location": {
+                    "x": 500,
+                    "y": 292
+                  },
+                  "type": "terminal"
+                }
+              }
+            ],
+            "name": "",
+            "location": {
+              "x": 260,
+              "y": 207.00000000000003
+            },
+            "type": "chance"
+          }
+        }
+      ],
+      "name": "Investment\ndecision",
+      "location": {
+        "x": 20,
+        "y": 113.50000000000001
+      },
+      "type": "decision"
+    }
+  ]
+}
