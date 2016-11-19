@@ -2,7 +2,7 @@
 
 SilverDecisions is a software for creating and analysing [decision trees](http://en.wikipedia.org/wiki/Decision_tree).
 
-You can run SilverDecisions by visiting its [website](http://silverdecisions.pl).
+You can run SilverDecisions by visiting its [website](http://www.silverdecisions.pl).
 
 The fastest way to learn about it is to visit our [gallery of example decision trees](https://github.com/bkamins/SilverDecisions/wiki/Gallery).
 
