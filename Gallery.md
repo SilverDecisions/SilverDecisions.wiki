@@ -5,7 +5,7 @@ Users are welcome to submit proposals to publish their trees here. If you would 
 
 ### Investment in stock decision model
 Author: [Bogumił Kamiński](http://bogumilkaminski.pl/),
-publising date: 2016/11/12,
+publishing date: 2016/11/12,
 decision tree JSON file: [download](https://github.com/bkamins/SilverDecisions/wiki/examples/decisiontree@2016.11.19_13.04.34.json)
 
 ![Investment in stock decision model](https://github.com/bkamins/SilverDecisions/wiki/examples/decisiontree@2016.11.19_13.05.00.png)
