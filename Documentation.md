@@ -33,7 +33,17 @@ The software was tested under Windows, Linux and OS X and should work on them. T
 # Creating your first decision tree
 
 ## How to edit the tree
-... we are working on this guide ...
+Here we describe basic steps that lead to creation of the _A Simple Investmen Decision Model_ tree presented at the beginning of this guide.
+
+1. When you start the application the plotting canvas is empty.
+2. Press right mouse button anywhere in the plotting canvas. The context menu will pop-up. Choose _Add Decision Node_ option.
+3. Observe that there are `!!` marks at top-right side of the decision node. This means that the tree is not proper (it is not allowed to have decision node without child nodes).
+4. Select decision node by left-clicking on it. In left panel *Decision Node* dialog has appeared. Enter `Investment decision` text into it. Observe that you can press <kbd>Enter</kbd> after the word `Investment` to add a newline to the text.
+5. Now we will add tree title. Left-click on `Details` option in left panel and write text `A Simple Investmen Decision Model` in title box. A title of the decision tree appears in plotting canvas. Observe that now the decision node we have edited became deselected and its properties dialog has disappeared from the left panel.
+6. Now we want to add two chance nodes as children of the decision node. You can add the two child nodes by either left-clicking on the decision node again and pressing <kbd>Ctrl-Alt-C</kbd> twice or right clicking on the decision node and selecting _Add Chance Node_ option from the context menu.
+7. Now that you know how to add and edit the nodes of the tree the last thing to learn how to edit the edges of the decision tree. There are two ways to do it. Observe that now the decision node is still selected. Therefore in left panel you can notice that you have a list of all edges coming out of it. You can edit their payoffs and labels. The other way to edit edge properties is to simply left-click on the edge you want to edit. It then becomes highlighted and in left panel a *Edge* dialog appears that allows to edit the properties of this edge.
+
+This is all you have to know to start using SilverDecisions. You can learn all the advanced options of SilverDecisions by reading the descriptions below.
 
 ## How to read the output of the optimization of the tree
 ... we are working on this guide ...
