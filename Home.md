@@ -26,5 +26,9 @@ All the source files are licensed under the terms of the [GNU Lesser General Pub
 # Documentation
 If you are a user of SilverDecisions you can find documentation [here](https://github.com/bkamins/SilverDecisions/wiki/Documentation).
 
+# Gallery
+[Here](https://github.com/bkamins/SilverDecisions/wiki/Gallery) you can find example SilverDecisions diagrams.
+
+
 # Developer's guide
 [Here](https://github.com/bkamins/SilverDecisions/wiki/Developer's-guide) is a guide for SilverDecisions developers.
