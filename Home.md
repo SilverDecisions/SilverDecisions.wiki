@@ -4,6 +4,8 @@ SilverDecisions is a software for creating and analysing [decision trees](http:/
 
 You can run SilverDecisions by visiting its [website](http://silverdecisions.pl).
 
+The fastest way to learn about it is to visit our [gallery of example decision trees](https://github.com/bkamins/SilverDecisions/wiki/Gallery).
+
 If you have any comments or questions please write an e-mail to `silverdecisions [@] sgh.waw.pl`.
 
 The project is developed at [Decision Support and Analysis Division](http://kolegia.sgh.waw.pl/pl/kae/struktura/ie/struktura/zwiad/Strony/default.aspx), [Warsaw School of Economics](http://www.sgh.waw.pl/en/Pages/default.aspx).
