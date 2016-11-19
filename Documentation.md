@@ -1,4 +1,4 @@
-# Where can I run SilverDecisions?
+# How to start using SilverDecisions?
 Go to http://www.silverdecisions.pl/ and Run the application.
 
 # What is a decision tree?
