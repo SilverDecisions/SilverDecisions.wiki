@@ -36,7 +36,7 @@ The software was tested under Windows, Linux and OS X and should work on them. T
 
 # Creating your first decision tree
 
-In this section you will learn how to built, edit, and interpret the decision tree in SilverDecisions. You'll see how to change the layout and some other options. Finally, you will save your first tree to disk and then you will try to load it to the application again.
+In this section you will learn how to built, edit, and interpret the decision tree in SilverDecisions. You'll see how to change the diagram layout and some other options. Finally, you will save your first tree to disk, export it and then you will try to load it to the application again.
 
 ## How to edit the tree
 Here we describe basic steps that lead to creation of the _A Simple Investmen Decision Model_ tree presented at the beginning of this guide.
@@ -64,16 +64,20 @@ Finally we have the values on the edges. They represent respectively the payoff 
 
 **Notice**: If there are several branches coming out of a decision node that are equally good (have the same expected value) _all of them_ will be highlighted in green by default as optimal and _all of the edges_ coming out from this decision node that are on optimal path will have their probability set to 1.00.
 
+
 ## How to change the layout of the tree?
 Once you have built the tree and you know how to read it, it is time to learn some layout options.
-Look at the toolbar. There are three layout options on the right: `manual`, `tree` (default) and `cluster`. Click on the first one. Now, you are allowed to manually place the nodes. Just left-click on any node and hold the button: now you can move this node. Then, let us try to change the position of the whole tree. Place the mouse cursor somewhere on the canvas, click and hold down the left button of the mouse and select and entire tree. When entire graph is selected the colors of its nodes get darker. Now just left-click on any node, hold the button and move the tree. Note that you are allowed to position the nodes and the tree only if `MANUAL` layout is selected. `TREE` and `CLUSTER` are automatic layouts of nodes of the tree aligned respectively to the left or to the right.
+Look at the toolbar. There are three layout options on the right: `manual`, `tree` (default) and `cluster`. Click on the first one. Now, you are allowed to manually place the nodes. Just left-click on any node and hold the button: now you can move this node. Then, let us try to change the position of the whole tree. Place the mouse cursor somewhere on the canvas, click and hold down the left button of the mouse and select and entire tree. When entire graph is selected the colors of its nodes get darker. Now just left-click on any node, hold the button and move the tree. Note that you are allowed to position the nodes and the tree only if `MANUAL` layout is selected. `TREE` and `CLUSTER` are automatic layouts of nodes of the tree aligned respectively to the left or to the right. By changing the layout again to `TREE` or`CLUSTER` your decision tree will be automatically aligned again.
 
+Some other layout options may be found on the left in `Layout` panel. You can change there the horizontal and vertical margin by simply left-clicking on the slider and moving it to the left or right. If you move the *horizontal margin* slider to the right you will see that the left canvas margin gets wider. Try moving the *vertical margin* slider to the right - see the top margin gets wider. Within layout panel *nodes' size* and *edges' slant* can be also controlled. By moving the *node size* slider you can scale the nodes and by moving the *edge slant* slider you may control the maximum slant for plotting the sloping part of the edge.
 
+Some advanced layout options may be found in `SETTINGS` panel in toolbar.
+- In `General` settings the font family and size might be changed by typing values to the boxes. Try typing 'Arial black' to *font family* box and '9px' to *font size* box. See, the text on the tree has changed. Font weight and font size might might be adjusted by selecting the option from the menu.
+- In the next two sections the `Payoff number format`and `Probability number format` may be changed. 
+- `Node` part enables setting different graphical options for different nodes: decision ones, chance ones and terminal ones. Moreover, you may set an unique color and a size of an optimal node too.
+- In `Edge` section analogous changes can be made.
+- Finally, the `Diagram title` includes the font, margin and subtitle options.
 
-
-
-
-## Saving the tree to disk
 
 # Basic actions supported by SilverDecisions
 ## Mouse actions:
@@ -91,8 +95,8 @@ Look at the toolbar. There are three layout options on the right: `manual`, `tre
 # Actions in left panel
 
 ## Layout
-- Horizontal margin: set margin from the top of the canvas of the diagram
-- Vertical margin: set margin from the left of the canvas of the diagram
+- Horizontal margin: set margin from the left of the canvas of the diagram
+- Vertical margin: set margin from the top of the canvas of the diagram
 - Node size: set the scaling of the nodes
 - Edge slant (max): set the maximum slant for plotting the sloping part of the edge
 - Width: horizontal separation of nodes of the tree
