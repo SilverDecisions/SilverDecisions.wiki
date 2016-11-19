@@ -60,7 +60,7 @@ Finally we have the values on the edges. They represent thespectively the payoff
 
 # Basic actions supported by SilverDecisions
 ## Mouse actions:
-- left mouse button: node selection
+- left mouse button: node selection (you can select multiple nodes by left-clicking and moving the mouse)
 - right mouse button: context menu (adding/manipulating nodes)
 - left mouse double click on a node: select a subtree
 
@@ -74,34 +74,34 @@ Finally we have the values on the edges. They represent thespectively the payoff
 # Actions in left panel
 
 ## Layout
-- Horizontal margin: set horizontal margin of the diagram
-- Vertical margin: set vertical margin of the diagram
-- Node size: set the size of all the nodes
-- Edge slant (max): set the maximum edges' slant
-- Width: weight of the tree
-- Height: height of the tree
+- Horizontal margin: set margin from the top of the canvas of the diagram
+- Vertical margin: set margin from the left of the canvas of the diagram
+- Node size: set the scaling of the nodes
+- Edge slant (max): set the maximum slant for plotting the sloping part of the edge
+- Width: horizontal separation of nodes of the tree
+- Height: vertical separation of nodes of the tree
 
 ## Details
 - Title: type the title for the diagram
-- Description: type the description for the diagram - it is displayed right under the title in a smaller font size
+- Description: type the description for the diagram - it is displayed right under the title in a smaller font size (can span multiple lines)
 
 ## Decision/Chance/Terminal Node
 Is shown only if node is selected
 
 ### Decision Node
-- Label: type the *decision name*
+- Label: type the *decision name*  (can span multiple lines)
 - Labels and payoffs of specified edges *(is shown only if some edges emanate from the decision node)*
 
 ### Chance Node
-- Label: type the *event name*
+- Label: type the *event name*  (can span multiple lines)
 - Connections: Labels, payoffs and probabilities of specified edges *(is shown only if some edges emanate from the chance node)*
 
 ### Terminal Node
-- Label: type the *endpoint name*
+- Label: type the *endpoint name* (can span multiple lines)
 
 ## Edge
 Is shown only if edge is selected
-- Label: type *action name* or *reaction name*   
+- Label: type *action name* or *reaction name*  (can span multiple lines)
 - Payoff: type the value of specified action/reaction
 - Probability: type the probability of specified reaction *(is shown only for chance nodes)*
 
@@ -124,4 +124,3 @@ Saving diagram, export to PNG/SVG use default browser settings for saving files.
 
 # Settings
 ... we are working on detailed options guide ...
-
