@@ -144,4 +144,83 @@ Is shown only if edge is selected
 Saving diagram, export to PNG/SVG use default browser settings for saving files. The default saved file name format is `decisiontree@YYYY.MM.DD_HH.MM.SS.[JSON|PNG|SVG]`. If you want to change this name (_save as_ action) you have to adjust settings of your browser (e.g. in Chrome this is enabled in Settings/Advanced settings/Downloads section).
 
 # Settings
+- General
+  - Font family
+  - Font size
+  - Font weigth
+  - Font style
+  - Number format locale
+- Payoff number format
+  - Style
+  - Currency display
+  - Currency
+  - Minimum fraction digits
+  - Maximum fraction digits
+  - Use grouping separators
+- Probability number format 
+  - Style
+  - Minimum fraction digits
+  - Maximum fraction digits
+  - Font size
+  - Color
+- Node
+  - Stroke width
+  - Optimal
+    - Stroke width
+    - Color
+  - Label
+    - Label font size
+    - Label color
+  - Payoff
+    - Font size
+    - Color
+    - Negative color
+  - Decision node
+    - Fill color
+    - Stroke color
+    - Selected fill color
+  - Chance node
+    - Fill color
+    - Stroke color
+    - Selected fill color
+  - Terminal node
+    - Fill color
+    - Stroke color
+    - Selected fill color
+    - Payoff
+      - Font size
+      - Color
+      - Negative color
+- Edge
+  - Color
+  - Stroke width
+    - Optimal
+      - Stroke width
+      - Color
+    - Selected
+      - Stroke width
+      - Color
+    - Label
+      - Font size
+      - Color
+    - Payoff
+      - Font size
+      - Color
+      - Negative color
+- Diagram title
+  - Font size
+  - Font weigth
+  - Font style
+  - Font color
+  - Margin
+    - Top
+    - Bottom
+  - Subtitle (diagram description)
+    - Show
+    - Font size
+    - Font weight
+    - Font style
+    - Color
+  - Margin top
+
 ... we are working on detailed options guide ...
