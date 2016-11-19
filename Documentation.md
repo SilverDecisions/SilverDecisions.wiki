@@ -44,7 +44,7 @@ Here we describe basic steps that lead to creation of the _A Simple Investmen De
 7. Now that you know how to add and edit the nodes of the tree the last thing to learn how to edit the edges of the decision tree. There are two ways to do it. Observe that now the decision node is still selected. Therefore in left panel you can notice that you have a list of all edges coming out of it. You can edit their payoffs and labels. The other way to edit edge properties is to simply left-click on the edge you want to edit. It then becomes highlighted and in left panel a *Edge* dialog appears that allows to edit the properties of this edge.
 8. Now you can finish creating the tree presented in this guide by adding the remaining terminal nodes and assigning proper values to the payoffs and probabilities of the edges.
 
-This is all you have to know to start using SilverDecisions. You can learn all the advanced options of SilverDecisions by reading the descriptions below.
+This is all you have to know to start using SilverDecisions. You can learn all the advanced options of SilverDecisions by reading the descriptions below (there are a lot of options that speed up editing of the tree: copy/paste functionality, keyboard shortcuts, undo/redo, changing the look-and-feel of the tree, saving it as a JSON file or image etc.).
 
 ## How to read the output of the optimization of the tree
 ... we are working on this guide ...
