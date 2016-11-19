@@ -31,7 +31,7 @@ In SilverDecisions application the probabilities of events and the values associ
 Note, that each edge is combined with two nodes: the one on the left, from which the edge comes out is called **parent node** and the second one on the right is called **child node**. **Subtree** is an another term associated with decision trees - it represents that part of the tree which starts in any child node and alltogether with its descendants it forms a subtree. For instance, the subtree staring in the root node is the entire tree.
 
 
-# How to start using SilverDecisions?
+# Getting started
 
 The application runs in the browser. Simply go to SilverDecisions site http://www.silverdecisions.pl/SilverDecisions.html to run it.
 
