@@ -1,3 +1,6 @@
+# Where can I run SilverDecisions?
+Go to http://www.silverdecisions.pl/ and Run the application.
+
 # What is a decision tree?
 
 Sequentiality and uncertainty are inherent in practical decision making. The former means that decision makers have to consider multi-staged strategies, encompassing several actions following one another, rather than only a single action. The latter, that a decision makers's payoffs depend not only on actions but also on exogenous events (states of the world), which may often be perceived as random. The actions and reactions are usually intertwined, further complicating the picture. Decision trees are used as a model that helps to discover, understand, and communicate the structure of such decision problems.
