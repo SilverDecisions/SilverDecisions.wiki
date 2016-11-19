@@ -227,3 +227,5 @@ Saving diagram, export to PNG/SVG use default browser settings for saving files.
   - Margin top
 
 ... we are working on detailed options guide ...
+
+# Tips and tricks
