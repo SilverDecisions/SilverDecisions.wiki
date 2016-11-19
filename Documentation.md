@@ -4,6 +4,14 @@ Sequentiality and uncertainty are inherent in practical decision making. The for
 A simple decision tree created with SilverDecisions is presented below (SilverDecisions file containing this tree is located [here](https://github.com/bkamins/SilverDecisions/wiki/decisiontree@2016.11.18_23.38.14.json)).
 
 ![A simple decision tree](https://github.com/bkamins/SilverDecisions/wiki/decisiontree@2016.11.18_23.51.49.png)
+   
+Decision tree model describes and visualizes *a sequential decision problems under uncertainty* in a tree-like diagram. This diagram presents the decisions to be made, exogenous events that may happen, and the outcomes associated with combinations of those decisions and events. Decision trees may be used in problems within which:
+- decision maker takes several actions following one another
+- 
+
+Probabilities - evenets
+values - outcome 
+goal is to identify the best decisions
 
 ... we are working on this guide ...
 
