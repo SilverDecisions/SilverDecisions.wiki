@@ -1,7 +1,6 @@
 # Table of contents
 1. [How to start using SilverDecisions?](https://github.com/bkamins/SilverDecisions/wiki/Documentation#how-to-start-using-silverdecisions)
 2. [What is a decision tree?](https://github.com/bkamins/SilverDecisions/wiki/Documentation#what-is-a-decision-tree)
-3. [Getting started](https://github.com/bkamins/SilverDecisions/wiki/Documentation#getting-started)
 4. [Creating your first decision tree](https://github.com/bkamins/SilverDecisions/wiki/Documentation#creating-your-first-decision-tree)
 5. [Basic actions supported by SilverDecisions](https://github.com/bkamins/SilverDecisions/wiki/Documentation#basic-actions-supported-by-silverdecisions)
 6. [Actions in left panel](https://github.com/bkamins/SilverDecisions/wiki/Documentation#actions-in-left-panel)
@@ -43,15 +42,13 @@ Note, that each edge is combined with two nodes: the one on the left, from which
 
 [Back to top](https://github.com/bkamins/SilverDecisions/wiki/Documentation#table-of-contents)
 
-# Getting started
+# Creating your first decision tree
+
+## Before you start
 
 The application runs in the browser. Simply go to SilverDecisions site http://www.silverdecisions.pl/SilverDecisions.html to run it.
 
 The software was tested under Windows, Linux and OS X and should work on them. The default browser we develop for is Chrome, however it should also work under other major browsers (Firefox, Safari, Opera, IE, Edge). If you find a bug under your browser please file an [issue](https://github.com/bkamins/SilverDecisions/issues). Currently there are known problems with several functionalities on IE and Edge and we are working on them.
-
-[Back to top](https://github.com/bkamins/SilverDecisions/wiki/Documentation#table-of-contents)
-
-# Creating your first decision tree
 
 In this section you will learn how to built, edit, and interpret the decision tree in SilverDecisions. You'll see how to change the diagram layout and some other options. Finally, you will save your first tree to disk, export it and then you will try to load it to the application again.
 
