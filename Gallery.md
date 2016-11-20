@@ -17,3 +17,17 @@ decision tree JSON file: [download](https://github.com/bkamins/SilverDecisions/w
 
 ![City promotion decision model](https://github.com/bkamins/SilverDecisions/wiki/examples/decisiontree@2016.11.20_12.25.50.png)
 
+### Charity fundraising event location
+Author: [Anna Wiertlewska](https://www.linkedin.com/in/anna-wiertlewska-987b5584),
+publishing date: 2016/11/20,
+decision tree JSON file: [download](https://github.com/bkamins/SilverDecisions/wiki/examples/decisiontree@2016.11.20_23.32.47.json)
+
+![Charity fundraising event location](https://github.com/bkamins/SilverDecisions/wiki/examples/decisiontree@2016.11.20_23.32.55.png)
+
+### Research and development project decision tree
+Author: [Anna Wiertlewska](https://www.linkedin.com/in/anna-wiertlewska-987b5584),
+publishing date: 2016/11/20,
+decision tree JSON file: [download](https://github.com/bkamins/SilverDecisions/wiki/examples/decisiontree@2016.11.20_23.38.29.json)
+
+![Research and development project decision tree](https://github.com/bkamins/SilverDecisions/wiki/examples/decisiontree@2016.11.20_23.38.25.png)
+

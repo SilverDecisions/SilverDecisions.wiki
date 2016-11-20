@@ -1,0 +1,312 @@
+{
+  "SilverDecisions": "0.2.1",
+  "lng": "en",
+  "rule": "expected-value-maximization",
+  "title": "Charity Fundraising Event location",
+  "description": "Local government of Sportytown wants to organize the first edition of Charity Fundraising Event for citizens. \nSome sport activities must be in a program. Government knows that more people would come and more money \nwould be collected if the event takes place in a local park. But in case of a bad weather, hardly few people come. \nAlternatively the event may take place in a gym. As it's summertime the chance of good weather is 60%.",
+  "format": {
+    "locales": "en",
+    "payoff": {
+      "style": "currency",
+      "currency": "EUR",
+      "currencyDisplay": "symbol",
+      "minimumFractionDigits": 0,
+      "maximumFractionDigits": 2,
+      "useGrouping": true
+    },
+    "probability": {
+      "style": "decimal",
+      "minimumFractionDigits": 2,
+      "maximumFractionDigits": 3,
+      "useGrouping": true
+    }
+  },
+  "treeDesigner": {
+    "margin": {
+      "left": 85,
+      "right": 85,
+      "top": 35,
+      "bottom": 35
+    },
+    "layout": {
+      "type": "tree",
+      "nodeSize": 40,
+      "limitNodePositioning": true,
+      "gridHeight": 85,
+      "gridWidth": 200,
+      "edgeSlantWidthMax": 20
+    },
+    "fontFamily": "sans-serif",
+    "fontSize": "12px",
+    "fontWeight": "normal",
+    "fontStyle": "normal",
+    "node": {
+      "strokeWidth": "1px",
+      "optimal": {
+        "stroke": "#006f00",
+        "strokeWidth": "1.5px"
+      },
+      "label": {
+        "fontSize": "1em",
+        "color": "back"
+      },
+      "payoff": {
+        "fontSize": "1em",
+        "color": "black",
+        "negativeColor": "#b60000"
+      },
+      "decision": {
+        "fill": "#ff7777",
+        "stroke": "#660000",
+        "selected": {
+          "fill": "#aa3333"
+        }
+      },
+      "chance": {
+        "fill": "#ffff44",
+        "stroke": "#666600",
+        "selected": {
+          "fill": "#aaaa00"
+        }
+      },
+      "terminal": {
+        "fill": "#44ff44",
+        "stroke": "black",
+        "selected": {
+          "fill": "#00aa00"
+        },
+        "payoff": {
+          "fontSize": "1em",
+          "color": "black",
+          "negativeColor": "#b60000"
+        }
+      }
+    },
+    "edge": {
+      "stroke": "#424242",
+      "strokeWidth": "1.5",
+      "optimal": {
+        "stroke": "#006f00",
+        "strokeWidth": "2.4"
+      },
+      "selected": {
+        "stroke": "#045ad1",
+        "strokeWidth": "3.5"
+      },
+      "label": {
+        "fontSize": "1em",
+        "color": "back"
+      },
+      "payoff": {
+        "fontSize": "1em",
+        "color": "black",
+        "negativeColor": "#b60000"
+      }
+    },
+    "probability": {
+      "fontSize": "1em",
+      "color": "#0000d7"
+    },
+    "title": {
+      "fontSize": "16px",
+      "fontWeight": "bold",
+      "fontStyle": "normal",
+      "color": "#000000",
+      "margin": {
+        "top": 15,
+        "bottom": 10
+      }
+    },
+    "description": {
+      "show": true,
+      "fontSize": "12px",
+      "fontWeight": "bold",
+      "fontStyle": "normal",
+      "color": "#000000",
+      "margin": {
+        "top": 5,
+        "bottom": 10
+      }
+    }
+  },
+  "trees": [
+    {
+      "computed": {
+        "expected-value-maximization": {
+          "childrenPayoff": "3800",
+          "payoff": "3800",
+          "optimal": true
+        }
+      },
+      "childEdges": [
+        {
+          "computed": {
+            "expected-value-maximization": {
+              "probability": 1,
+              "optimal": true
+            }
+          },
+          "name": "park",
+          "payoff": 0,
+          "childNode": {
+            "computed": {
+              "expected-value-maximization": {
+                "childrenPayoff": "3800",
+                "payoff": "3800",
+                "optimal": true
+              }
+            },
+            "childEdges": [
+              {
+                "computed": {
+                  "expected-value-maximization": {
+                    "probability": "3/5",
+                    "optimal": true
+                  }
+                },
+                "name": "good",
+                "probability": "0.6",
+                "payoff": "5000",
+                "childNode": {
+                  "computed": {
+                    "expected-value-maximization": {
+                      "aggregatedPayoff": "5000",
+                      "probabilityToEnter": "3/5",
+                      "payoff": "5000",
+                      "optimal": true
+                    }
+                  },
+                  "childEdges": [],
+                  "name": "",
+                  "location": {
+                    "x": 420,
+                    "y": 20
+                  },
+                  "type": "terminal"
+                }
+              },
+              {
+                "computed": {
+                  "expected-value-maximization": {
+                    "probability": "2/5",
+                    "optimal": true
+                  }
+                },
+                "name": "bad",
+                "probability": "0.4",
+                "payoff": "2000",
+                "childNode": {
+                  "computed": {
+                    "expected-value-maximization": {
+                      "aggregatedPayoff": "2000",
+                      "probabilityToEnter": "2/5",
+                      "payoff": "2000",
+                      "optimal": true
+                    }
+                  },
+                  "childEdges": [],
+                  "name": "",
+                  "location": {
+                    "x": 420,
+                    "y": 105
+                  },
+                  "type": "terminal"
+                }
+              }
+            ],
+            "name": "weather\nconditions",
+            "location": {
+              "x": 220,
+              "y": 62.499999999999986
+            },
+            "type": "chance"
+          }
+        },
+        {
+          "computed": {
+            "expected-value-maximization": {
+              "probability": 0,
+              "optimal": false
+            }
+          },
+          "name": "gym",
+          "payoff": 0,
+          "childNode": {
+            "computed": {
+              "expected-value-maximization": {
+                "childrenPayoff": "3700",
+                "payoff": "3700"
+              }
+            },
+            "childEdges": [
+              {
+                "computed": {
+                  "expected-value-maximization": {
+                    "probability": "3/5"
+                  }
+                },
+                "name": "good",
+                "probability": "0.6",
+                "payoff": "3500",
+                "childNode": {
+                  "computed": {
+                    "expected-value-maximization": {
+                      "aggregatedPayoff": "3500",
+                      "probabilityToEnter": 0,
+                      "payoff": "3500"
+                    }
+                  },
+                  "childEdges": [],
+                  "name": "",
+                  "location": {
+                    "x": 420,
+                    "y": 207
+                  },
+                  "type": "terminal"
+                }
+              },
+              {
+                "computed": {
+                  "expected-value-maximization": {
+                    "probability": "2/5"
+                  }
+                },
+                "name": "bad",
+                "probability": "0.4",
+                "payoff": "4000",
+                "childNode": {
+                  "computed": {
+                    "expected-value-maximization": {
+                      "aggregatedPayoff": "4000",
+                      "probabilityToEnter": 0,
+                      "payoff": "4000"
+                    }
+                  },
+                  "childEdges": [],
+                  "name": "",
+                  "location": {
+                    "x": 420,
+                    "y": 292
+                  },
+                  "type": "terminal"
+                }
+              }
+            ],
+            "name": "weather\nconditions",
+            "location": {
+              "x": 220,
+              "y": 249.5
+            },
+            "type": "chance"
+          }
+        }
+      ],
+      "name": "Location\ndecision",
+      "location": {
+        "x": 20,
+        "y": 156
+      },
+      "type": "decision"
+    }
+  ]
+}

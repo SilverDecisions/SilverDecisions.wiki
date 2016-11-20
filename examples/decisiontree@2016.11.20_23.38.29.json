@@ -1,0 +1,447 @@
+{
+  "SilverDecisions": "0.2.1",
+  "lng": "en",
+  "rule": "expected-value-maximization",
+  "title": "Research and development project decision tree",
+  "description": "Company X considers an investment in R&D project, which may generate extra profit. There are three alternatives: the first one is to delegate \nthe whole project to internal R&D department – it would cost 100 000 euro. Successful project with probability 50% would generate income of €400 000, \nwhile the failure results in no investment profit. The second alternative is to outsource R&D project with extra analysis for bordering countries for €500 000. \nThe outsourcing company is more efficient –the success with probability 70%  generates €800 000 income on domestic market. In case of success Company X \nfor another €500 000 may expand the business abroad. If the demand there is high (50% of chance) then extra income on external market would be €1 000 000. \nIf it’s low – the income there is only €300 000. Finally, the company may not invest in R&D project at all and no extra profit or cost is generated. \n",
+  "format": {
+    "locales": "en",
+    "payoff": {
+      "style": "currency",
+      "currency": "EUR",
+      "currencyDisplay": "symbol",
+      "minimumFractionDigits": 0,
+      "maximumFractionDigits": 2,
+      "useGrouping": true
+    },
+    "probability": {
+      "style": "decimal",
+      "minimumFractionDigits": 2,
+      "maximumFractionDigits": 3,
+      "useGrouping": true
+    }
+  },
+  "treeDesigner": {
+    "margin": {
+      "left": 20,
+      "right": 20,
+      "top": 55,
+      "bottom": 55
+    },
+    "layout": {
+      "type": "tree",
+      "nodeSize": 40,
+      "limitNodePositioning": true,
+      "gridHeight": 85,
+      "gridWidth": 205,
+      "edgeSlantWidthMax": 45
+    },
+    "fontFamily": "sans-serif",
+    "fontSize": "12px",
+    "fontWeight": "normal",
+    "fontStyle": "normal",
+    "node": {
+      "strokeWidth": "1px",
+      "optimal": {
+        "stroke": "#006f00",
+        "strokeWidth": "1.5px"
+      },
+      "label": {
+        "fontSize": "1em",
+        "color": "back"
+      },
+      "payoff": {
+        "fontSize": "1em",
+        "color": "black",
+        "negativeColor": "#b60000"
+      },
+      "decision": {
+        "fill": "#ff7777",
+        "stroke": "#660000",
+        "selected": {
+          "fill": "#aa3333"
+        }
+      },
+      "chance": {
+        "fill": "#ffff44",
+        "stroke": "#666600",
+        "selected": {
+          "fill": "#aaaa00"
+        }
+      },
+      "terminal": {
+        "fill": "#44ff44",
+        "stroke": "black",
+        "selected": {
+          "fill": "#00aa00"
+        },
+        "payoff": {
+          "fontSize": "1em",
+          "color": "black",
+          "negativeColor": "#b60000"
+        }
+      }
+    },
+    "edge": {
+      "stroke": "#424242",
+      "strokeWidth": "1.5",
+      "optimal": {
+        "stroke": "#006f00",
+        "strokeWidth": "2.4"
+      },
+      "selected": {
+        "stroke": "#045ad1",
+        "strokeWidth": "3.5"
+      },
+      "label": {
+        "fontSize": "1em",
+        "color": "back"
+      },
+      "payoff": {
+        "fontSize": "1em",
+        "color": "black",
+        "negativeColor": "#b60000"
+      }
+    },
+    "probability": {
+      "fontSize": "1em",
+      "color": "#0000d7"
+    },
+    "title": {
+      "fontSize": "16px",
+      "fontWeight": "bold",
+      "fontStyle": "normal",
+      "color": "#000000",
+      "margin": {
+        "top": 15,
+        "bottom": 10
+      }
+    },
+    "description": {
+      "show": true,
+      "fontSize": "12px",
+      "fontWeight": "bold",
+      "fontStyle": "normal",
+      "color": "#000000",
+      "margin": {
+        "top": 5,
+        "bottom": 10
+      }
+    }
+  },
+  "trees": [
+    {
+      "computed": {
+        "expected-value-maximization": {
+          "childrenPayoff": "165000",
+          "payoff": "165000",
+          "optimal": true
+        }
+      },
+      "childEdges": [
+        {
+          "computed": {
+            "expected-value-maximization": {
+              "probability": 1,
+              "optimal": true
+            }
+          },
+          "name": "outsourcing",
+          "payoff": "-500000",
+          "childNode": {
+            "computed": {
+              "expected-value-maximization": {
+                "childrenPayoff": "665000",
+                "payoff": "165000",
+                "optimal": true
+              }
+            },
+            "childEdges": [
+              {
+                "computed": {
+                  "expected-value-maximization": {
+                    "probability": "7/10",
+                    "optimal": true
+                  }
+                },
+                "name": "success",
+                "probability": "0.7",
+                "payoff": "800000",
+                "childNode": {
+                  "computed": {
+                    "expected-value-maximization": {
+                      "childrenPayoff": "150000",
+                      "payoff": "950000",
+                      "optimal": true
+                    }
+                  },
+                  "childEdges": [
+                    {
+                      "computed": {
+                        "expected-value-maximization": {
+                          "probability": 1,
+                          "optimal": true
+                        }
+                      },
+                      "name": "yes",
+                      "payoff": "-500000",
+                      "childNode": {
+                        "computed": {
+                          "expected-value-maximization": {
+                            "childrenPayoff": "650000",
+                            "payoff": "150000",
+                            "optimal": true
+                          }
+                        },
+                        "childEdges": [
+                          {
+                            "computed": {
+                              "expected-value-maximization": {
+                                "probability": "1/2",
+                                "optimal": true
+                              }
+                            },
+                            "name": "high demand",
+                            "probability": "0.5",
+                            "payoff": "1000000",
+                            "childNode": {
+                              "computed": {
+                                "expected-value-maximization": {
+                                  "aggregatedPayoff": "800000",
+                                  "probabilityToEnter": "7/20",
+                                  "payoff": "1000000",
+                                  "optimal": true
+                                }
+                              },
+                              "childEdges": [],
+                              "name": "",
+                              "location": {
+                                "x": 840,
+                                "y": 121.99999999999999
+                              },
+                              "type": "terminal"
+                            }
+                          },
+                          {
+                            "computed": {
+                              "expected-value-maximization": {
+                                "probability": "1/2",
+                                "optimal": true
+                              }
+                            },
+                            "name": "low demand",
+                            "probability": "0.5",
+                            "payoff": "300000",
+                            "childNode": {
+                              "computed": {
+                                "expected-value-maximization": {
+                                  "aggregatedPayoff": "100000",
+                                  "probabilityToEnter": "7/20",
+                                  "payoff": "300000",
+                                  "optimal": true
+                                }
+                              },
+                              "childEdges": [],
+                              "name": "",
+                              "location": {
+                                "x": 840,
+                                "y": 207
+                              },
+                              "type": "terminal"
+                            }
+                          }
+                        ],
+                        "name": "",
+                        "location": {
+                          "x": 635,
+                          "y": 164.5
+                        },
+                        "type": "chance"
+                      }
+                    },
+                    {
+                      "computed": {
+                        "expected-value-maximization": {
+                          "probability": 0,
+                          "optimal": false
+                        }
+                      },
+                      "name": "no",
+                      "payoff": "0",
+                      "childNode": {
+                        "computed": {
+                          "expected-value-maximization": {
+                            "aggregatedPayoff": "300000",
+                            "probabilityToEnter": 0,
+                            "payoff": "0"
+                          }
+                        },
+                        "childEdges": [],
+                        "name": "",
+                        "location": {
+                          "x": 635,
+                          "y": 249.5
+                        },
+                        "type": "terminal"
+                      }
+                    }
+                  ],
+                  "name": "expand\ninternational?",
+                  "location": {
+                    "x": 430,
+                    "y": 207
+                  },
+                  "type": "decision"
+                }
+              },
+              {
+                "computed": {
+                  "expected-value-maximization": {
+                    "probability": "3/10",
+                    "optimal": true
+                  }
+                },
+                "name": "failure",
+                "probability": "0.3",
+                "payoff": "0",
+                "childNode": {
+                  "computed": {
+                    "expected-value-maximization": {
+                      "aggregatedPayoff": "-500000",
+                      "probabilityToEnter": "3/10",
+                      "payoff": "0",
+                      "optimal": true
+                    }
+                  },
+                  "childEdges": [],
+                  "name": "",
+                  "location": {
+                    "x": 430,
+                    "y": 292
+                  },
+                  "type": "terminal"
+                }
+              }
+            ],
+            "name": "",
+            "location": {
+              "x": 225,
+              "y": 249.5
+            },
+            "type": "chance"
+          }
+        },
+        {
+          "computed": {
+            "expected-value-maximization": {
+              "probability": 0,
+              "optimal": false
+            }
+          },
+          "name": "R&D \ndepartment",
+          "payoff": "-100000",
+          "childNode": {
+            "computed": {
+              "expected-value-maximization": {
+                "childrenPayoff": "250000",
+                "payoff": "150000"
+              }
+            },
+            "childEdges": [
+              {
+                "computed": {
+                  "expected-value-maximization": {
+                    "probability": "1/2"
+                  }
+                },
+                "name": "success",
+                "probability": "0.5",
+                "payoff": "500000",
+                "childNode": {
+                  "computed": {
+                    "expected-value-maximization": {
+                      "aggregatedPayoff": "400000",
+                      "probabilityToEnter": 0,
+                      "payoff": "500000"
+                    }
+                  },
+                  "childEdges": [],
+                  "name": "",
+                  "location": {
+                    "x": 430,
+                    "y": 20
+                  },
+                  "type": "terminal"
+                }
+              },
+              {
+                "computed": {
+                  "expected-value-maximization": {
+                    "probability": "1/2"
+                  }
+                },
+                "name": "failure",
+                "probability": "0.5",
+                "payoff": 0,
+                "childNode": {
+                  "computed": {
+                    "expected-value-maximization": {
+                      "aggregatedPayoff": "-100000",
+                      "probabilityToEnter": 0,
+                      "payoff": "0"
+                    }
+                  },
+                  "childEdges": [],
+                  "name": "",
+                  "location": {
+                    "x": 430,
+                    "y": 104.99999999999999
+                  },
+                  "type": "terminal"
+                }
+              }
+            ],
+            "name": "",
+            "location": {
+              "x": 225,
+              "y": 62.5
+            },
+            "type": "chance"
+          }
+        },
+        {
+          "computed": {
+            "expected-value-maximization": {
+              "probability": 0,
+              "optimal": false
+            }
+          },
+          "name": "no",
+          "payoff": "0",
+          "childNode": {
+            "computed": {
+              "expected-value-maximization": {
+                "aggregatedPayoff": "0",
+                "probabilityToEnter": 0,
+                "payoff": "0"
+              }
+            },
+            "childEdges": [],
+            "name": "",
+            "location": {
+              "x": 225,
+              "y": 334.5
+            },
+            "type": "terminal"
+          }
+        }
+      ],
+      "name": "invest in \nR&D project?",
+      "location": {
+        "x": 20,
+        "y": 198.5
+      },
+      "type": "decision"
+    }
+  ]
+}
