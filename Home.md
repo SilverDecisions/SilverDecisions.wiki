@@ -34,3 +34,6 @@ If you are a user of SilverDecisions you can find documentation [here](https://g
 
 # Developer's guide
 [Here](https://github.com/bkamins/SilverDecisions/wiki/Developer's-guide) is a guide for SilverDecisions developers.
+
+# SilverDecisions in SPOD
+[Here](https://github.com/bkamins/SilverDecisions/wiki/SilverDecisions-in-SPOD) you can find information about how SilverDecisions can be used in [SPOD](http://spod.routetopa.eu/).
