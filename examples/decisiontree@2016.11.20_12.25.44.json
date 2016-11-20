@@ -3,12 +3,12 @@
   "lng": "en",
   "rule": "expected-value-maximization",
   "title": "How to increase the number of tourists coming to the city?",
-  "description": "Two alternative strategies are considered. Firstly, the traditional means as commercials, leaflets etc can\nbe used and would cost USD 100,000. The community estimates that it will increase the number of tourists by 5%\n(200 000 USD add. income) with probability 80% and by 25% (300 000 USD add. income) with probability 20%.\nAlternatively, the community may apply for the European Capital of Culture; the application cost are estimated\nat USD 250,000. The chances of success are 40%. Should the community fail, the number of tourists will increase\nonly by 2% (100 000 USD add. income). In case the application is a success, the number of tourist will increase\nby 30% (300 000 USD add. income) with probability 25% or by 60% (1 000 000 USD add. income) with probability 75%.\n",
+  "description": "Two alternative strategies are considered. Firstly, the traditional means as commercials, leaflets etc can\nbe used and would cost USD 100,000. The community estimates that it will increase the number of tourists by 5%\n(200 000 USD add. income) with probability 80% and by 25% (300 000 USD add. income) with probability 20%.\nAlternatively, the community may apply for the European Capital of Culture; the application cost are estimated\nat USD 250,000. The chances of success are 40%. Should the community fail, the number of tourists will increase\nonly by 2% (100 000 USD add. income). In case the application is a success, the number of tourist will increase\nby 30% (300 000 USD add. income) with probability 25% or by 60% (1 000 000 USD add. income) with probability 75%.",
   "format": {
     "locales": "en",
     "payoff": {
       "style": "currency",
-      "currency": "",
+      "currency": "EUR",
       "currencyDisplay": "symbol",
       "minimumFractionDigits": 0,
       "maximumFractionDigits": 2,
@@ -33,8 +33,8 @@
       "nodeSize": 40,
       "limitNodePositioning": true,
       "gridHeight": 90,
-      "gridWidth": 220,
-      "edgeSlantWidthMax": 40
+      "gridWidth": 205,
+      "edgeSlantWidthMax": 35
     },
     "fontFamily": "sans-serif",
     "fontSize": "12px",
@@ -176,7 +176,7 @@
                   "childEdges": [],
                   "name": "",
                   "location": {
-                    "x": 460,
+                    "x": 430,
                     "y": 20
                   },
                   "type": "terminal"
@@ -202,7 +202,7 @@
                   "childEdges": [],
                   "name": "",
                   "location": {
-                    "x": 460,
+                    "x": 430,
                     "y": 110
                   },
                   "type": "terminal"
@@ -211,7 +211,7 @@
             ],
             "name": "Effect of\npromotion",
             "location": {
-              "x": 240,
+              "x": 225,
               "y": 64.99999999999999
             },
             "type": "chance"
@@ -235,6 +235,34 @@
               }
             },
             "childEdges": [
+              {
+                "computed": {
+                  "expected-value-maximization": {
+                    "probability": "3/5",
+                    "optimal": true
+                  }
+                },
+                "name": "no",
+                "probability": "0.6",
+                "payoff": "100000",
+                "childNode": {
+                  "computed": {
+                    "expected-value-maximization": {
+                      "aggregatedPayoff": "-150000",
+                      "probabilityToEnter": "3/5",
+                      "payoff": "100000",
+                      "optimal": true
+                    }
+                  },
+                  "childEdges": [],
+                  "name": "",
+                  "location": {
+                    "x": 430,
+                    "y": 308
+                  },
+                  "type": "terminal"
+                }
+              },
               {
                 "computed": {
                   "expected-value-maximization": {
@@ -276,7 +304,7 @@
                         "childEdges": [],
                         "name": "",
                         "location": {
-                          "x": 680,
+                          "x": 635,
                           "y": 173
                         },
                         "type": "terminal"
@@ -304,7 +332,7 @@
                         "childEdges": [],
                         "name": "",
                         "location": {
-                          "x": 680,
+                          "x": 635,
                           "y": 263
                         },
                         "type": "terminal"
@@ -313,44 +341,16 @@
                   ],
                   "name": "European Capital\nof Culture effect",
                   "location": {
-                    "x": 460,
+                    "x": 430,
                     "y": 218
                   },
                   "type": "chance"
-                }
-              },
-              {
-                "computed": {
-                  "expected-value-maximization": {
-                    "probability": "3/5",
-                    "optimal": true
-                  }
-                },
-                "name": "no",
-                "probability": "0.6",
-                "payoff": "100000",
-                "childNode": {
-                  "computed": {
-                    "expected-value-maximization": {
-                      "aggregatedPayoff": "-150000",
-                      "probabilityToEnter": "3/5",
-                      "payoff": "100000",
-                      "optimal": true
-                    }
-                  },
-                  "childEdges": [],
-                  "name": "",
-                  "location": {
-                    "x": 460,
-                    "y": 308
-                  },
-                  "type": "terminal"
                 }
               }
             ],
             "name": "Application\napproved",
             "location": {
-              "x": 240,
+              "x": 225,
               "y": 263
             },
             "type": "chance"
