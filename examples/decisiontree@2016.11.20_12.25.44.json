@@ -1,0 +1,368 @@
+{
+  "SilverDecisions": "0.2.0",
+  "lng": "en",
+  "rule": "expected-value-maximization",
+  "title": "How to increase the number of tourists coming to the city?",
+  "description": "Two alternative strategies are considered. Firstly, the traditional means as commercials, leaflets etc can\nbe used and would cost USD 100,000. The community estimates that it will increase the number of tourists by 5%\n(200 000 USD add. income) with probability 80% and by 25% (300 000 USD add. income) with probability 20%.\nAlternatively, the community may apply for the European Capital of Culture; the application cost are estimated\nat USD 250,000. The chances of success are 40%. Should the community fail, the number of tourists will increase\nonly by 2% (100 000 USD add. income). In case the application is a success, the number of tourist will increase\nby 30% (300 000 USD add. income) with probability 25% or by 60% (1 000 000 USD add. income) with probability 75%.\n",
+  "format": {
+    "locales": "en",
+    "payoff": {
+      "style": "currency",
+      "currency": "",
+      "currencyDisplay": "symbol",
+      "minimumFractionDigits": 0,
+      "maximumFractionDigits": 2,
+      "useGrouping": true
+    },
+    "probability": {
+      "style": "decimal",
+      "minimumFractionDigits": 2,
+      "maximumFractionDigits": 3,
+      "useGrouping": true
+    }
+  },
+  "treeDesigner": {
+    "margin": {
+      "left": 25,
+      "right": 25,
+      "top": 25,
+      "bottom": 25
+    },
+    "layout": {
+      "type": "tree",
+      "nodeSize": 40,
+      "limitNodePositioning": true,
+      "gridHeight": 90,
+      "gridWidth": 220,
+      "edgeSlantWidthMax": 40
+    },
+    "fontFamily": "sans-serif",
+    "fontSize": "12px",
+    "fontWeight": "normal",
+    "fontStyle": "normal",
+    "node": {
+      "strokeWidth": "1px",
+      "optimal": {
+        "stroke": "#006f00",
+        "strokeWidth": "1.5px"
+      },
+      "label": {
+        "fontSize": "1em",
+        "color": "back"
+      },
+      "payoff": {
+        "fontSize": "1em",
+        "color": "black",
+        "negativeColor": "#b60000"
+      },
+      "decision": {
+        "fill": "#ff7777",
+        "stroke": "#660000",
+        "selected": {
+          "fill": "#aa3333"
+        }
+      },
+      "chance": {
+        "fill": "#ffff44",
+        "stroke": "#666600",
+        "selected": {
+          "fill": "#aaaa00"
+        }
+      },
+      "terminal": {
+        "fill": "#44ff44",
+        "stroke": "black",
+        "selected": {
+          "fill": "#00aa00"
+        },
+        "payoff": {
+          "fontSize": "1em",
+          "color": "black",
+          "negativeColor": "#b60000"
+        }
+      }
+    },
+    "edge": {
+      "stroke": "#424242",
+      "strokeWidth": "1.5",
+      "optimal": {
+        "stroke": "#006f00",
+        "strokeWidth": "2.4"
+      },
+      "selected": {
+        "stroke": "#045ad1",
+        "strokeWidth": "3.5"
+      },
+      "label": {
+        "fontSize": "1em",
+        "color": "back"
+      },
+      "payoff": {
+        "fontSize": "1em",
+        "color": "black",
+        "negativeColor": "#b60000"
+      }
+    },
+    "probability": {
+      "fontSize": "1em",
+      "color": "#0000d7"
+    },
+    "title": {
+      "fontSize": "16px",
+      "fontWeight": "bold",
+      "fontStyle": "normal",
+      "color": "#000000",
+      "margin": {
+        "top": 15,
+        "bottom": 10
+      }
+    },
+    "description": {
+      "show": true,
+      "fontSize": "12px",
+      "fontWeight": "bold",
+      "fontStyle": "normal",
+      "color": "#000000",
+      "margin": {
+        "top": 5,
+        "bottom": 10
+      }
+    }
+  },
+  "trees": [
+    {
+      "computed": {
+        "expected-value-maximization": {
+          "childrenPayoff": "140000",
+          "payoff": "140000",
+          "optimal": true
+        }
+      },
+      "childEdges": [
+        {
+          "computed": {
+            "expected-value-maximization": {
+              "probability": 0,
+              "optimal": false
+            }
+          },
+          "name": "traditional",
+          "payoff": "-100000",
+          "childNode": {
+            "computed": {
+              "expected-value-maximization": {
+                "childrenPayoff": "220000",
+                "payoff": "120000"
+              }
+            },
+            "childEdges": [
+              {
+                "computed": {
+                  "expected-value-maximization": {
+                    "probability": "4/5"
+                  }
+                },
+                "name": "moderate increase",
+                "probability": "0.8",
+                "payoff": "200000",
+                "childNode": {
+                  "computed": {
+                    "expected-value-maximization": {
+                      "aggregatedPayoff": "100000",
+                      "probabilityToEnter": 0,
+                      "payoff": "200000"
+                    }
+                  },
+                  "childEdges": [],
+                  "name": "",
+                  "location": {
+                    "x": 460,
+                    "y": 20
+                  },
+                  "type": "terminal"
+                }
+              },
+              {
+                "computed": {
+                  "expected-value-maximization": {
+                    "probability": "1/5"
+                  }
+                },
+                "name": "large increase",
+                "probability": "0.2",
+                "payoff": "300000",
+                "childNode": {
+                  "computed": {
+                    "expected-value-maximization": {
+                      "aggregatedPayoff": "200000",
+                      "probabilityToEnter": 0,
+                      "payoff": "300000"
+                    }
+                  },
+                  "childEdges": [],
+                  "name": "",
+                  "location": {
+                    "x": 460,
+                    "y": 110
+                  },
+                  "type": "terminal"
+                }
+              }
+            ],
+            "name": "Effect of\npromotion",
+            "location": {
+              "x": 240,
+              "y": 64.99999999999999
+            },
+            "type": "chance"
+          }
+        },
+        {
+          "computed": {
+            "expected-value-maximization": {
+              "probability": 1,
+              "optimal": true
+            }
+          },
+          "name": "application",
+          "payoff": "-250000",
+          "childNode": {
+            "computed": {
+              "expected-value-maximization": {
+                "childrenPayoff": "390000",
+                "payoff": "140000",
+                "optimal": true
+              }
+            },
+            "childEdges": [
+              {
+                "computed": {
+                  "expected-value-maximization": {
+                    "probability": "2/5",
+                    "optimal": true
+                  }
+                },
+                "name": "yes",
+                "probability": "0.4",
+                "payoff": "0",
+                "childNode": {
+                  "computed": {
+                    "expected-value-maximization": {
+                      "childrenPayoff": "825000",
+                      "payoff": "825000",
+                      "optimal": true
+                    }
+                  },
+                  "childEdges": [
+                    {
+                      "computed": {
+                        "expected-value-maximization": {
+                          "probability": "1/4",
+                          "optimal": true
+                        }
+                      },
+                      "name": "large",
+                      "probability": "0.25",
+                      "payoff": "300000",
+                      "childNode": {
+                        "computed": {
+                          "expected-value-maximization": {
+                            "aggregatedPayoff": "50000",
+                            "probabilityToEnter": "1/10",
+                            "payoff": "300000",
+                            "optimal": true
+                          }
+                        },
+                        "childEdges": [],
+                        "name": "",
+                        "location": {
+                          "x": 680,
+                          "y": 173
+                        },
+                        "type": "terminal"
+                      }
+                    },
+                    {
+                      "computed": {
+                        "expected-value-maximization": {
+                          "probability": "3/4",
+                          "optimal": true
+                        }
+                      },
+                      "name": "very large",
+                      "probability": "0.75",
+                      "payoff": "1000000",
+                      "childNode": {
+                        "computed": {
+                          "expected-value-maximization": {
+                            "aggregatedPayoff": "750000",
+                            "probabilityToEnter": "3/10",
+                            "payoff": "1000000",
+                            "optimal": true
+                          }
+                        },
+                        "childEdges": [],
+                        "name": "",
+                        "location": {
+                          "x": 680,
+                          "y": 263
+                        },
+                        "type": "terminal"
+                      }
+                    }
+                  ],
+                  "name": "European Capital\nof Culture effect",
+                  "location": {
+                    "x": 460,
+                    "y": 218
+                  },
+                  "type": "chance"
+                }
+              },
+              {
+                "computed": {
+                  "expected-value-maximization": {
+                    "probability": "3/5",
+                    "optimal": true
+                  }
+                },
+                "name": "no",
+                "probability": "0.6",
+                "payoff": "100000",
+                "childNode": {
+                  "computed": {
+                    "expected-value-maximization": {
+                      "aggregatedPayoff": "-150000",
+                      "probabilityToEnter": "3/5",
+                      "payoff": "100000",
+                      "optimal": true
+                    }
+                  },
+                  "childEdges": [],
+                  "name": "",
+                  "location": {
+                    "x": 460,
+                    "y": 308
+                  },
+                  "type": "terminal"
+                }
+              }
+            ],
+            "name": "Application\napproved",
+            "location": {
+              "x": 240,
+              "y": 263
+            },
+            "type": "chance"
+          }
+        }
+      ],
+      "name": "Promotional\naction",
+      "location": {
+        "x": 20,
+        "y": 164
+      },
+      "type": "decision"
+    }
+  ]
+}
