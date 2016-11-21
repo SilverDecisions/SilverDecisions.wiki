@@ -13,7 +13,7 @@ Go to http://www.silverdecisions.pl/ and Run the application.
 
 To start creating the tree simply press right mouse button anywhere in the white plotting canvas. Choose *Add Decision Node* option from the context menu and you will see the first node on the canvas. Then add two *chance nodes* by right-clicking on the *decision node* and choosing *Add Chance Node* option from the context menu. Now you should see the following graph:
 
-![First created nodes](https://github.com/bkamins/SilverDecisions/wiki/decisiontree@2016.11.20_23.47.33.png)<img src="https://github.com/bkamins/SilverDecisions/wiki/decisiontree@2016.11.20_23.47.33.png" height="24">
+![First created nodes]<img src="https://github.com/bkamins/SilverDecisions/wiki/decisiontree@2016.11.20_23.47.33.png" height="100">
 
 # What is a decision tree?
 
