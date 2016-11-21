@@ -23,7 +23,7 @@ Fully detailed guide on creating decision trees with SilverDecisions as well as 
 
 Sequentiality and uncertainty are inherent in practical decision making. The former means that decision makers have to consider multi-staged strategies, encompassing several actions following one another, rather than only a single action. The latter, that a decision makers's payoffs depend not only on actions but also on exogenous events (states of the world), which may often be perceived as random. The actions and reactions are usually intertwined, further complicating the picture. Decision trees are used as a model that helps to discover, understand, and communicate the structure of such decision problems.
 
-A simple decision tree created with SilverDecisions is presented below (you can run SilverDecisions file containing this tree <a href="http://silverdecisions.pl/SilverDecisions.html?LOAD_SD_TREE_JSON=https://raw.githubusercontent.com/wiki/bkamins/SilverDecisions/decisiontree%402016.11.18_23.38.14.json" target="_blank">here</a>).
+A simple decision tree created with SilverDecisions is presented below (you can run SilverDecisions file containing this tree [here](http://silverdecisions.pl/SilverDecisions.html?LOAD_SD_TREE_JSON=https://raw.githubusercontent.com/wiki/bkamins/SilverDecisions/decisiontree%402016.11.18_23.38.14.json)).
 
 ![A simple decision tree](https://github.com/bkamins/SilverDecisions/wiki/decisiontree@2016.11.18_23.51.49.png)
    
