@@ -11,6 +11,10 @@
 # How to start using SilverDecisions?
 Go to http://www.silverdecisions.pl/ and Run the application.
 
+To start creating the tree simply press right mouse button anywhere in the white plotting canvas. Choose *Add Decision Node* option from the context menu and you will see the first node on the canvas. Then add two *chance nodes* by right-clicking on the *decision node* and choosing *Add Chance Node* option from the context menu. Now you should see the following graph:
+
+![First created nodes](https://github.com/bkamins/SilverDecisions/wiki/decisiontree@2016.11.20_23.47.33.png)
+
 # What is a decision tree?
 
 Sequentiality and uncertainty are inherent in practical decision making. The former means that decision makers have to consider multi-staged strategies, encompassing several actions following one another, rather than only a single action. The latter, that a decision makers's payoffs depend not only on actions but also on exogenous events (states of the world), which may often be perceived as random. The actions and reactions are usually intertwined, further complicating the picture. Decision trees are used as a model that helps to discover, understand, and communicate the structure of such decision problems.
