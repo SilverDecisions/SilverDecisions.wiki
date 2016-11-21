@@ -92,12 +92,19 @@ Look at the toolbar. There are three layout options on the right: `manual`, `tre
 
 Some other layout options may be found on the left in `Layout` panel. You can change there the horizontal and vertical margin by simply left-clicking on the slider and moving it to the left or right. If you move the *horizontal margin* slider to the right you will see that the left canvas margin gets wider. Try moving the *vertical margin* slider to the right - see the top margin gets wider. Within layout panel *nodes' size* and *edges' slant* can be also controlled. By moving the *node size* slider you can scale the nodes and by moving the *edge slant* slider you may control the maximum slant for plotting the sloping part of the edge.
 
-Some advanced layout options may be found in `SETTINGS` panel in toolbar.
-- In `General` settings the font family and size might be changed by typing values to the boxes. Try typing 'Arial black' to *font family* box and '9px' to *font size* box. See, the text on the tree has changed. Font weight and font size might might be adjusted by selecting the option from the menu.
-- In the next two sections the `Payoff number format`and `Probability number format` may be changed. 
-- `Node` part enables setting different graphical options for different nodes: decision ones, chance ones and terminal ones. Moreover, you may set an unique color and a size of an optimal node too.
+Some advanced settings options may be found in `SETTINGS` panel in toolbar.
+- In `General` section the font family and size as well as *Number format locale* might be changed by typing values to the boxes. Try typing 'Arial black' to *font family* box and '9px' to *font size* box. See, the text on the tree has changed. Font weight and font size might be adjusted by selecting one of the options from the menu. 
+- In the next two sections the `Payoff number format`and `Probability number format` may be changed, including number style, number style, fractions digits or colour. 
+- `Node` part enables setting different graphical options for different nodes: decision ones, chance ones and terminal ones. Moreover, unique stroke width and color can be adjusted for all the nodes on the optimal path too.
 - In `Edge` section analogous changes can be made.
 - Finally, the `Diagram title` includes the font, margin and subtitle options.
+
+## Tree export and import
+
+First few toolbar actions correspond to creating new diagram (note that this option clears the whole diagram), opening an existing diagram or to saving the current one. By clicking on `Open an existing diagram` you can load an already created tree from your disk. Note that only files saved in [JSON](https://en.wikipedia.org/wiki/JSON) format might be loaded to the application. To save your tree just click on `Save current diagram` option - the tree is automatically saved to disk in JSON format to a download folder set in your browser. The next toolbar panel enables exporting the graphical diagram to [PNG](https://en.wikipedia.org/wiki/Portable_Network_Graphics) or [SVG](https://en.wikipedia.org/wiki/Scalable_Vector_Graphics) format.
+
+In this section you have learned how to create decision trees and how to edit the layout with SilverDecisions. For further detailed information about all the application options and functionality please read the descriptions below. 
+
 
 [Back to top](https://github.com/bkamins/SilverDecisions/wiki/Documentation#table-of-contents)
 
