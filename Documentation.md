@@ -27,6 +27,9 @@ A simple decision tree created with SilverDecisions is presented below (you can 
 
 <p align = "center"><img src ="https://github.com/bkamins/SilverDecisions/wiki/decisiontree@2016.11.18_23.51.49.png">
 </p>   
+
+## Decision tree model
+
 Decision tree model describes and visualizes a *sequential* decision problems under *uncertainty* in a tree-like diagram. This means that decision trees may be useful in such problems:
 - the decision maker takes several actions following one another,
 - the states of the world may differ based on the decisions that have already been made,
@@ -61,15 +64,15 @@ The application runs in the browser. Simply go to [SilverDecisions site](http://
 The software was tested under Windows, Linux and OS X and should work on them. The default browser we develop for is Chrome, however it should also work under other major browsers (Firefox, Safari, Opera, IE, Edge). If you find a bug under your browser please file an [issue](https://github.com/bkamins/SilverDecisions/issues). Currently there are known problems with several functionalities on IE and Edge and we are working on them.
 
 ## How to edit the tree
-Here we describe basic steps that lead to creation of the _A Simple Investmen Decision Model_ tree presented at the beginning of this guide.
+Here we describe basic steps that lead to creation of  _A Simple Investmen Decision Model_ tree presented at the beginning of this guide.
 
 1. When you start the application the plotting canvas is empty.
 2. Press right mouse button anywhere in the plotting canvas. The context menu will pop-up. Choose _Add Decision Node_ option.
 3. Observe that there are `!!` marks at top-right side of the decision node. This means that the tree is not proper (it is not allowed to have decision node without child nodes).
-4. Select decision node by left-clicking on it. In left panel *Decision Node* dialog has appeared. Enter `Investment decision` text into it. Observe that you can press <kbd>Enter</kbd> after the word `Investment` to add a newline to the text.
-5. Now we will add tree title. Left-click on `Details` option in left panel and write text `A Simple Investmen Decision Model` in title box. A title of the decision tree appears in plotting canvas. Observe that now the decision node we have edited became deselected and its properties dialog has disappeared from the left panel.
+4. Select decision node by left-clicking on it. In left panel *Decision Node* dialog has appeared. Enter `Investment decision` text into it. Observe that you can press <kbd>Enter</kbd> after the word `Investment` to add a new line to the text.
+5. Now we will add tree title. Left-click on `Details` option in left panel and write text `A Simple Investmen Decision Model` in the title box. A title of the decision tree appears in plotting canvas. Observe that now the decision node we have edited became deselected and its properties dialog has disappeared from the left panel.
 6. Now we want to add two chance nodes as children of the decision node. You can add the two child nodes by either left-clicking on the decision node again and pressing <kbd>Ctrl-Alt-C</kbd> twice or right clicking on the decision node and selecting _Add Chance Node_ option from the context menu.
-7. Now that you know how to add and edit the nodes of the tree the last thing to learn is how to edit the edges of the decision tree. There are two ways to do it. Observe that now the decision node is still selected. Therefore in left panel you can notice that you have a list of all edges coming out of it. You can edit their payoffs and labels. Type the label 'Company A' and the payoff '-100' in `Edge #1` boxes. Then complete the `Edge #2` boxes. Note, that you may use <kbd>TAB</kbd> to move to the next box. The other way to edit edge properties is to simply left-click on the edge you want to edit. It then becomes highlighted and in left panel an *Edge* dialog appears that allows to edit the properties of this edge.
+7. Now that you know how to add and edit the nodes of the tree the last thing to learn is how to edit the edges. There are two ways to do it. Observe that now the decision node is still selected. Therefore in left panel you can notice the list of all edges coming out of it. You can edit their payoffs and labels. Type the label 'Company A' and the payoff '-100' in `Edge #1` boxes. Then complete the `Edge #2` boxes too. Note, that you may use <kbd>TAB</kbd> to move to the next box. The other way to edit edge properties is to simply left-click on the edge you want to edit. It then becomes highlighted and in a left panel an *Edge* dialog appears. The properties of this edge can be modified there.
 8. Now you can finish creating the tree presented in this guide by adding the remaining terminal nodes and assigning proper values to the payoffs and probabilities of the edges.
 
 This is all you have to know to start using SilverDecisions. You can learn all the advanced options of SilverDecisions by reading the descriptions below (there are a lot of options that speed up editing of the tree: copy/paste functionality, keyboard shortcuts, undo/redo, changing the look-and-feel of the tree, saving it as a JSON file or image, changing the layout of the tree etc.).
@@ -78,9 +81,9 @@ This is all you have to know to start using SilverDecisions. You can learn all t
 Currently SilverDecisions supports only maximization of expected value of decisions.
 When you look at the tree, if it is proper, the optimal path in the tree is highlighted in green by default. In our example above it is the upper branch.
 
-Under the decision and chance nodes of the tree the presented number is the expected value of the payoff in this node collected from their subtree assuming the optimal decision is taken. For instance in the leftmost decision node we have $25, which means that under the optimal decision we can expect to get this value in our problem. Similarly value of $90 under lower chance node means that the expected payoff from the subtree starting in this node is 90.
+Right under each decision and chance node of the tree there is the number that represents the expected value of the payoff in this node. It is calculated by collecting all the expected values from the node's subtree assuming the optimal decision is taken. For instance in the leftmost decision node we have $25, which means that under the optimal decision we can expect to get this value in our problem. Similarly value of $90 under lower chance node means that the expected payoff from the subtree starting in this node is 90.
 
-Terminal nodes are annotated in a bit different way. To their right we get two values the higher is an aggregate payoff in the tree starting from the root that would be collected if we ended up in a given node (e.g. $200 in the third node from the top on our example tree). The lower value is the probability that we will actually end up in this terminal node. It is 0.00 in the third node from the top as it is not on the optimal path (it will be never selected because the upper branch of the tree is optimal). On the other hand the probabilities in upper two terminal nodes are positive as they can be selected.
+Terminal nodes are annotated in a bit different way. On their right there are two values: the higher is an aggregate payoff of the whole path of the tree starting from the root, that would be collected if we ended up in a given node (e.g. look at the third node from the top on our example tree: $200 would be the payoff if one ends up in this node). The lower value is the probability that we will actually end up in this particular terminal node. For instance the probability of 0.00 in the third node from the top means this is not the optimal path (it will be never selected because the upper branch of the tree is preferred). On the other hand the probabilities in upper two terminal nodes are positive as they lay on the *optimal path*.
 
 Finally we have the values on the edges. They represent respectively the payoff of selecting the given edge and the probability that the edge will be selected from its parent node. In chance nodes this value can be edited. In decision nodes this value is a result of optimization.
 
