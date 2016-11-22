@@ -81,30 +81,30 @@ This is all you have to know to start using SilverDecisions. You can learn all t
 Currently SilverDecisions supports only maximization of expected value of decisions.
 When you look at the tree, if it is proper, the optimal path in the tree is highlighted in green by default. In our example above it is the upper branch.
 
-Right under each decision and chance node of the tree there is the number that represents the expected value of the payoff in this node. It is calculated by collecting all the expected values from the node's subtree assuming the optimal decision is taken. For instance in the leftmost decision node we have $25, which means that under the optimal decision we can expect to get this value in our problem. Similarly value of $90 under lower chance node means that the expected payoff from the subtree starting in this node is 90.
+Under each decision and chance node of the tree there is the number that represents the expected value of the payoff in this node. It is calculated by collecting all the expected values from the node's subtree assuming the optimal decision is taken. For instance in the leftmost decision node we have $25, which means that under the optimal decision we can expect to get this value in our problem. Similarly value of $90 under lower chance node means that the expected payoff from the subtree starting in this node is 90.
 
-Terminal nodes are annotated in a bit different way. On their right there are two values: the higher is an aggregate payoff of the whole path of the tree starting from the root, that would be collected if we ended up in a given node (e.g. look at the third node from the top on our example tree: $200 would be the payoff if one ends up in this node). The lower value is the probability that we will actually end up in this particular terminal node. For instance the probability of 0.00 in the third node from the top means this is not the optimal path (it will be never selected because the upper branch of the tree is preferred). On the other hand the probabilities in upper two terminal nodes are positive as they lay on the *optimal path*.
+Terminal nodes are annotated in a bit different way. On their right there are two values: the higher is an aggregate *payoff* of the whole path of the tree starting from the root, that would be collected if we end up in a given node (e.g. look at the third node from the top on our example tree: $200 would be the payoff if one ends up in this node). The lower value is the probability that we will actually end up in this particular terminal node. For instance the probability of 0.00 in the third node from the top means this is not the optimal path (it will never be selected because the upper branch of the tree is preferred). On the other hand the probabilities in upper two terminal nodes are positive as they lay on the *optimal path*.
 
 Finally we have the values on the edges. They represent respectively the payoff of selecting the given edge and the probability that the edge will be selected from its parent node. In chance nodes this value can be edited. In decision nodes this value is a result of optimization.
 
 **Notice**: If there are several branches coming out of a decision node that are equally good (have the same expected value) _all of them_ will be highlighted in green by default as optimal and _all of the edges_ coming out from this decision node that are on optimal path will have their probability set to 1.00.
 
 ## How to change the layout of the tree?
-Once you have built the tree and you know how to read it, it is time to learn some layout options.
-Look at the toolbar. There are three layout options on the right: `manual`, `tree` (default) and `cluster`. Click on the first one. Now, you are allowed to manually place the nodes. Just left-click on any node and hold the button: now you can move this node. Then, let us try to change the position of the whole tree. Place the mouse cursor somewhere on the canvas, click and hold down the left button of the mouse and select the entire tree. When entire graph is selected the colors of its nodes get darker. Now just left-click on any node, hold the button and move the tree. Note that you are allowed to position the nodes and the tree only if `MANUAL` layout is selected. `TREE` and `CLUSTER` are automatic layouts of nodes of the tree nodes aligned respectively to the left or to the right. By changing the layout again to `TREE` or`CLUSTER` your decision tree will be automatically aligned again.
+Once you know how to built the tree and how to read it, it is time to take a look at the layout options.
+There are three layout options on the right of the toolbar: `manual`, `tree` (default) and `cluster`. Click on the first one. Now, you are allowed to manually place the nodes. Just left-click on any node, hold the button and move that node. Then, let us try to change the position of the whole tree. Place the mouse cursor somewhere on the canvas, click and hold down the left button of the mouse to select the entire tree. When entire graph is selected the colors of its nodes get darker. Now just left-click on any node, hold the button and move the tree. Note that you are allowed to position the nodes and the tree only if `MANUAL` layout is selected. `TREE` and `CLUSTER` are automatic layouts of nodes of the tree nodes aligned respectively to the left or to the right. By changing the layout again to `TREE` or`CLUSTER` your decision tree will be automatically aligned again.
 
 Some other layout options may be found on the left in `Layout` panel. You can change there the horizontal and vertical margin by simply left-clicking on the slider and moving it to the left or right. If you move the *horizontal margin* slider to the right you will see that the left canvas margin gets wider. Try moving the *vertical margin* slider to the right - see the top margin gets wider. Within layout panel *nodes' size* and *edges' slant* can be also controlled. By moving the *node size* slider you can scale the nodes and by moving the *edge slant* slider you may control the maximum slant for plotting the sloping part of the edge.
 
-Some advanced settings options may be found in `SETTINGS` panel in toolbar.
-- In `General` section the font family and size as well as Number format locale might be changed by typing values to the boxes. Try typing 'Arial black' to *font family* box and '9px' to *font size* box. See, the text on the tree has changed. Number format locale requires typing the country code to adjust an appropriate format. Font weight and font size might be changed by selecting one of the options from the menu. 
-- In the next two sections the `Payoff number format`and `Probability number format` may be adjusted, including number style, number style, fractions digits or colour. For payoffs you can additionally change grouping separators option and the currency including the way it is displayed (symbol/code/name). Probability numbers may be displayed as decimals or percentages.
-- `Node` part enables setting different graphical options for different nodes: decision ones, chance ones and terminal ones. Moreover, unique stroke width and color can be adjusted for all the nodes on the optimal path too.
-- In `Edge` section analogous changes can be made.
+More advanced settings options may be found in `SETTINGS` panel in toolbar.
+- In `General` section font family and size as well as number format locale might be changed by typing values to suitable boxes. Try typing 'Arial black' to *font family* box and '9px' to *font size* box. See, the text on the tree has changed. *Number format locale* requires typing the country code to adjust an appropriate format. *Font weight* and *font size* might be changed by selecting one of the options from the context menu. 
+- In the next two sections the `Payoff number format`and `Probability number format` may be adjusted, including *number style*, *fractions digits* or *colour*. For payoffs you can additionally change *grouping separators* and *currency* options including the way currency is displayed (symbol/code/name). Probability numbers may be displayed as decimals or percentages in different size or colour.
+- `Node` part enables setting different graphical options for different nodes: decision ones, chance ones and terminal ones. Moreover, unique stroke width and color can be also adjusted for all the nodes on the optimal path.
+- In `Edge` section analogous modifications can be made.
 - Finally, the `Diagram title` includes the font, margin and subtitle options.
 
 ## Tree export and import
 
-First few toolbar actions correspond to creating new diagram (note that this option clears the whole diagram), opening an existing diagram or to saving the current one. By clicking on `Open an existing diagram` you can load an already created tree from your disk. Note that only files saved in [JSON](https://en.wikipedia.org/wiki/JSON) format might be loaded to the application. To save your tree just click on `Save current diagram` option - the tree is automatically saved to disk in JSON format to a download folder set in your browser. The next toolbar panel enables exporting the graphical diagram to [PNG](https://en.wikipedia.org/wiki/Portable_Network_Graphics) or [SVG](https://en.wikipedia.org/wiki/Scalable_Vector_Graphics) format.
+First few toolbar actions correspond to creating new diagram (note that this option clears the whole diagram), opening an existing diagram or saving the current one. By clicking on `Open an existing diagram` you can load an already created tree from your disk. Note that only files saved in [JSON](https://en.wikipedia.org/wiki/JSON) format might be loaded to the application. To save your tree just click on `Save current diagram` option - the tree is then automatically saved to disk in JSON format to a download folder set in your browser. The next toolbar panel enables exporting the graphical diagram to [PNG](https://en.wikipedia.org/wiki/Portable_Network_Graphics) or [SVG](https://en.wikipedia.org/wiki/Scalable_Vector_Graphics) format.
 
 In this section you have learned how to work with SilverDecisions. For further detailed information about all the application options and functionality please read the descriptions below. 
 
@@ -113,7 +113,7 @@ In this section you have learned how to work with SilverDecisions. For further d
 
 # Basic actions supported by SilverDecisions
 ## Mouse actions:
-- left mouse button: node selection (you can select multiple nodes by left-clicking and moving the mouse)
+- left mouse button: node and edges selection (you can select multiple objects by left-clicking on the canvas and moving the mouse)
 - right mouse button: context menu (adding/manipulating nodes)
 - left mouse double click on a node: select a subtree
 
@@ -138,25 +138,25 @@ In this section you have learned how to work with SilverDecisions. For further d
 
 ## Details
 - Title: type the title for the diagram
-- Description: type the description for the diagram - it is displayed right under the title in a smaller font size (can span multiple lines)
+- Description: type the description for the diagram - it is displayed right under the title in a smaller font size (can span multiple lines by pressing <kbd>enter</kbd>)
 
 ## Decision/Chance/Terminal Node
 Is shown only if node is selected
 
 ### Decision Node
-- Label: type the *decision name*  (can span multiple lines)
-- Labels and payoffs of specified edges *(is shown only if some edges emanate from the decision node)*
+- Label: type the *decision name*  (can span multiple lines by pressing <kbd>enter</kbd>)
+- Connections: Labels and payoffs of specified edges *(is shown only if some edges emanate from the decision node)*
 
 ### Chance Node
-- Label: type the *event name*  (can span multiple lines)
+- Label: type the *event name*  (can span multiple lines by pressing <kbd>enter</kbd>)
 - Connections: Labels, payoffs and probabilities of specified edges *(is shown only if some edges emanate from the chance node)*
 
 ### Terminal Node
-- Label: type the *endpoint name* (can span multiple lines)
+- Label: type the *endpoint name* (can span multiple lines by pressing <kbd>enter</kbd>)
 
 ## Edge
 Is shown only if edge is selected
-- Label: type *action name* or *reaction name*  (can span multiple lines)
+- Label: type *action name* or *reaction name*  (can span multiple lines by pressing <kbd>enter</kbd>)
 - Payoff: type the value of specified action/reaction
 - Probability: type the probability of specified reaction *(is shown only for chance nodes)*
 
@@ -164,7 +164,7 @@ Is shown only if edge is selected
 
 # Toolbar actions
 - New diagram: clears canvas and starts an empty new diagram
-- Open existing diagram: loads existing diagram from disk
+- Open existing diagram: loads existing diagram from disk 
 - Save current diagram: saves current diagram to disk
 - PNG: saves current diagram in PNG format
 - SVG: saves current diagram in SVG format
@@ -177,7 +177,7 @@ Is shown only if edge is selected
 - About: open dialog box containing concise information about SilverDecisions 
 
 ## Important note about saving files
-Saving diagram, export to PNG/SVG use default browser settings for saving files. The default saved file name format is `decisiontree@YYYY.MM.DD_HH.MM.SS.[JSON|PNG|SVG]`. If you want to change this name (_save as_ action) you have to adjust settings of your browser (e.g. in Chrome this is enabled in Settings/Advanced settings/Downloads section).
+Saving diagram and export to PNG/SVG use default browser settings for saving files. The default saved file name format is `decisiontree@YYYY.MM.DD_HH.MM.SS.[JSON|PNG|SVG]`. If you want to change this name (_save as_ action) you have to adjust settings of your browser (e.g. in Chrome this is enabled in Settings/Advanced settings/Downloads section). All the files are saved/exported to the default downloads repository set in your browser.
 
 [Back to top](https://github.com/bkamins/SilverDecisions/wiki/Documentation#table-of-contents)
 
