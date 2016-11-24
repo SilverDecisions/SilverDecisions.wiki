@@ -189,12 +189,12 @@ Saving diagram and export to PNG/SVG use default browser settings for saving fil
   - Font style - 4 options may be chosen from the context menu: *normal (default), *italic* and *oblique*
   - Number format locale - to adjust your country number format type the country code - *en* is defaulted
 - Payoff number format
-  - Style
-  - Currency display
-  - Currency
-  - Minimum fraction digits
-  - Maximum fraction digits
-  - Use grouping separators
+  - Style - currency (default) or decimal can be chosen
+  - Currency display - currency *symbol* (default), *code* or *name* can be chosen
+  - Currency - can be set by typing the currency code, *EUR* by default
+  - Minimum fraction digits - can be changed by typing the value or by clicking on the small arrows on the right, 0 by default
+  - Maximum fraction digits - can be changed by typing the value or by clicking on the small arrows on the right, 2 by default
+  - Use grouping separators - to remove the thousands separators just uncheck the box
 - Probability number format 
   - Style
   - Minimum fraction digits
