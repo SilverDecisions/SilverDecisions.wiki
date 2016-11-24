@@ -183,11 +183,11 @@ Saving diagram and export to PNG/SVG use default browser settings for saving fil
 
 # Settings
 - General
-  - Font family
-  - Font size
-  - Font weigth
-  - Font style
-  - Number format locale
+  - Font family - typeface that will be applied to the text on the diagram and title/subtitle (sans-serif defaulted)
+  - Font size - set size of the whole text on the diagram - 12px by default
+  - Font weight - 4 options may be chosen from the context menu: *normal* (default), *bold*, *lighter* and *bolder*
+  - Font style - 4 options may be chosen from the context menu: *normal (default), *italic* and *oblique*
+  - Number format locale - to adjust your country number format type the country code - *en* is defaulted
 - Payoff number format
   - Style
   - Currency display
@@ -247,7 +247,7 @@ Saving diagram and export to PNG/SVG use default browser settings for saving fil
       - Negative color
 - Diagram title
   - Font size
-  - Font weigth
+  - Font weight
   - Font style
   - Font color
   - Margin
