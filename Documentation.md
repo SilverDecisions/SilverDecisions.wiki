@@ -192,43 +192,43 @@ Saving diagram and export to PNG/SVG use default browser settings for saving fil
   - Style - currency (default) or decimal can be chosen
   - Currency display - currency *symbol* (default), *code* or *name* can be chosen
   - Currency - can be set by typing the currency code, *EUR* by default
-  - Minimum fraction digits - can be changed by typing the value or by clicking on the small arrows on the right, 0 by default
-  - Maximum fraction digits - can be changed by typing the value or by clicking on the small arrows on the right, 2 by default
+  - Minimum fraction digits - can be changed by typing the value or by clicking on the spinner on the right, 0 by default
+  - Maximum fraction digits - can be changed by typing the value or by clicking on the spinner on the right, 2 by default
   - Use grouping separators - to remove the thousands separators just uncheck the box
 - Probability number format 
-  - Style
-  - Minimum fraction digits
-  - Maximum fraction digits
-  - Font size
-  - Color
+  - Style - *decimal* (default) or *percent* can be chosen from the context menu
+  - Minimum fraction digits - can be changed by typing the value or by clicking on the spinner on the right, 2 by default
+  - Maximum fraction digits - can be changed by typing the value or by clicking on the spinner on the right, 3 by default
+  - Font size - set size of probability number format in em unit
+  - Color - probability number color, blue by default
 - Node
-  - Stroke width
+  - Stroke width - set stroke width for all the nodes that do not lay on an optimal path, 1px by default
   - Optimal
-    - Stroke width
-    - Color
+    - Stroke width - set stroke width for all the nodes that belong to an optimal path, 1.5px by default 
+    - Color - set color for all the nodes' strokes that belong to an optimal path, green by default 
   - Label
-    - Label font size
-    - Label color
+    - Label font size - font size for nodes' labels in em units, 1em by default
+    - Label color - font color for nodes' labels, black by default
   - Payoff
-    - Font size
-    - Color
-    - Negative color
+    - Font size - font size for nodes' payoffs in em units, 1em by default
+    - Color -  font color for positive payoffs in nodes, green by default.
+    - Negative color - font color for negative payoffs in nodes, red by default.
   - Decision node
-    - Fill color
-    - Stroke color
-    - Selected fill color
+    - Fill color - fill color for decision nodes, red by default
+    - Stroke color - stroke color for decision nodes, brown by default. Please note that stroke color for optimal path might differ in the accordance with *optimal node* settings
+    - Selected fill color - fill color for selected decision nodes, dark red by default
   - Chance node
-    - Fill color
-    - Stroke color
-    - Selected fill color
+    - Fill color - fill color for chance nodes, yellow by default
+    - Stroke color - stroke color for chance nodes, dark green by default. Please note that stroke color for optimal path might differ in the accordance with *optimal node* settings
+    - Selected fill color - fill color for selected chance nodes, dark yellow by default
   - Terminal node
-    - Fill color
-    - Stroke color
-    - Selected fill color
+    - Fill color - fill color for terminal nodes, light green by default
+    - Stroke color - stroke color for terminal nodes, black by default. Please note that stroke color for optimal path might differ in the accordance with *optimal node* settings
+    - Selected fill color - fill color for selected terminal nodes, dark green by default
     - Payoff
-      - Font size
-      - Color
-      - Negative color
+      - Font size - font size for terminal nodes' payoffs in em units, 1em by default
+      - Color -  font color for positive payoffs in terminal nodes, black by default.
+      - Negative color - font color for negative payoffs in nodes, red by default.
 - Edge
   - Color
   - Stroke width
