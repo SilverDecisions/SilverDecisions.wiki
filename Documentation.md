@@ -112,12 +112,12 @@ In this section you have learned how to work with SilverDecisions. For further d
 [Back to top](https://github.com/bkamins/SilverDecisions/wiki/Documentation#table-of-contents)
 
 # Basic actions supported by SilverDecisions
-## Mouse actions:
+### Mouse actions:
 - left mouse button: node and edges selection (you can select multiple objects by left-clicking on the canvas and moving the mouse)
 - right mouse button: context menu (adding/manipulating nodes)
 - left mouse double click on a node: select a subtree
 
-## Keyboard shortcuts
+### Keyboard shortcuts
 - Del: delete selected nodes
 - Ctrl-C/X: copy/cut selected nodes
 - Ctrl-V: paste copied nodes as a subtree of a selected node
@@ -128,7 +128,7 @@ In this section you have learned how to work with SilverDecisions. For further d
 
 # Actions in left panel
 
-## Layout
+### Layout
 - Horizontal margin: set margin from the left of the canvas of the diagram
 - Vertical margin: set margin from the top of the canvas of the diagram
 - Node size: set the scaling of the nodes
@@ -136,25 +136,25 @@ In this section you have learned how to work with SilverDecisions. For further d
 - Width: horizontal separation of nodes of the tree
 - Height: vertical separation of nodes of the tree
 
-## Details
+### Details
 - Title: type the title for the diagram
 - Description: type the description for the diagram - it is displayed right under the title in a smaller font size (can span multiple lines by pressing <kbd>enter</kbd>)
 
-## Decision/Chance/Terminal Node
+### Decision/Chance/Terminal Node
 Is shown only if node is selected
 
-### Decision Node
+#### Decision Node
 - Label: type the *decision name*  (can span multiple lines by pressing <kbd>enter</kbd>)
 - Connections: Labels and payoffs of specified edges *(is shown only if some edges emanate from the decision node)*
 
-### Chance Node
+#### Chance Node
 - Label: type the *event name*  (can span multiple lines by pressing <kbd>enter</kbd>)
 - Connections: Labels, payoffs and probabilities of specified edges *(is shown only if some edges emanate from the chance node)*
 
-### Terminal Node
+#### Terminal Node
 - Label: type the *endpoint name* (can span multiple lines by pressing <kbd>enter</kbd>)
 
-## Edge
+### Edge
 Is shown only if edge is selected
 - Label: type *action name* or *reaction name*  (can span multiple lines by pressing <kbd>enter</kbd>)
 - Payoff: type the value of specified action/reaction
@@ -163,18 +163,18 @@ Is shown only if edge is selected
 [Back to top](https://github.com/bkamins/SilverDecisions/wiki/Documentation#table-of-contents)
 
 # Toolbar actions
-- New diagram: clears canvas and starts an empty new diagram
-- Open existing diagram: loads existing diagram from disk 
-- Save current diagram: saves current diagram to disk
-- PNG: saves current diagram in PNG format
-- SVG: saves current diagram in SVG format
-- MANUAL: allow manual positioning of nodes of the tree
-- TREE: default, automatic layout of nodes of the tree aligned to the left
-- CLUSTER: automatic layout of nodes of the tree aligned to the right
-- Undo: undo last action
-- Redo: redo action that was undone
-- Settings: open diagram settings dialog box
-- About: open dialog box containing concise information about SilverDecisions 
+- **New diagram**: clears canvas and starts an empty new diagram
+- **Open existing diagram**: loads existing diagram from disk 
+- **Save current diagram**: saves current diagram to disk
+- **PNG**: saves current diagram in PNG format
+- **SVG**: saves current diagram in SVG format
+- **MANUAL**: allow manual positioning of nodes of the tree
+- **TREE**: default, automatic layout of nodes of the tree aligned to the left
+- **CLUSTER**: automatic layout of nodes of the tree aligned to the right
+- **Undo**: undo last action
+- **Redo**: redo action that was undone
+- **Settings**: open diagram settings dialog box
+- **About**: open dialog box containing concise information about SilverDecisions 
 
 ## Important note about saving files
 Saving diagram and export to PNG/SVG use default browser settings for saving files. The default saved file name format is `decisiontree@YYYY.MM.DD_HH.MM.SS.[JSON|PNG|SVG]`. If you want to change this name (_save as_ action) you have to adjust settings of your browser (e.g. in Chrome this is enabled in Settings/Advanced settings/Downloads section). All the files are saved/exported to the default downloads repository set in your browser.
@@ -182,90 +182,95 @@ Saving diagram and export to PNG/SVG use default browser settings for saving fil
 [Back to top](https://github.com/bkamins/SilverDecisions/wiki/Documentation#table-of-contents)
 
 # Settings
-- General
-  - Font family - typeface that will be applied to the text on the diagram and title/subtitle (sans-serif defaulted)
-  - Font size - set size of the whole text on the diagram - 12px by default
-  - Font weight - 4 options may be chosen from the context menu: *normal* (default), *bold*, *lighter* and *bolder*
-  - Font style - 4 options may be chosen from the context menu: *normal (default), *italic* and *oblique*
-  - Number format locale - to adjust your country number format type the country code - *en* is defaulted
-- Payoff number format
-  - Style - currency (default) or decimal can be chosen
-  - Currency display - currency *symbol* (default), *code* or *name* can be chosen
-  - Currency - can be set by typing the currency code, *EUR* by default
-  - Minimum fraction digits - can be changed by typing the value or by clicking on the spinner on the right, 0 by default
-  - Maximum fraction digits - can be changed by typing the value or by clicking on the spinner on the right, 2 by default
-  - Use grouping separators - to remove the thousands separators just uncheck the box
-- Probability number format 
-  - Style - *decimal* (default) or *percent* can be chosen from the context menu
-  - Minimum fraction digits - can be changed by typing the value or by clicking on the spinner on the right, 2 by default
-  - Maximum fraction digits - can be changed by typing the value or by clicking on the spinner on the right, 3 by default
-  - Font size - set size of probability number format in em unit
-  - Color - probability number color, blue by default
-- Node
-  - Stroke width - set stroke width for all the nodes that do not lay on an optimal path, 1px by default
-  - Optimal
-    - Stroke width - set stroke width for all the nodes that belong to an optimal path, 1.5px by default 
-    - Color - set color for all the nodes' strokes that belong to an optimal path, green by default 
-  - Label
-    - Label font size - font size for nodes' labels in em units, 1em by default
-    - Label color - font color for nodes' labels, black by default
-  - Payoff
-    - Font size - font size for nodes' payoffs in em units, 1em by default
-    - Color -  font color for positive payoffs in nodes, green by default.
-    - Negative color - font color for negative payoffs in nodes, red by default.
-  - Decision node
-    - Fill color - fill color for decision nodes, red by default
-    - Stroke color - stroke color for decision nodes, brown by default. Please note that stroke color for optimal path might differ in the accordance with *optimal node* settings
-    - Selected fill color - fill color for selected decision nodes, dark red by default
-  - Chance node
-    - Fill color - fill color for chance nodes, yellow by default
-    - Stroke color - stroke color for chance nodes, dark green by default. Please note that stroke color for optimal path might differ in the accordance with *optimal node* settings
-    - Selected fill color - fill color for selected chance nodes, dark yellow by default
-  - Terminal node
-    - Fill color - fill color for terminal nodes, light green by default
-    - Stroke color - stroke color for terminal nodes, black by default. Please note that stroke color for optimal path might differ in the accordance with *optimal node* settings
-    - Selected fill color - fill color for selected terminal nodes, dark green by default
-    - Payoff
-      - Font size - font size for terminal nodes' payoffs in em units, 1em by default
-      - Color -  font color for positive payoffs in terminal nodes, black by default.
-      - Negative color - font color for negative payoffs in nodes, red by default.
-- Edge
-  - Color
-  - Stroke width
-    - Optimal
-      - Stroke width
-      - Color
-    - Selected
-      - Stroke width
-      - Color
-    - Label
-      - Font size
-      - Color
-    - Payoff
-      - Font size
-      - Color
-      - Negative color
-- Diagram title
-  - Font size
-  - Font weight
-  - Font style
-  - Font color
-  - Margin
-    - Top
-    - Bottom
-  - Subtitle (diagram description)
-    - Show
-    - Font size
-    - Font weight
-    - Font style
-    - Color
-  - Margin top
+###General
+- **Font family**: typeface that will be applied to the text (on the diagram and in title/subtitle), *sans-serif* by default
+- **Font size**: size of the whole text on the diagram, *12px* by default
+- **Font weight**: 4 options may be chosen from the context menu: *normal* (default), *bold*, *lighter* and *bolder*
+- **Font style**: 3 options may be chosen from the context menu: *normal (default), *italic* and *oblique*
+- **Number format locale**: to adjust a given country number format, *country code* must be used - *en* is defaulted   
 
-... we are working on detailed options guide ...
+###Payoff number format
+- **Style**: *currency* (default) or *decimal* can be chosen
+- **Currency display**: currency *symbol* (default), *code* or *name* can be chosen
+- **Currency**: a specified currency may be set by typing the currency code, *EUR* by default
+- **Minimum fraction digits**: can be changed by typing the value or by clicking on the spinner on the right, *0* by default
+- **Maximum fraction digits**: can be changed by typing the value or by clicking on the spinner on the right, *2* by default
+- **Use grouping separators**: to remove the thousands separators just uncheck the box  
+
+###Probability number format
+- **Style**: *decimal* (default) or *percent* may be chosen from the context menu
+- **Minimum fraction digits**: can be changed by typing the value or by clicking on the spinner on the right, *2* by default
+- **Maximum fraction digits**: can be changed by typing the value or by clicking on the spinner on the right, *3* by default
+- **Font size**: probability number font size may be set in [em unit](https://en.wikipedia.org/wiki/Em_(typography)), *1em* by default
+- **Color**: probability number color can be chosen by clicking on the color stripe, *blue* by default
+
+###Node
+- **Stroke width**: stroke width settings for all the nodes that do not lay on an optimal path, *1px* by default
+- **Optimal**
+  - Stroke width: stroke width settings for all the nodes that belong to an optimal path, *1.5px* by default 
+  - Color: color settings for all the nodes' strokes that belong to an optimal path, *green* by default
+- **Label**
+  - Label font size: labels font size settings for all the nodes in [em unit](https://en.wikipedia.org/wiki/Em_(typography)), *1em* by default
+  - Label color: nodes' labels color, *black* by default
+- **Payoff**
+  - Font size: payoff font size settings for all the nodes' in [em unit](https://en.wikipedia.org/wiki/Em_(typography)), *1em* by default
+  - Color:  font color for positive payoffs in nodes, *green* by default
+  - Negative color: font color for negative payoffs in nodes, *red* by default
+- **Decision node**
+  - Fill color: fill color for decision nodes, *red* by default
+  - Stroke color: stroke color for decision nodes, *brown* by default. Note that stroke color for optimal path might differ in the accordance with *optimal node* settings
+  - Selected fill color: fill color for selected decision nodes, *dark red* by default
+- **Chance node**
+  - Fill color: fill color for chance nodes, *yellow* by default
+  - Stroke color: stroke color for chance nodes, *dark green* by default. Note that stroke color for optimal path might differ in the accordance with *optimal node* settings
+  - Selected fill color: fill color for selected chance nodes, *dark yellow* by default
+- **Terminal node**
+  - Fill color: fill color for terminal nodes, *light green* by default
+  - Stroke color: stroke color for terminal nodes, black by default. Note that stroke color for optimal path might differ in the accordance with *optimal node* settings
+  - Selected fill color: fill color for selected terminal nodes, *dark green* by default
+  - Payoff
+    - Font size: font size for terminal nodes' payoffs in [em unit](https://en.wikipedia.org/wiki/Em_(typography)), *1em* by default
+    - Color:  font color for positive payoffs in terminal nodes, *black* by default.
+    - Negative color: font color for negative payoffs in nodes, *red* by default.
+
+###Edge
+- **Color**: color for all the edges, *black* by default. Note that optimal edges' color might be different
+- **Stroke width**: edge width settings, *1.5* by default. Note that optimal edges' width might be different
+- **Optimal**
+  - Stroke width: optimal edges width settings, *2.4* by default
+  - Color: optimal edges color settings, *green* by default   
+- **Selected**
+  - Stroke width: selected edges width settings, *2.4* by default
+  - Color: selected edges color settings, *blue* by default
+- **Label**
+  - Font size: font size for edges' labels in [em unit](https://en.wikipedia.org/wiki/Em_(typography)), *1em* by default
+  - Color: color for edges' labels, *black* by default
+- **Payoff**
+  - Font size: font size for edges' payoffs in [em unit](https://en.wikipedia.org/wiki/Em_(typography)), *1em* by default
+  - Color: color for positive edges' payoffs, *black* by default
+  - Negative color: color for negative edges' payoffs, *red* by default
+
+###Diagram title
+- **Font size**: title font size, *16px* by default
+- **Font weight**: 4 options may be chosen from the context menu: *normal*, *bold* (default), *lighter* and *bolder*
+- **Font style**: 3 options may be chosen from the context menu: *normal* (default), *italic* and *oblique*
+- **Color**: title color, black by default
+- **Margin**
+  - Top: top margin settings, *15* by default
+  - Bottom: bottom margin settings, *10* by default
+- **Subtitle (diagram description)**
+  - Show: to hide diagram description just uncheck the box
+  - Font size: subtitle font size, *12px* by default
+  - Font weight: 4 options may be chosen from the context menu: *normal*, *bold* (default), *lighter* and *bolder*
+  - Font style: 3 options may be chosen from the context menu: *normal* (default), *italic* and *oblique*
+  - Color: subtitle color settings, *black* by default
+  - Margin top - margin between a title and a subtitle, *5* by default
+
 
 [Back to top](https://github.com/bkamins/SilverDecisions/wiki/Documentation#table-of-contents)
 
 # Tips and tricks
+-  Note that not only standard colors are available in color palette settings
 
 ... we are working on detailed list of tips and tricks ...
 
