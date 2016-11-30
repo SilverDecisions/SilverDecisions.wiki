@@ -104,7 +104,7 @@ More advanced settings options may be found in `SETTINGS` panel in toolbar.
 
 ## Tree export and import
 
-First few toolbar actions correspond to creating new diagram (note that this option clears the whole diagram), opening an existing diagram or saving the current one. By clicking on `Open an existing diagram` you can load an already created tree from your disk. Note that only files saved in [JSON](https://en.wikipedia.org/wiki/JSON) format might be loaded to the application. To save your tree just click on `Save current diagram` option - the tree is then automatically saved to disk in JSON format to a download folder set in your browser. The next toolbar panel enables exporting the graphical diagram to [PNG](https://en.wikipedia.org/wiki/Portable_Network_Graphics) or [SVG](https://en.wikipedia.org/wiki/Scalable_Vector_Graphics) format.
+First few toolbar actions correspond to creating new diagram (note that this option clears the whole diagram), opening an existing diagram or saving the current one. By clicking on `Open an existing diagram` you can load an already created tree from your disk. Note that only files saved in [JSON](https://en.wikipedia.org/wiki/JSON) format might be loaded to the application. To save your tree just click on `Save current diagram` option - the tree is then automatically saved to disk in JSON format to a download folder set in your browser. The next toolbar panel enables exporting the graphical diagram to [PNG](https://en.wikipedia.org/wiki/Portable_Network_Graphics) or [SVG](https://en.wikipedia.org/wiki/Scalable_Vector_Graphics) format. Note that tree is saved in tree metadata in its layout mode and with its layout parameters.
 
 In this section you have learned how to work with SilverDecisions. For further detailed information about all the application options and functionality please read the descriptions below. 
 
@@ -177,7 +177,7 @@ Is shown only if edge is selected
 - **About**: open dialog box containing concise information about SilverDecisions 
 
 ## Important note about saving files
-Saving diagram and export to PNG/SVG use default browser settings for saving files. The default saved file name format is `decisiontree@YYYY.MM.DD_HH.MM.SS.[JSON|PNG|SVG]`. If you want to change this name (_save as_ action) you have to adjust settings of your browser (e.g. in Chrome this is enabled in Settings/Advanced settings/Downloads section). All the files are saved/exported to the default downloads repository set in your browser.
+Saving diagram and export to PNG/SVG use default browser settings for saving files. The default saved file name format is `decisiontree@YYYY.MM.DD_HH.MM.SS.[JSON|PNG|SVG]`. If you want to change this name (_save as_ action) you have to adjust settings of your browser (e.g. in Chrome this is enabled in Settings/Advanced settings/Downloads section). Note that trees are saved in tree metadata with their layout mode and options. All the files are saved/exported to the default downloads repository set in your browser.
 
 [Back to top](https://github.com/bkamins/SilverDecisions/wiki/Documentation#table-of-contents)
 
@@ -281,7 +281,9 @@ Saving diagram and export to PNG/SVG use default browser settings for saving fil
 
 
 # Tips and tricks
--  Note that not only standard colors are available in color palette settings
+- By default the diagram has a `TREE` layout. It is recommended to construct and develop the tree in this layout.In turn `MANUAL` layout is preferred when final corrections are made.
+- Diagram layout mode as well as layout parameters (e.g. margins) are saved in tree metadata.
+- Note that not only standard colors are available in color palette settings
 
 ... we are working on detailed list of tips and tricks ...
 
