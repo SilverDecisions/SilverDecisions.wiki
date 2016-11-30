@@ -5,7 +5,7 @@
 5. [Basic actions supported by SilverDecisions](https://github.com/bkamins/SilverDecisions/wiki/Documentation#basic-actions-supported-by-silverdecisions)
 6. [Actions in left panel](https://github.com/bkamins/SilverDecisions/wiki/Documentation#actions-in-left-panel)
 7. [Toolbar actions](https://github.com/bkamins/SilverDecisions/wiki/Documentation#toolbar-actions)
-8. [Settings](https://github.com/bkamins/SilverDecisions/wiki/Documentation#settings)
+8. [Settings and options](https://github.com/bkamins/SilverDecisions/wiki/Documentation#settings-and-options)
 9. [Tips and tricks](https://github.com/bkamins/SilverDecisions/wiki/Documentation#tips-and-tricks)
 
 # How to start using SilverDecisions?
