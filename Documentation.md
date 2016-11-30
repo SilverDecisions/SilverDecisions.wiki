@@ -182,6 +182,8 @@ Saving diagram and export to PNG/SVG use default browser settings for saving fil
 [Back to top](https://github.com/bkamins/SilverDecisions/wiki/Documentation#table-of-contents)
 
 # Settings
+
+## Settings panel
 ###General
 - **Font family**: typeface that will be applied to the text (on the diagram and in title/subtitle), *sans-serif* by default
 - **Font size**: size of the whole text on the diagram, *12px* by default
@@ -269,9 +271,9 @@ Saving diagram and export to PNG/SVG use default browser settings for saving fil
 
 [Back to top](https://github.com/bkamins/SilverDecisions/wiki/Documentation#table-of-contents)
 
-# Silver Decision options and functionalities
+## SilverDecisions options and functionalities
 
-## Error control
+### Error control
 - Parent nodes (decision nodes or chance nodes) without child nodes are marked with `!!`. This sign means, that the subsequent (child) nodes should be added.
 - Chance nodes with probabilities which do not sum up to 1 are also marked with `!!`.
 - Wrong number format: if the number in an input field is put in a wrong format (e.g. negative probability value or empty field left), red underline in input field appears, but no other error is shown globally. Note that after exiting the node edition dialog, the last correct value (the one before the error) is retained.
