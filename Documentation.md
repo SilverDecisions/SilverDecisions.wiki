@@ -198,6 +198,13 @@ Note that trees are saved in tree metadata with their layout mode and options. A
 - Wrong number format: if the number in an input field is put in a wrong format (e.g. negative probability value or empty field left), red underline in input field appears, but no other error is shown globally. Note that after exiting the node edition dialog, the last correct value (the one before the error) is retained.
 - Errors within settings panel are not signified at all. If one puts a wrong value in any of settings' fields, it is silently replaced by default value or last correct value. Therefore, before making any settings' changes, make sure they are correct.
 
+### Selecting, copying and pasting the nodes
+- It is possible to move the whole tree or any of its nodes by simply selecting them and moving the mouse course.
+- To copy or paste the nodes you can use key shortcuts (`ctrl+c`/`ctrl+v`) or choose corresponding options from the right-click mouse context menu.
+- Any selected node gets copied along with all its subsequent nodes. This means that by copying any parent node, a whole its subtree gets copied. 
+- It is possible to copy and paste multiple disconnected subtrees.
+- Any selected nodes or subtrees can be copied both to canvas (as single nodes/subtrees) or to diagram structure. To paste copied nodes to canvas just right-click anywhere on the canvas (nodes get deselected) and choose *paste* option from the left-click context menu. Please note that `ctr+v` key shortcut works only for pasting the nodes/subtrees to any part of the tree graph. To do it, just select an appropriate node and click *paste* or press `ctrl+v`. Copied subtree should be added to this node.
+
 ## Settings panel
 ###General
 - **Font family**: typeface that will be applied to the text (on the diagram and in title/subtitle), *sans-serif* by default
@@ -291,6 +298,8 @@ Note that trees are saved in tree metadata with their layout mode and options. A
 - By default the diagram has a `TREE` layout. It is recommended to construct and develop the tree in this layout.In turn `MANUAL` layout is preferred when final corrections are made.
 - Diagram layout mode as well as layout parameters (e.g. margins) are saved in tree metadata.
 - Note that not only standard colors are available in color palette settings
+- It is important to format probabilities decimal point in line with using the same locale as currency.
+eg. US, UK, Germany, France, Poland, Russia
 
 ... we are working on detailed list of tips and tricks ...
 
