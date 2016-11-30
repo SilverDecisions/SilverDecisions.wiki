@@ -205,6 +205,11 @@ Note that trees are saved in tree metadata with their layout mode and options. A
 - It is possible to copy and paste multiple disconnected subtrees.
 - Any selected nodes or subtrees can be copied both to canvas (as single nodes/subtrees) or to diagram structure. To paste copied nodes to canvas just right-click anywhere on the canvas (nodes get deselected) and choose *paste* option from the left-click context menu. Please note that `ctr+v` key shortcut works only for pasting the nodes/subtrees to any part of the tree graph. To do it, just select an appropriate node and click *paste* or press `ctrl+v`. Copied subtree should be added to this node.
 
+### Recommended settings for chosen standard locales
+- Please note that *number format locale* settings refer only to number format displayed on the tree graph. In the left panel a dot `.` is an expected decimal mark regardless chosen standard locales.
+
+... we are working on detailed list of recommended settings for chosen standard locales ...
+
 ## Settings panel
 ###General
 - **Font family**: typeface that will be applied to the text (on the diagram and in title/subtitle), *sans-serif* by default
