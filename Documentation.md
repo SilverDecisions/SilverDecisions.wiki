@@ -49,7 +49,7 @@ The leftmost node is called **root node** and it is the first decision note (fir
 
 In SilverDecisions application the probabilities of events and the values associated with those events or decisions are defined in edges. Expected values calculated for every set of decisions-and-events are displayed in each decision/chance node, while terminal nodes show the outcomes and the probabilities that one end up in a specified terminal node. 
 
-Note, that each edge is combined with two nodes: the one on the left, from which the edge comes out is called **parent node** and the second one on the right is called **child node**. **Subtree** is an another term associated with decision trees - it represents that part of the tree which starts in any child node and alltogether with its descendants form a subtree. For instance, the subtree staring in the root node is the entire tree.
+Note, that each edge is combined with two nodes: the one on the left, from which the edge comes out is called **parent node** and the second one on the right is called **child node**. **Subtree** is an another term associated with decision trees - it represents that part of the tree which starts in any child node and all together with its descendants form a subtree. For instance, the subtree staring in the root node is the entire tree.
 
 [Back to top](https://github.com/bkamins/SilverDecisions/wiki/Documentation#table-of-contents)
 
@@ -64,13 +64,13 @@ The application runs in the browser. Simply go to [SilverDecisions site](http://
 The software was tested under Windows, Linux and OS X and should work on them. The default browser we develop for is Chrome, however it should also work under other major browsers (Firefox, Safari, Opera, IE, Edge). If you find a bug under your browser please file an [issue](https://github.com/bkamins/SilverDecisions/issues). Currently there are known problems with several functionalities on IE and Edge and we are working on them.
 
 ## How to edit the tree
-Here we describe basic steps that lead to creation of  _A Simple Investmen Decision Model_ tree presented at the beginning of this guide.
+Here we describe basic steps that lead to creation of  _A Simple Investment Decision Model_ tree presented at the beginning of this guide.
 
 1. When you start the application the plotting canvas is empty.
 2. Press right mouse button anywhere in the plotting canvas. The context menu will pop-up. Choose _Add Decision Node_ option.
 3. Observe that there are `!!` marks at top-right side of the decision node. This means that the tree is not proper (it is not allowed to have decision node without child nodes).
 4. Select decision node by left-clicking on it. In left panel *Decision Node* dialog has appeared. Enter `Investment decision` text into it. Observe that you can press <kbd>Enter</kbd> after the word `Investment` to add a new line to the text.
-5. Now we will add tree title. Left-click on `Details` option in left panel and write text `A Simple Investmen Decision Model` in the title box. A title of the decision tree appears in plotting canvas. Observe that now the decision node we have edited became deselected and its properties dialog has disappeared from the left panel.
+5. Now we will add tree title. Left-click on `Details` option in left panel and write text `A Simple Investment Decision Model` in the title box. A title of the decision tree appears in plotting canvas. Observe that now the decision node we have edited became deselected and its properties dialog has disappeared from the left panel.
 6. Now we want to add two chance nodes as children of the decision node. You can add the two child nodes by either left-clicking on the decision node again and pressing <kbd>Ctrl-Alt-C</kbd> twice or right clicking on the decision node and selecting _Add Chance Node_ option from the context menu.
 7. Now that you know how to add and edit the nodes of the tree the last thing to learn is how to edit the edges. There are two ways to do it. Observe that now the decision node is still selected. Therefore in left panel you can notice the list of all edges coming out of it. You can edit their payoffs and labels. Type the label 'Company A' and the payoff '-100' in `Edge #1` boxes. Then complete the `Edge #2` boxes too. Note, that you may use <kbd>TAB</kbd> to move to the next box. The other way to edit edge properties is to simply left-click on the edge you want to edit. It then becomes highlighted and in a left panel an *Edge* dialog appears. The properties of this edge can be modified there.
 8. Now you can finish creating the tree presented in this guide by adding the remaining terminal nodes and assigning proper values to the payoffs and probabilities of the edges.
@@ -97,7 +97,7 @@ Some other layout options may be found on the left in `Layout` panel. You can ch
 
 More advanced settings options may be found in `SETTINGS` panel in toolbar.
 - In `General` section font family and size as well as number format locale might be changed by typing values to suitable boxes. Try typing 'Arial black' to *font family* box and '9px' to *font size* box. See, the text on the tree has changed. *Number format locale* requires typing the country code to adjust an appropriate format. *Font weight* and *font size* might be changed by selecting one of the options from the context menu. 
-- In the next two sections the `Payoff number format`and `Probability number format` may be adjusted, including *number style*, *fractions digits* or *colour*. For payoffs you can additionally change *grouping separators* and *currency* options including the way currency is displayed (symbol/code/name). Probability numbers may be displayed as decimals or percentages in different size or colour.
+- In the next two sections the `Payoff number format`and `Probability number format` may be adjusted, including *number style*, *fractions digits* or *color*. For payoffs you can additionally change *grouping separators* and *currency* options including the way currency is displayed (symbol/code/name). Probability numbers may be displayed as decimals or percentages in different size or color.
 - `Node` part enables setting different graphical options for different nodes: decision ones, chance ones and terminal ones. Moreover, unique stroke width and color can be also adjusted for all the nodes on the optimal path.
 - In `Edge` section analogous modifications can be made.
 - Finally, the `Diagram title` includes the font, margin and subtitle options.
@@ -268,6 +268,15 @@ Saving diagram and export to PNG/SVG use default browser settings for saving fil
 
 
 [Back to top](https://github.com/bkamins/SilverDecisions/wiki/Documentation#table-of-contents)
+
+# Silver Decision options and functionalities
+
+## Error control
+- Parent nodes (decision nodes or chance nodes) without child nodes are marked with `!!`. This sign means, that the subsequent (child) nodes should be added.
+- Chance nodes with probabilities which do not sum up to 1 are also marked with `!!`.
+- Wrong number format: if the number in an input field is put in a wrong format (e.g. negative probability value or empty field left), red underline in input field appears, but no other error is shown globally. Note that after exiting the node edition dialog, the last correct value (the one before the error) is retained.
+- Errors within settings panel are not signified at all. If one puts a wrong value in any of settings' fields, it is silently replaced by default value or last correct value. Therefore, before making any settings' changes, make sure they are correct.
+
 
 # Tips and tricks
 -  Note that not only standard colors are available in color palette settings
