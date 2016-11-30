@@ -221,7 +221,7 @@ Note that trees are saved in tree metadata with their layout mode and options. A
 ###Payoff number format
 - **Style**: *currency* (default) or *decimal* can be chosen
 - **Currency display**: currency *symbol* (default), *code* or *name* can be chosen
-- **Currency**: a specified currency may be set by typing the currency code, *EUR* by default
+- **Currency**: a specified currency may be set by typing the currency code, *USD* by default
 - **Minimum fraction digits**: can be changed by typing the value or by clicking on the spinner on the right, *0* by default
 - **Maximum fraction digits**: can be changed by typing the value or by clicking on the spinner on the right, *2* by default
 - **Use grouping separators**: to remove the thousands separators just uncheck the box  
