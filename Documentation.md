@@ -93,7 +93,7 @@ Finally we have the values on the edges. They represent respectively the payoff 
 Once you know how to built the tree and how to read it, it is time to take a look at the layout options.
 There are three layout options on the right of the toolbar: `manual`, `tree` (default) and `cluster`. Click on the first one. Now, you are allowed to manually place the nodes. Just left-click on any node, hold the button and move that node. Then, let us try to change the position of the whole tree. Place the mouse cursor somewhere on the canvas, click and hold down the left button of the mouse to select the entire tree. When entire graph is selected the colors of its nodes get darker. Now just left-click on any node, hold the button and move the tree. Note that you are allowed to position the nodes and the tree only if `MANUAL` layout is selected. `TREE` and `CLUSTER` are automatic layouts of nodes of the tree nodes aligned respectively to the left or to the right. By changing the layout again to `TREE` or`CLUSTER` your decision tree will be automatically aligned again.
 
-Some other layout options may be found on the left in `Layout` panel. You can change there the horizontal and vertical margin by simply left-clicking on the slider and moving it to the left or right. If you move the *horizontal margin* slider to the right you will see that the left canvas margin gets wider. Try moving the *vertical margin* slider to the right - see the top margin gets wider. Within layout panel *nodes' size* and *edges' slant* can be also controlled. By moving the *node size* slider you can scale the nodes and by moving the *edge slant* slider you may control the maximum slant for plotting the sloping part of the edge.
+Some other layout options may be found on the left in `Layout` panel. You can change there the horizontal and vertical margin by simply left-clicking on the slider and moving it to the left or right. If you move the *horizontal margin* slider to the right you will see that the left canvas margin gets wider. Try moving the *vertical margin* slider to the right - see the top margin gets wider. Within layout panel *nodes' size* and *edges' slant* can be also controlled. By moving the *node size* slider you can scale the nodes and by moving the *edge slant* slider you may control the maximum slant for plotting the sloping part of the edge. For `TREE and `CLUSTER` layout mode, you can also see tree high and width settings in 'Layout' panel on the left.
 
 More advanced settings options may be found in `SETTINGS` panel in toolbar.
 - In `General` section font family and size as well as number format locale might be changed by typing values to suitable boxes. Try typing 'Arial black' to *font family* box and '9px' to *font size* box. See, the text on the tree has changed. *Number format locale* requires typing the country code to adjust an appropriate format. *Font weight* and *font size* might be changed by selecting one of the options from the context menu. 
@@ -133,8 +133,8 @@ In this section you have learned how to work with SilverDecisions. For further d
 - Vertical margin: set margin from the top of the canvas of the diagram
 - Node size: set the scaling of the nodes
 - Edge slant (max): set the maximum slant for plotting the sloping part of the edge
-- Width: horizontal separation of nodes of the tree
-- Height: vertical separation of nodes of the tree
+- Width: horizontal separation of nodes of the tree (is shown only for `TREE` or `CLUSTER` layout mode)
+- Height: vertical separation of nodes of the tree (is shown only for `TREE` or `CLUSTER` layout mode)
 
 ### Details
 - Title: type the title for the diagram
