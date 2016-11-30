@@ -176,12 +176,27 @@ Is shown only if edge is selected
 - **Settings**: open diagram settings dialog box
 - **About**: open dialog box containing concise information about SilverDecisions 
 
-## Important note about saving files
-Saving diagram and export to PNG/SVG use default browser settings for saving files. The default saved file name format is `decisiontree@YYYY.MM.DD_HH.MM.SS.[JSON|PNG|SVG]`. If you want to change this name (_save as_ action) you have to adjust settings of your browser (e.g. in Chrome this is enabled in Settings/Advanced settings/Downloads section). Note that trees are saved in tree metadata with their layout mode and options. All the files are saved/exported to the default downloads repository set in your browser.
-
 [Back to top](https://github.com/bkamins/SilverDecisions/wiki/Documentation#table-of-contents)
 
-# Settings
+
+# Settings and options
+
+## SilverDecisions options and functionalities
+
+### Important note about saving files
+Saving diagram and export to PNG/SVG use default browser settings for saving files. The default saved file name format is `decisiontree@YYYY.MM.DD_HH.MM.SS.[JSON|PNG|SVG]`. If you want to change this name (_save as_ action) you have to adjust settings of your browser, e.g.:
+- Google Chrome: go to *Settings/Advanced settings/Downloads section* - box `Ask where to save each file before downloading` must be checked
+- Mozilla Firefox: go to *Options/General/Downloads section* and check the box `Always ask me where to save files` 
+- Microsoft Edge: go to *Settings/Advanced settings/Downloads section* and check the box `Ask me what to do before each download`
+
+The diagram name may be changed when `File download` dialog box appears after clicking on `save` button.
+Note that trees are saved in tree metadata with their layout mode and options. All the files are saved/exported to the default downloads repository set in your browser.
+
+### Error control
+- Parent nodes (decision nodes or chance nodes) without child nodes are marked with `!!`. This sign means, that the subsequent (child) nodes should be added.
+- Chance nodes with probabilities which do not sum up to 1 are also marked with `!!`.
+- Wrong number format: if the number in an input field is put in a wrong format (e.g. negative probability value or empty field left), red underline in input field appears, but no other error is shown globally. Note that after exiting the node edition dialog, the last correct value (the one before the error) is retained.
+- Errors within settings panel are not signified at all. If one puts a wrong value in any of settings' fields, it is silently replaced by default value or last correct value. Therefore, before making any settings' changes, make sure they are correct.
 
 ## Settings panel
 ###General
@@ -270,14 +285,6 @@ Saving diagram and export to PNG/SVG use default browser settings for saving fil
 
 
 [Back to top](https://github.com/bkamins/SilverDecisions/wiki/Documentation#table-of-contents)
-
-## SilverDecisions options and functionalities
-
-### Error control
-- Parent nodes (decision nodes or chance nodes) without child nodes are marked with `!!`. This sign means, that the subsequent (child) nodes should be added.
-- Chance nodes with probabilities which do not sum up to 1 are also marked with `!!`.
-- Wrong number format: if the number in an input field is put in a wrong format (e.g. negative probability value or empty field left), red underline in input field appears, but no other error is shown globally. Note that after exiting the node edition dialog, the last correct value (the one before the error) is retained.
-- Errors within settings panel are not signified at all. If one puts a wrong value in any of settings' fields, it is silently replaced by default value or last correct value. Therefore, before making any settings' changes, make sure they are correct.
 
 
 # Tips and tricks
