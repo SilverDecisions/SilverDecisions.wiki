@@ -199,7 +199,7 @@ Note that trees are saved in tree metadata with their layout mode and options. A
 - Errors within settings panel are not signified at all. If one puts a wrong value in any of settings' fields, it is silently replaced by default value or last correct value. Therefore, before making any settings' changes, make sure they are correct.
 
 ### Selecting, copying and pasting the nodes
-- It is possible to move the whole tree or any of its nodes by simply selecting them and moving the mouse course.
+- It is possible to move the whole tree or any of its nodes by simply selecting them and moving the mouse coursor.
 - To copy or paste the nodes you can use key shortcuts (`ctrl+c`/`ctrl+v`) or choose corresponding options from the right-click mouse context menu.
 - Any selected node gets copied along with all its subsequent nodes. This means that by copying any parent node, a whole its subtree gets copied. 
 - It is possible to copy and paste multiple disconnected subtrees.
