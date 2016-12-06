@@ -312,4 +312,6 @@ eg. US, UK, Germany, France, Poland, Russia
 [Back to top](https://github.com/bkamins/SilverDecisions/wiki/Documentation#table-of-contents)
 
 # Known issues
-- Export to PNG is not supported in Internet Explorer
+- Export to PNG is not supported in Internet Explorer, if you need it please use other browser.
+
+[Back to top](https://github.com/bkamins/SilverDecisions/wiki/Documentation#table-of-contents)
