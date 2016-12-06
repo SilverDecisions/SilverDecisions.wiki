@@ -90,6 +90,10 @@ Finally we have the values on the edges. They represent respectively the payoff 
 
 **Notice**: If there are several branches coming out of a decision node that are equally good (have the same expected value) _all of them_ will be highlighted in green by default as optimal and _all of the edges_ coming out from this decision node that are on optimal path will have their probability set to 1.00.
 
+## Decision making algorithms 
+
+There are 3 decision making criteria available in SilverDecisions, which can be chosen in Toolbar `RULE` section. *Classic* is a default rule based on expected value maximization. Two additional criteria are based on a pessimistic *maxi-min* or *maxi-max* optimistic approach.
+
 ## How to change the layout of the tree?
 Once you know how to built the tree and how to read it, it is time to take a look at the layout options.
 There are three layout options on the right of the toolbar: `manual`, `tree` (default) and `cluster`. Click on the first one. Now, you are allowed to manually place the nodes. Just left-click on any node, hold the button and move that node. Then, let us try to change the position of the whole tree. Place the mouse cursor somewhere on the canvas, click and hold down the left button of the mouse to select the entire tree. When entire graph is selected the colors of its nodes get darker. Now just left-click on any node, hold the button and move the tree. Note that you are allowed to position the nodes and the tree only if `MANUAL` layout is selected. `TREE` and `CLUSTER` are automatic layouts of nodes of the tree nodes aligned respectively to the left or to the right. By changing the layout again to `TREE` or`CLUSTER` your decision tree will be automatically aligned again.
