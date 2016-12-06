@@ -167,7 +167,7 @@ Is shown only if edge is selected
 
 ### Floating text
 Is shown only if floating text is selected. 
-- Text: any text can be entered to this dialog. Note, that text can span multiple lines by pressing <kbd>enter</kbd>)
+- Text: any text can be entered to this dialog. Note, that text can span multiple lines by pressing <kbd>enter</kbd>
 
 [Back to top](https://github.com/bkamins/SilverDecisions/wiki/Documentation#table-of-contents)
 
@@ -224,7 +224,7 @@ Note that trees are saved in tree metadata with their layout mode and options. A
 ... we are working on detailed list of recommended settings for chosen standard locales ...
 
 ### Floating text
-One can make notes on the diagram in a floating text box, which can be added by selecting an appropriate option from the left-click context menu. Note, that text can span multiple lines by pressing <kbd>enter</kbd>) and the text box can be placed anywhere in the canvas.
+One can make notes on the diagram in a floating text box, which can be added by selecting an appropriate option from the left-click context menu. Note, that text can span multiple lines by pressing <kbd>enter</kbd> and the text box can be placed anywhere in the canvas.
 
 ## Settings panel
 ###General
