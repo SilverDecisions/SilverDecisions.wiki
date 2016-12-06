@@ -224,7 +224,7 @@ Note that trees are saved in tree metadata with their layout mode and options. A
 ... we are working on detailed list of recommended settings for chosen standard locales ...
 
 ### Floating text
-One can make notes on the diagram in a floating text box, which can be added by selecting an appropriate option from the left-click context menu. Note, that text can span multiple lines by pressing <kbd>enter</kbd> and the text box can be placed anywhere in the canvas.
+Notes on the diagram can be made in floating text boxes, which may be added by selecting an appropriate option from the left-click context menu. Text can span multiple lines by pressing <kbd>enter</kbd> and the text box can be placed anywhere in the canvas. Note, that text field can be selected only by clicking on it (region selection is not supported as well as it is not possible to select nodes AND text fields). Moreover, copy/paste of text fields is not supported too.
 
 ## Settings panel
 ###General
