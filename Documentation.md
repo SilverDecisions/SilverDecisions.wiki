@@ -1,12 +1,13 @@
 # Table of contents
 1. [How to start using SilverDecisions?](https://github.com/bkamins/SilverDecisions/wiki/Documentation#how-to-start-using-silverdecisions)
 2. [What is a decision tree?](https://github.com/bkamins/SilverDecisions/wiki/Documentation#what-is-a-decision-tree)
-4. [Creating your first decision tree](https://github.com/bkamins/SilverDecisions/wiki/Documentation#creating-your-first-decision-tree)
-5. [Basic actions supported by SilverDecisions](https://github.com/bkamins/SilverDecisions/wiki/Documentation#basic-actions-supported-by-silverdecisions)
-6. [Actions in left panel](https://github.com/bkamins/SilverDecisions/wiki/Documentation#actions-in-left-panel)
-7. [Toolbar actions](https://github.com/bkamins/SilverDecisions/wiki/Documentation#toolbar-actions)
-8. [Settings and options](https://github.com/bkamins/SilverDecisions/wiki/Documentation#settings-and-options)
-9. [Tips and tricks](https://github.com/bkamins/SilverDecisions/wiki/Documentation#tips-and-tricks)
+3. [Creating your first decision tree](https://github.com/bkamins/SilverDecisions/wiki/Documentation#creating-your-first-decision-tree)
+4. [Basic actions supported by SilverDecisions](https://github.com/bkamins/SilverDecisions/wiki/Documentation#basic-actions-supported-by-silverdecisions)
+5. [Actions in left panel](https://github.com/bkamins/SilverDecisions/wiki/Documentation#actions-in-left-panel)
+6. [Toolbar actions](https://github.com/bkamins/SilverDecisions/wiki/Documentation#toolbar-actions)
+7. [Settings and options](https://github.com/bkamins/SilverDecisions/wiki/Documentation#settings-and-options)
+8. [Tips and tricks](https://github.com/bkamins/SilverDecisions/wiki/Documentation#tips-and-tricks)
+9. [Known issues](https://github.com/bkamins/SilverDecisions/wiki/Documentation#known-issues)
 
 # How to start using SilverDecisions?
 Go to http://www.silverdecisions.pl/ and Run the application.
@@ -309,3 +310,5 @@ eg. US, UK, Germany, France, Poland, Russia
 ... we are working on detailed list of tips and tricks ...
 
 [Back to top](https://github.com/bkamins/SilverDecisions/wiki/Documentation#table-of-contents)
+
+# Known issues
