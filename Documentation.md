@@ -9,7 +9,7 @@
 8. [Tips and tricks](https://github.com/bkamins/SilverDecisions/wiki/Documentation#tips-and-tricks)
 9. [Known issues](https://github.com/bkamins/SilverDecisions/wiki/Documentation#known-issues)
 
-# How to start using SilverDecisions?
+# 1. How to start using SilverDecisions?
 Go to http://www.silverdecisions.pl/ and Run the application.
 
 To start creating the tree simply press right mouse button anywhere in the white plotting canvas. Choose *Add Decision Node* option from the context menu and you will see the first node on the canvas. Then add two *chance nodes* by right-clicking on the *decision node* and choosing *Add Chance Node* option from the context menu. Now you should see the following graph:
@@ -20,7 +20,7 @@ In the next step try to add two *terminal nodes* for each chance node in an anal
 
 Fully detailed guide on creating decision trees with SilverDecisions including some advanced options may be found further in this documentation.
 
-# What is a decision tree?
+# 2. What is a decision tree?
 
 Sequentiality and uncertainty are inherent in practical decision making. The former means that decision makers have to consider multi-staged strategies, encompassing several actions following one another, rather than only a single action. The latter, that a decision makers' payoffs depend not only on actions but also on exogenous events (states of the world), which may often be perceived as random. The actions and reactions are usually intertwined, further complicating the picture. Decision trees are used as a model that helps to discover, understand and communicate the structure of such decision problems.
 
@@ -41,12 +41,13 @@ The tree-like diagram presents **possible decisions** to be made, **independent 
 Decision trees with their easy to interpret structure are excellent tools for decision analysis problems. They enable investigating the possible decision outcomes and they help to choose between certain courses of action. A main goal of decision tree model is to determine the best possible decision, which represents the highest payoff or the slightest loss. 
 
 ## Decision tree structure
+
 Decision tree is constructed using a directed graph from left to right with set of nodes that split into three disjoint sets: 
 - **decision nodes** - typically represented as squares, 
 - **chance nodes** - represented as circles,
 - **terminal nodes** - represented as triangles. 
 
-The leftmost node is called **root node** and it is the first decision note (first red square from the left - see *A simple investment decision model* above). In *decision nodes* it is the decision maker who makes the choice, that is selects exactly one of the branches emanating from this decision node. Those **branches** represent the set of available decision alternatives (actions). In a *chance node* (yellow circles - a sample tree above) each of the edges stemming from it - a reaction - is selected randomly with a given probability of event. *Terminal nodes* (blue triangles on a sample tree above) represent the outcome of a sequence of actions/reactions from root node to that particular terminal node. Terminal node is the endpoint: no decisions can be made an no events may occur afterwards.
+The leftmost node is called **root node** and it is the first decision node (first red square from the left - see *A simple investment decision model* above). In *decision nodes* it is the decision maker who makes the choice, that is selects exactly one of the branches emanating from this decision node. Those **branches** represent the set of available decision alternatives (actions). In a *chance node* (yellow circles - a sample tree above) each of the edges stemming from it - a reaction - is selected randomly with a given probability of event. *Terminal nodes* (blue triangles on a sample tree above) represent the outcome of a sequence of actions/reactions from root node to that particular terminal node. Terminal node is the endpoint: no decisions can be made an no events may occur afterwards.
 
 In SilverDecisions application the probabilities of events and the values associated with those events or decisions are defined in edges. Expected values calculated for every set of decisions-and-events are displayed in each decision/chance node, while terminal nodes show the outcomes and the probabilities that one end up in a specified terminal node. 
 
@@ -54,7 +55,7 @@ Note, that each edge is combined with two nodes: the one on the left, from which
 
 [Back to top](https://github.com/bkamins/SilverDecisions/wiki/Documentation#table-of-contents)
 
-# Creating your first decision tree
+# 3. Creating your first decision tree
 
 In this section you will learn how to built, edit and interpret decision trees with SilverDecisions. You will also see how to change the diagram layout and other more advanced options. Finally, you will be guided through import and export options including saving the tree to disk in various formats and then loading it to the application again.
 
@@ -79,6 +80,7 @@ Here we describe basic steps that lead to creation of  _A Simple Investment Deci
 This is all you have to know to start using SilverDecisions. You can learn all the advanced options of SilverDecisions by reading the descriptions below (there are a lot of options that speed up editing of the tree: copy/paste functionality, keyboard shortcuts, undo/redo, changing the look-and-feel of the tree, saving it as a JSON file or image, changing the layout of the tree etc.).
 
 ## How to read the output of the optimization of the tree
+
 Currently SilverDecisions supports only maximization of expected value of decisions.
 When you look at the tree, if it is proper, the optimal path in the tree is highlighted in green by default. In our example above it is the upper branch.
 
@@ -95,6 +97,7 @@ Finally we have the values on the edges. They represent respectively the payoff 
 There are 3 decision making criteria available in SilverDecisions, which can be chosen in Toolbar `RULE` section. *Classic* is a default rule based on expected value maximization. Two additional available criteria are based on a pessimistic *maxi-min* or *maxi-max* optimistic approach.
 
 ## How to change the layout of the tree?
+
 Once you know how to built the tree and how to read it, it is time to take a look at the layout options.
 There are three layout options on the right of the toolbar: `manual`, `tree` (default) and `cluster`. Click on the first one. Now, you are allowed to manually place the nodes. Just left-click on any node, hold the button and move that node. Then, let us try to change the position of the whole tree. Place the mouse cursor somewhere on the canvas, click and hold down the left button of the mouse to select the entire tree. When entire graph is selected the colors of its nodes get darker. Now just left-click on any node, hold the button and move the tree. Note that you are allowed to position the nodes and the tree only if `MANUAL` layout is selected. `TREE` and `CLUSTER` are automatic layouts of nodes of the tree nodes aligned respectively to the left or to the right. By changing the layout again to `TREE` or`CLUSTER` your decision tree will be automatically aligned again.
 
@@ -113,10 +116,10 @@ First few toolbar actions correspond to creating new diagram (note that this opt
 
 In this section you have learned how to work with SilverDecisions. For further detailed information about all the application options and functionality please read the descriptions below. 
 
-
 [Back to top](https://github.com/bkamins/SilverDecisions/wiki/Documentation#table-of-contents)
 
-# Basic actions supported by SilverDecisions
+# 4. Basic actions supported by SilverDecisions
+
 ### Mouse actions:
 - left mouse button: node and edges selection (you can select multiple objects by left-clicking on the canvas and moving the mouse)
 - right mouse button: context menu (adding/manipulating nodes, copy-paste, adding text box)
@@ -131,7 +134,7 @@ In this section you have learned how to work with SilverDecisions. For further d
 
 [Back to top](https://github.com/bkamins/SilverDecisions/wiki/Documentation#table-of-contents)
 
-# Actions in left panel
+# 5. Actions in left panel
 
 ### Layout
 - Horizontal margin: set margin from the left of the canvas of the diagram
@@ -171,7 +174,7 @@ Is shown only if floating text is selected.
 
 [Back to top](https://github.com/bkamins/SilverDecisions/wiki/Documentation#table-of-contents)
 
-# Toolbar actions
+# 6. Toolbar actions
 - **New diagram**: clears canvas and starts an empty new diagram
 - **Open existing diagram**: loads existing diagram from disk 
 - **Save current diagram**: saves current diagram to disk
@@ -192,7 +195,7 @@ Is shown only if floating text is selected.
 [Back to top](https://github.com/bkamins/SilverDecisions/wiki/Documentation#table-of-contents)
 
 
-# Settings and options
+# 7. Settings and options
 
 ## SilverDecisions options and functionalities
 
@@ -219,15 +222,15 @@ Note that trees are saved in tree metadata with their layout mode and options. A
 - Any selected nodes or subtrees can be copied both to canvas (as single nodes/subtrees) or to diagram structure. To paste copied nodes to canvas just right-click anywhere on the canvas (nodes get deselected) and choose *paste* option from the left-click context menu. Please note that `ctr+v` key shortcut works only for pasting the nodes/subtrees to any part of the tree graph. To do it, just select an appropriate node and click *paste* or press `ctrl+v`. Copied subtree should be added to this node.
 
 ### Recommended settings for *chosen standard locales*
-- US:
-- UK: 
-- Germany
-- France
-- Italy
-- Poland
-- Russia
+- United States (US locale): USD is recommended as a currency
+- United Kingdom (UK locale): 
+- Germany (DE locale):
+- France (FR locale):
+- Italy (IT locale):
+- Poland (PL locale)
+- Russia (RU locale):
 
-Please note that *number format locale* settings refer only to number format displayed on the tree graph. In the left panel a dot `.` is an expected decimal mark regardless chosen standard locales.
+Please note that if a currency does not correspond to a chosen standard locale, it might be not correctly displayed. What is more, *number format locale* settings refer only to number format displayed on the tree graph. In the left panel a dot `.` is an expected decimal mark regardless chosen standard locales.
 
 ... we are working on detailed list of recommended settings for chosen standard locales ...
 
@@ -323,7 +326,7 @@ Notes on the diagram can be made in floating text boxes, which may be added by s
 [Back to top](https://github.com/bkamins/SilverDecisions/wiki/Documentation#table-of-contents)
 
 
-# Tips and tricks
+# 8. Tips and tricks
 - By default the diagram has a `TREE` layout. It is recommended to construct and develop the tree in this layout.In turn `MANUAL` layout is preferred when final corrections are made.
 - Diagram layout mode as well as layout parameters (e.g. margins) are saved in tree metadata.
 - Note that not only standard colors are available in color palette settings
@@ -334,7 +337,7 @@ eg. US, UK, Germany, France, Poland, Russia
 
 [Back to top](https://github.com/bkamins/SilverDecisions/wiki/Documentation#table-of-contents)
 
-# Known issues
+# 9. Known issues
 - Export to PNG is not supported in Internet Explorer, if you need it please use other browser.
 
 [Back to top](https://github.com/bkamins/SilverDecisions/wiki/Documentation#table-of-contents)
