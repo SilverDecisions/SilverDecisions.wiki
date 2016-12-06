@@ -92,7 +92,7 @@ Finally we have the values on the edges. They represent respectively the payoff 
 
 ## Decision making algorithms 
 
-There are 3 decision making criteria available in SilverDecisions, which can be chosen in Toolbar `RULE` section. *Classic* is a default rule based on expected value maximization. Two additional criteria are based on a pessimistic *maxi-min* or *maxi-max* optimistic approach.
+There are 3 decision making criteria available in SilverDecisions, which can be chosen in Toolbar `RULE` section. *Classic* is a default rule based on expected value maximization. Two additional available criteria are based on a pessimistic *maxi-min* or *maxi-max* optimistic approach.
 
 ## How to change the layout of the tree?
 Once you know how to built the tree and how to read it, it is time to take a look at the layout options.
@@ -119,7 +119,7 @@ In this section you have learned how to work with SilverDecisions. For further d
 # Basic actions supported by SilverDecisions
 ### Mouse actions:
 - left mouse button: node and edges selection (you can select multiple objects by left-clicking on the canvas and moving the mouse)
-- right mouse button: context menu (adding/manipulating nodes)
+- right mouse button: context menu (adding/manipulating nodes, copy-paste, adding text box)
 - left mouse double click on a node: select a subtree
 
 ### Keyboard shortcuts
@@ -164,6 +164,10 @@ Is shown only if edge is selected
 - Label: type *action name* or *reaction name*  (can span multiple lines by pressing <kbd>enter</kbd>)
 - Payoff: type the value of specified action/reaction
 - Probability: type the probability of specified reaction *(is shown only for chance nodes)*
+
+### Floating text
+Is shown only if floating text is selected. 
+- Text: any text can be entered to this dialog. Note, that text can span multiple lines by pressing <kbd>enter</kbd>)
 
 [Back to top](https://github.com/bkamins/SilverDecisions/wiki/Documentation#table-of-contents)
 
@@ -218,6 +222,9 @@ Note that trees are saved in tree metadata with their layout mode and options. A
 - Please note that *number format locale* settings refer only to number format displayed on the tree graph. In the left panel a dot `.` is an expected decimal mark regardless chosen standard locales.
 
 ... we are working on detailed list of recommended settings for chosen standard locales ...
+
+### Floating text
+One can make notes on the diagram in a floating text box, which can be added by selecting an appropriate option from the left-click context menu. Note, that text can span multiple lines by pressing <kbd>enter</kbd>) and the text box can be placed anywhere in the canvas.
 
 ## Settings panel
 ###General
