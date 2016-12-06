@@ -1,7 +1,7 @@
 # Table of contents
-1. [How to start using SilverDecisions?](https://github.com/bkamins/SilverDecisions/wiki/Documentation#1.-how-to-start-using-silverdecisions)
-2. [What is a decision tree?](https://github.com/bkamins/SilverDecisions/wiki/Documentation#what-is-a-decision-tree)
-3. [Creating your first decision tree](https://github.com/bkamins/SilverDecisions/wiki/Documentation#creating-your-first-decision-tree)
+1. [How to start using SilverDecisions?](https://github.com/bkamins/SilverDecisions/wiki/Documentation#-1.-how-to-start-using-silverdecisions)
+2. [What is a decision tree?](https://github.com/bkamins/SilverDecisions/wiki/Documentation#-2.-what-is-a-decision-tree)
+3. [Creating your first decision tree](https://github.com/bkamins/SilverDecisions/wiki/Documentation#-3.-creating-your-first-decision-tree)
 4. [Basic actions supported by SilverDecisions](https://github.com/bkamins/SilverDecisions/wiki/Documentation#basic-actions-supported-by-silverdecisions)
 5. [Actions in left panel](https://github.com/bkamins/SilverDecisions/wiki/Documentation#actions-in-left-panel)
 6. [Toolbar actions](https://github.com/bkamins/SilverDecisions/wiki/Documentation#toolbar-actions)
