@@ -1,13 +1,13 @@
 # Table of contents
-1. [How to start using SilverDecisions?](https://github.com/bkamins/SilverDecisions/wiki/Documentation#-1.-how-to-start-using-silverdecisions)
-2. [What is a decision tree?](https://github.com/bkamins/SilverDecisions/wiki/Documentation#-2.-what-is-a-decision-tree)
-3. [Creating your first decision tree](https://github.com/bkamins/SilverDecisions/wiki/Documentation#-3.-creating-your-first-decision-tree)
-4. [Basic actions supported by SilverDecisions](https://github.com/bkamins/SilverDecisions/wiki/Documentation#basic-actions-supported-by-silverdecisions)
-5. [Actions in left panel](https://github.com/bkamins/SilverDecisions/wiki/Documentation#actions-in-left-panel)
-6. [Toolbar actions](https://github.com/bkamins/SilverDecisions/wiki/Documentation#toolbar-actions)
-7. [Settings and options](https://github.com/bkamins/SilverDecisions/wiki/Documentation#settings-and-options)
-8. [Tips and tricks](https://github.com/bkamins/SilverDecisions/wiki/Documentation#tips-and-tricks)
-9. [Known issues](https://github.com/bkamins/SilverDecisions/wiki/Documentation#known-issues)
+1. [How to start using SilverDecisions?](https://github.com/bkamins/SilverDecisions/wiki/Documentation#1-how-to-start-using-silverdecisions)
+2. [What is a decision tree?](https://github.com/bkamins/SilverDecisions/wiki/Documentation#2-what-is-a-decision-tree)
+3. [Creating your first decision tree](https://github.com/bkamins/SilverDecisions/wiki/Documentation#3-creating-your-first-decision-tree)
+4. [Basic actions supported by SilverDecisions](https://github.com/bkamins/SilverDecisions/wiki/Documentation#4-basic-actions-supported-by-silverdecisions)
+5. [Actions in left panel](https://github.com/bkamins/SilverDecisions/wiki/Documentation#5-actions-in-left-panel)
+6. [Toolbar actions](https://github.com/bkamins/SilverDecisions/wiki/Documentation#6-toolbar-actions)
+7. [Settings and options](https://github.com/bkamins/SilverDecisions/wiki/Documentation#7-settings-and-options)
+8. [Tips and tricks](https://github.com/bkamins/SilverDecisions/wiki/Documentation#8-tips-and-tricks)
+9. [Known issues](https://github.com/bkamins/SilverDecisions/wiki/Documentation#9-known-issues)
 
 # 1. How to start using SilverDecisions?
 Go to http://www.silverdecisions.pl/ and Run the application.
