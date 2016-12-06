@@ -172,6 +172,10 @@ Is shown only if edge is selected
 - **MANUAL**: allow manual positioning of nodes of the tree
 - **TREE**: default, automatic layout of nodes of the tree aligned to the left
 - **CLUSTER**: automatic layout of nodes of the tree aligned to the right
+- **RULE**: decision making criterion can be selected from the following ones:
+  - **classic**:  expected value maximization rule
+  - **maxi-min**: rule based on the worst-case scenario, pessimistic approach: in each chance node the lowest payoff gets chosen
+  - **maxi-max**: rule based on the best possible scenario, optimistic approach: in each chance node the highest payoff gets chosen.
 - **Undo**: undo last action
 - **Redo**: redo action that was undone
 - **Settings**: open diagram settings dialog box
