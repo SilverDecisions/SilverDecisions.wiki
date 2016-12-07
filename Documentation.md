@@ -81,27 +81,31 @@ This is all you have to know to start using SilverDecisions. You can learn all t
 
 ## How to read the output of the optimization of the tree
 
-Currently SilverDecisions supports only maximization of expected value of decisions.
+SilverDecisions supports 3 decision making rules, maximization of expected value of decisions is the default one.
 When you look at the tree, if it is proper, the optimal path in the tree is highlighted in green by default. In our example above it is the upper branch.
 
 Under each decision and chance node of the tree there is the number that represents the expected value of the payoff in this node. It is calculated by collecting all the expected values from the node's subtree assuming the optimal decision is taken. For instance in the leftmost decision node we have $25, which means that under the optimal decision we can expect to get this value in our problem. Similarly value of $90 under lower chance node means that the expected payoff from the subtree starting in this node is 90.
 
 Terminal nodes are annotated in a bit different way. On their right there are two values: the higher is an aggregate *payoff* of the whole path of the tree starting from the root, that would be collected if we end up in a given node (e.g. look at the third node from the top on our example tree: $200 would be the payoff if one ends up in this node). The lower value is the probability that we will actually end up in this particular terminal node. For instance the probability of 0.00 in the third node from the top means this is not the optimal path (it will never be selected because the upper branch of the tree is preferred). On the other hand the probabilities in upper two terminal nodes are positive as they lay on the *optimal path*.
 
-Finally we have the values on the edges. They represent respectively the payoff of selecting the given edge and the probability that the edge will be selected from its parent node. In chance nodes this value can be edited. In decision nodes this value is a result of optimization.
+Finally there are the values on the edges. They represent respectively the payoff of selecting the given edge and the probability that the edge will be selected from its parent node. In chance nodes this value can be edited. In decision nodes this value is a result of optimization.
 
 **Notice**: If there are several branches coming out of a decision node that are equally good (have the same expected value) _all of them_ will be highlighted in green by default as optimal and _all of the edges_ coming out from this decision node that are on optimal path will have their probability set to 1.00.
 
 ## Decision making algorithms 
 
-There are 3 decision making criteria available in SilverDecisions, which can be chosen in Toolbar `RULE` section. *Classic* is a default rule based on expected value maximization. Two additional available criteria are based on a pessimistic *maxi-min* or *maxi-max* optimistic approach.
+There are 3 decision making criteria available in SilverDecisions, which can be chosen in Toolbar `RULE` section. **Classic** is a default rule based on expected value maximization. Two additional available criteria are based on a pessimistic **maxi-min** approach (in each chance node the *lowest* payoff gets chosen) or optimistic **maxi-max** approach (in each chance node the *highest* payoff gets chosen). Below you will find 3 tree diagrams representing the same decision problem, but they were solved based on different algorithms. The first one from the left is a *classic* criterion solution, the tree in the middle got solved using *maxi-min* rule and the next one was solved using *maxi-max* rule. Optimal path was highlighted with blue.
+
+<p align = "center"><img src="https://github.com/bkamins/SilverDecisions/wiki/porownanie.png"></p>
+
+It is easy to notice, that the optimal path might be completely different depending on the chosen decision making criterion.
 
 ## How to change the layout of the tree?
 
 Once you know how to built the tree and how to read it, it is time to take a look at the layout options.
-There are three layout options on the right of the toolbar: `manual`, `tree` (default) and `cluster`. Click on the first one. Now, you are allowed to manually place the nodes. Just left-click on any node, hold the button and move that node. Then, let us try to change the position of the whole tree. Place the mouse cursor somewhere on the canvas, click and hold down the left button of the mouse to select the entire tree. When entire graph is selected the colors of its nodes get darker. Now just left-click on any node, hold the button and move the tree. Note that you are allowed to position the nodes and the tree only if `MANUAL` layout is selected. `TREE` and `CLUSTER` are automatic layouts of nodes of the tree nodes aligned respectively to the left or to the right. By changing the layout again to `TREE` or`CLUSTER` your decision tree will be automatically aligned again.
+There are three layout options on the right of the toolbar: `manual`, `tree` (default) and `cluster`. Click on the first one. Now, you are allowed to manually place the nodes. Just left-click on any node, hold the button and move that node. Then, let us try to change the position of the whole tree. Place the mouse cursor somewhere on the canvas, click and hold down the left button of the mouse to select the entire tree. When entire graph is selected the colors of its nodes get darker. Now just left-click on any node, hold the button and move the tree. Note that you are allowed to position the nodes and the tree only if `MANUAL` layout is selected. `TREE` and `CLUSTER` are automatic layouts of the tree nodes aligned respectively to the left or to the right. By changing the layout again to `TREE` or`CLUSTER` your decision tree will be automatically aligned again.
 
-Some other layout options may be found on the left in `Layout` panel. You can change there the horizontal and vertical margin by simply left-clicking on the slider and moving it to the left or right. If you move the *horizontal margin* slider to the right you will see that the left canvas margin gets wider. Try moving the *vertical margin* slider to the right - see the top margin gets wider. Within layout panel *nodes' size* and *edges' slant* can be also controlled. By moving the *node size* slider you can scale the nodes and by moving the *edge slant* slider you may control the maximum slant for plotting the sloping part of the edge. For `TREE and `CLUSTER` layout mode, you can also see tree high and width settings in 'Layout' panel on the left.
+Some other layout options may be found on the left in `Layout` panel. You can change there the horizontal and vertical margin by simply left-clicking on the slider and moving it to the left or right. If you move the *horizontal margin* slider to the right you will see that the left canvas margin gets wider. Try moving the *vertical margin* slider to the right - see the top margin gets wider. Within layout panel *nodes' size* and *edges' slant* can be also controlled. By moving the *node size* slider you can scale the nodes and by moving the *edge slant* slider you may control the maximum slant for plotting the sloping part of the edge. For `TREE` and `CLUSTER` layout mode, you can also see tree high and width settings in `Layout` panel on the left.
 
 More advanced settings options may be found in `SETTINGS` panel in toolbar.
 - In `General` section font family and size as well as number format locale might be changed by typing values to suitable boxes. Try typing 'Arial black' to *font family* box and '9px' to *font size* box. See, the text on the tree has changed. *Number format locale* requires typing the country code to adjust an appropriate format. *Font weight* and *font size* might be changed by selecting one of the options from the context menu. 
@@ -117,60 +121,61 @@ First few toolbar actions correspond to creating new diagram (note that this opt
 In this section you have learned how to work with SilverDecisions. For further detailed information about all the application options and functionality please read the descriptions below. 
 
 [Back to top](https://github.com/bkamins/SilverDecisions/wiki/Documentation#table-of-contents)
+   
 
 # 4. Basic actions supported by SilverDecisions
 
 ### Mouse actions:
-- left mouse button: node and edges selection (you can select multiple objects by left-clicking on the canvas and moving the mouse)
-- right mouse button: context menu (adding/manipulating nodes, copy-paste, adding text box)
-- left mouse double click on a node: select a subtree
+- **left mouse button**: node and edges selection (you can select multiple objects by left-clicking on the canvas and moving the mouse)
+- **right mouse button**: context menu (adding/manipulating nodes, copy-paste, adding text box)
+- **left mouse double click on a node**: select a subtree
 
 ### Keyboard shortcuts
-- Del: delete selected nodes
-- Ctrl-C/X: copy/cut selected nodes
-- Ctrl-V: paste copied nodes as a subtree of a selected node
-- Ctrl-Y/Z: undo/redo
-- Ctrl-Alt-D/C/T: add new Decision/Chance/Terminal subnode of a selected node
+- **Del**: delete selected nodes
+- **Ctrl-C/X**: copy/cut selected nodes
+- **Ctrl-V**: paste copied nodes as a subtree of a selected node
+- **Ctrl-Y/Z**: undo/redo
+- **Ctrl-Alt-D/C/T**: add new Decision/Chance/Terminal subnode of a selected node
 
 [Back to top](https://github.com/bkamins/SilverDecisions/wiki/Documentation#table-of-contents)
 
 # 5. Actions in left panel
 
 ### Layout
-- Horizontal margin: set margin from the left of the canvas of the diagram
-- Vertical margin: set margin from the top of the canvas of the diagram
-- Node size: set the scaling of the nodes
-- Edge slant (max): set the maximum slant for plotting the sloping part of the edge
-- Width: horizontal separation of nodes of the tree (is shown only for `TREE` or `CLUSTER` layout mode)
-- Height: vertical separation of nodes of the tree (is shown only for `TREE` or `CLUSTER` layout mode)
+- **Horizontal margin**: set margin from the left of the canvas of the diagram
+- **Vertical margin**: set margin from the top of the canvas of the diagram
+- **Node size**: set the scaling of the nodes
+- **Edge slant (max)**: set the maximum slant for plotting the sloping part of the edge
+- **Width**: horizontal separation of nodes of the tree (is shown only for `TREE` or `CLUSTER` layout mode)
+- **Height**: vertical separation of nodes of the tree (is shown only for `TREE` or `CLUSTER` layout mode)
 
 ### Details
-- Title: type the title for the diagram
-- Description: type the description for the diagram - it is displayed right under the title in a smaller font size (can span multiple lines by pressing <kbd>enter</kbd>)
+- **Title**: type the title for the diagram
+- **Description**: type the description for the diagram - it is displayed right under the title in a smaller font size (can span multiple lines by pressing <kbd>enter</kbd>)
 
 ### Decision/Chance/Terminal Node
 Is shown only if node is selected
 
 #### Decision Node
-- Label: type the *decision name*  (can span multiple lines by pressing <kbd>enter</kbd>)
-- Connections: Labels and payoffs of specified edges *(is shown only if some edges emanate from the decision node)*
+- **Label**: type the *decision name*  (can span multiple lines by pressing <kbd>enter</kbd>)
+- **Connections**: Labels and payoffs of specified edges *(is shown only if some edges emanate from the decision node)*
 
 #### Chance Node
-- Label: type the *event name*  (can span multiple lines by pressing <kbd>enter</kbd>)
-- Connections: Labels, payoffs and probabilities of specified edges *(is shown only if some edges emanate from the chance node)*
+- **Label**: type the *event name*  (can span multiple lines by pressing <kbd>enter</kbd>)
+- **Connections**: Labels, payoffs and probabilities of specified edges *(is shown only if some edges emanate from the chance node)*
 
 #### Terminal Node
-- Label: type the *endpoint name* (can span multiple lines by pressing <kbd>enter</kbd>)
+- **Label**: type the *endpoint name* (can span multiple lines by pressing <kbd>enter</kbd>)
 
 ### Edge
 Is shown only if edge is selected
-- Label: type *action name* or *reaction name*  (can span multiple lines by pressing <kbd>enter</kbd>)
-- Payoff: type the value of specified action/reaction
-- Probability: type the probability of specified reaction *(is shown only for chance nodes)*
+- **Label**: type *action name* or *reaction name*  (can span multiple lines by pressing <kbd>enter</kbd>)
+- **Payoff**: type the value of specified action/reaction
+- **Probability**: type the probability of specified reaction *(is shown only for chance nodes)*
 
 ### Floating text
 Is shown only if floating text is selected. 
-- Text: any text can be entered to this dialog. Note, that text can span multiple lines by pressing <kbd>enter</kbd>
+- **Text**: any text can be entered to this dialog. Note, that text can span multiple lines by pressing <kbd>enter</kbd>
 
 [Back to top](https://github.com/bkamins/SilverDecisions/wiki/Documentation#table-of-contents)
 
@@ -193,7 +198,7 @@ Is shown only if floating text is selected.
 - **About**: open dialog box containing concise information about SilverDecisions 
 
 [Back to top](https://github.com/bkamins/SilverDecisions/wiki/Documentation#table-of-contents)
-
+   
 
 # 7. Settings and options
 
@@ -206,7 +211,8 @@ Saving diagram and export to PNG/SVG use default browser settings for saving fil
 - Microsoft Edge: go to *Settings/Advanced settings/Downloads section* and check the box `Ask me what to do before each download`
 
 The diagram name may be changed when `File download` dialog box appears after clicking on `save` button.
-Note that trees are saved in tree metadata with their layout mode and options. All the files are saved/exported to the default downloads repository set in your browser.
+
+**Note** that trees are saved in tree metadata with their layout mode and options. All the files are saved/exported to the default downloads repository set in your browser.
 
 ### Error control
 - Parent nodes (decision nodes or chance nodes) without child nodes are marked with `!!`. This sign means, that the subsequent (child) nodes should be added.
@@ -320,16 +326,16 @@ Notes on the diagram can be made in floating text boxes, which may be added by s
   - Font weight: 4 options may be chosen from the context menu: *normal*, *bold* (default), *lighter* and *bolder*
   - Font style: 3 options may be chosen from the context menu: *normal* (default), *italic* and *oblique*
   - Color: subtitle color settings, *black* by default
-  - Margin top - margin between a title and a subtitle, *5* by default
+  - Margin top: margin between a title and a subtitle, *5* by default
 
 [Back to top](https://github.com/bkamins/SilverDecisions/wiki/Documentation#table-of-contents)
 
 # 8. Tips and tricks
-- By default the diagram has a `TREE` layout. It is recommended to construct and develop the tree in this layout.In turn `MANUAL` layout is preferred when final corrections are made.
+- By default the diagram has a `TREE` layout. It is recommended to construct and develop the tree in this layout. In turn `MANUAL` layout is preferred when final corrections are made.
+- To add subsequent chance/decision nodes, one may right-click on the node and select a suitable option from the context menu or alternatively left-click on the node and use <kbd>ctrl</kbd> + <kbd>alt</kbd> + <kbd>c</kbd> *for chance node* or <kbd>d</kbd> *for decision node* key shortcuts, what speeds up editing the tree.
+- `UNDO` and `REDO` toolbar actions are also recommended in tree edition.
 - Diagram layout mode as well as layout parameters (e.g. margins) are saved in tree metadata.
 - Note that not only standard colors are available in color palette settings
-
-... we are working on detailed list of tips and tricks ...
 
 [Back to top](https://github.com/bkamins/SilverDecisions/wiki/Documentation#table-of-contents)
 
