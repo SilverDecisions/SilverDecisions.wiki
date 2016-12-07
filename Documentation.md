@@ -108,7 +108,7 @@ There are three layout options on the right of the toolbar: `manual`, `tree` (de
 Some other layout options may be found on the left in `Layout` panel. You can change there the horizontal and vertical margin by simply left-clicking on the slider and moving it to the left or right. If you move the *horizontal margin* slider to the right you will see that the left canvas margin gets wider. Try moving the *vertical margin* slider to the right - see the top margin gets wider. Within layout panel *nodes' size* and *edges' slant* can be also controlled. By moving the *node size* slider you can scale the nodes and by moving the *edge slant* slider you may control the maximum slant for plotting the sloping part of the edge. For `TREE` and `CLUSTER` layout mode, you can also see tree high and width settings in `Layout` panel on the left.
 
 More advanced settings options may be found in `SETTINGS` panel in toolbar.
-- In `General` section font family and size as well as number format locale might be changed by typing values to suitable boxes. Try typing 'Arial black' to *font family* box and '9px' to *font size* box. See, the text on the tree has changed. *Number format locale* requires typing the country code to adjust an appropriate format. *Font weight* and *font size* might be changed by selecting one of the options from the context menu. 
+- In `General` section font family and size as well as number format locale might be changed by typing values to suitable boxes. Try typing 'Arial black' to *font family* box and '9px' to *font size* box. See, the text on the tree has changed. *Number format locale* requires typing the *language tag* to adjust a desirable format. *Font weight* and *font size* might be changed by selecting one of the options from the context menu. 
 - In the next two sections the `Payoff number format`and `Probability number format` may be adjusted, including *number style*, *fractions digits* or *color*. For payoffs you can additionally change *grouping separators* and *currency* options including the way currency is displayed (symbol/code/name). Probability numbers may be displayed as decimals or percentages in different size or color.
 - `Node` part enables setting different graphical options for different nodes: decision ones, chance ones and terminal ones. Moreover, unique stroke width and color can be also adjusted for all the nodes on the optimal path.
 - In `Edge` section analogous modifications can be made.
@@ -228,17 +228,26 @@ The diagram name may be changed when `File download` dialog box appears after cl
 - Any selected nodes or subtrees can be copied both to canvas (as single nodes/subtrees) or to diagram structure. To paste copied nodes to canvas just right-click anywhere on the canvas (nodes get deselected) and choose *paste* option from the left-click context menu. Please note that `ctr+v` key shortcut works only for pasting the nodes/subtrees to any part of the tree graph. To do it, just select an appropriate node and click *paste* or press `ctrl+v`. Copied subtree should be added to this node.
 
 ### Recommended settings for *chosen standard locales*
-- United States (US locale): USD is recommended as a currency
-- United Kingdom (UK locale): 
-- Germany (DE locale):
-- France (FR locale):
-- Italy (IT locale):
-- Poland (PL locale)
-- Russia (RU locale):
+[BCP 47 language tag](https://tools.ietf.org/html/rfc5646) is a locale implemented in SilverDecisions. Below there is a list of recommended language tags settings for certain countries:
 
-Please note that if a currency does not correspond to a chosen standard locale, it might be not correctly displayed. What is more, *number format locale* settings refer only to number format displayed on the tree graph. In the left panel a dot `.` is an expected decimal mark regardless chosen standard locales.
+COUNTRY | LANGUAGE TAG
+:--------|:-------------:
+United States | US
+United Kingdom | UK
+Germany | DE
+France | FR
+Italy | IT
+Spain | ES 
+Poland | PL
+Russia | RU
 
-... we are working on detailed list of recommended settings for chosen standard locales ...
+Language subtag registry may be found [here](http://www.iana.org/assignments/language-subtag-registry/language-subtag-registry). 
+More information on locales may be found on the following websides: 
+- [Choosing a Language Tag](https://www.w3.org/International/questions/qa-choosing-language-tags)
+- [Language tags in HTML and XML](https://www.w3.org/International/articles/language-tags/#language)
+- [Locale identification and negotiation](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Intl#Locale_identification_and_negotiation)
+
+Please note that if a currency does not correspond to a chosen language tag, it might be not correctly displayed. What is more, *number format locale* settings refer only to text format displayed on the tree graph. In the left panel a dot `.` is an expected decimal separator regardless chosen standard locales.   
 
 ### Floating text
 Notes on the diagram can be made in floating text boxes, which may be added by selecting an appropriate option from the left-click context menu. Text can span multiple lines by pressing <kbd>enter</kbd> and the text box can be placed anywhere in the canvas. Note, that text field can be selected only by clicking on it (region selection is not supported as well as it is not possible to select nodes AND text fields). Moreover, copy/paste of text fields is not supported too.
@@ -249,7 +258,7 @@ Notes on the diagram can be made in floating text boxes, which may be added by s
 - **Font size**: size of the whole text on the diagram, *12px* by default
 - **Font weight**: 4 options may be chosen from the context menu: *normal* (default), *bold*, *lighter* and *bolder*
 - **Font style**: 3 options may be chosen from the context menu: *normal (default), *italic* and *oblique*
-- **Number format locale**: to adjust a given country number format, *country code* must be used - *en* is defaulted   
+- **Number format locale**: to adjust a given language format, *language tag* must be used - *en* is defaulted   
 
 ###Payoff number format
 - **Style**: *currency* (default) or *decimal* can be chosen
