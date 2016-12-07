@@ -1,13 +1,13 @@
 # Table of contents
-1. [How to start using SilverDecisions?](https://github.com/bkamins/SilverDecisions/wiki/Documentation#how-to-start-using-silverdecisions)
-2. [What is a decision tree?](https://github.com/bkamins/SilverDecisions/wiki/Documentation#what-is-a-decision-tree)
-3. [Creating your first decision tree](https://github.com/bkamins/SilverDecisions/wiki/Documentation#creating-your-first-decision-tree)
-4. [Basic actions supported by SilverDecisions](https://github.com/bkamins/SilverDecisions/wiki/Documentation#basic-actions-supported-by-silverdecisions)
-5. [Actions in left panel](https://github.com/bkamins/SilverDecisions/wiki/Documentation#actions-in-left-panel)
-6. [Toolbar actions](https://github.com/bkamins/SilverDecisions/wiki/Documentation#toolbar-actions)
-7. [Settings and options](https://github.com/bkamins/SilverDecisions/wiki/Documentation#settings-and-options)
-8. [Tips and tricks](https://github.com/bkamins/SilverDecisions/wiki/Documentation#tips-and-tricks)
-9. [Known issues](https://github.com/bkamins/SilverDecisions/wiki/Documentation#known-issues)
+1. [How to start using SilverDecisions?](https://github.com/bkamins/SilverDecisions/wiki/Documentation#1-how-to-start-using-silverdecisions)
+2. [What is a decision tree?](https://github.com/bkamins/SilverDecisions/wiki/Documentation#2-what-is-a-decision-tree)
+3. [Creating your first decision tree](https://github.com/bkamins/SilverDecisions/wiki/Documentation#3-creating-your-first-decision-tree)
+4. [Basic actions supported by SilverDecisions](https://github.com/bkamins/SilverDecisions/wiki/Documentation#4-basic-actions-supported-by-silverdecisions)
+5. [Actions in left panel](https://github.com/bkamins/SilverDecisions/wiki/Documentation#5-actions-in-left-panel)
+6. [Toolbar actions](https://github.com/bkamins/SilverDecisions/wiki/Documentation#6-toolbar-actions)
+7. [Settings and options](https://github.com/bkamins/SilverDecisions/wiki/Documentation#7-settings-and-options)
+8. [Tips and tricks](https://github.com/bkamins/SilverDecisions/wiki/Documentation#8-tips-and-tricks)
+9. [Known issues](https://github.com/bkamins/SilverDecisions/wiki/Documentation#9-known-issues)
 
 # 1. How to start using SilverDecisions?
 Go to http://www.silverdecisions.pl/ and Run the application.
@@ -322,16 +322,12 @@ Notes on the diagram can be made in floating text boxes, which may be added by s
   - Color: subtitle color settings, *black* by default
   - Margin top - margin between a title and a subtitle, *5* by default
 
-
 [Back to top](https://github.com/bkamins/SilverDecisions/wiki/Documentation#table-of-contents)
-
 
 # 8. Tips and tricks
 - By default the diagram has a `TREE` layout. It is recommended to construct and develop the tree in this layout.In turn `MANUAL` layout is preferred when final corrections are made.
 - Diagram layout mode as well as layout parameters (e.g. margins) are saved in tree metadata.
 - Note that not only standard colors are available in color palette settings
-- It is important to format probabilities decimal point in line with using the same locale as currency.
-eg. US, UK, Germany, France, Poland, Russia
 
 ... we are working on detailed list of tips and tricks ...
 
