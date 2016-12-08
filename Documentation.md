@@ -6,7 +6,7 @@
 5. [Actions in left panel](https://github.com/bkamins/SilverDecisions/wiki/Documentation#5-actions-in-left-panel)
 6. [Toolbar actions](https://github.com/bkamins/SilverDecisions/wiki/Documentation#6-toolbar-actions)
 7. [Working with SilverDecisions](https://github.com/bkamins/SilverDecisions/wiki/Documentation#7-working-with-SilverDecisions)
-8. [Using-custom-settings-for-tree-visualization](https://github.com/bkamins/SilverDecisions/wiki/Documentation#8-using-custom-settings-for-tree-visualization)
+8. [Custom settings for tree visualization](https://github.com/bkamins/SilverDecisions/wiki/Documentation#8-custom-settings-for-tree-visualization)
 9. [Tips and tricks](https://github.com/bkamins/SilverDecisions/wiki/Documentation#9-tips-and-tricks)
 10. [Known issues](https://github.com/bkamins/SilverDecisions/wiki/Documentation#10-known-issues)
 
@@ -222,8 +222,8 @@ The diagram name may be changed when `File download` dialog box appears after cl
 - It is possible to copy and paste multiple disconnected subtrees.
 - Any selected nodes or subtrees can be copied both to canvas (as single nodes/subtrees) or to diagram structure. To paste copied nodes to canvas just right-click anywhere on the canvas (nodes get deselected) and choose *paste* option from the left-click context menu. Please note that `ctr+v` key shortcut works only for pasting the nodes/subtrees to any part of the tree graph. To do it, just select an appropriate node and click *paste* or press `ctrl+v`. Copied subtree should be added to this node.
 
-# 8. <a name="SETTINGS"></a>Using your custom settings for tree visualisation
-
+# 8. Custom settings for tree visualization
+<a name="SETTINGS"></a>
 ### Settings panel
 
 - In `General` section font family and size as well as number format locale might be changed by typing values to suitable boxes. Try typing 'Arial black' to *font family* box and '9px' to *font size* box. See, the text on the tree has changed. *Number format locale* requires typing the *language tag* to adjust a desirable format. *Font weight* and *font size* might be changed by selecting one of the options from the context menu. 
