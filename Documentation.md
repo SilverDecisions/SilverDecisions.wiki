@@ -5,9 +5,10 @@
 4. [Basic actions supported by SilverDecisions](https://github.com/bkamins/SilverDecisions/wiki/Documentation#4-basic-actions-supported-by-silverdecisions)
 5. [Actions in left panel](https://github.com/bkamins/SilverDecisions/wiki/Documentation#5-actions-in-left-panel)
 6. [Toolbar actions](https://github.com/bkamins/SilverDecisions/wiki/Documentation#6-toolbar-actions)
-7. [Settings and options](https://github.com/bkamins/SilverDecisions/wiki/Documentation#7-settings-and-options)
-8. [Tips and tricks](https://github.com/bkamins/SilverDecisions/wiki/Documentation#8-tips-and-tricks)
-9. [Known issues](https://github.com/bkamins/SilverDecisions/wiki/Documentation#9-known-issues)
+7. [Working with SilverDecisions](https://github.com/bkamins/SilverDecisions/wiki/Documentation#7-working-with-SilverDecisions)
+8. [Using-custom-settings-for-tree-visualization](https://github.com/bkamins/SilverDecisions/wiki/Documentation#8-using-custom-settings-for-tree-visualization)
+9. [Tips and tricks](https://github.com/bkamins/SilverDecisions/wiki/Documentation#9-tips-and-tricks)
+10. [Known issues](https://github.com/bkamins/SilverDecisions/wiki/Documentation#10-known-issues)
 
 # 1. How to start using SilverDecisions?
 Go to http://www.silverdecisions.pl/ and Run the application.
@@ -221,7 +222,7 @@ The diagram name may be changed when `File download` dialog box appears after cl
 - It is possible to copy and paste multiple disconnected subtrees.
 - Any selected nodes or subtrees can be copied both to canvas (as single nodes/subtrees) or to diagram structure. To paste copied nodes to canvas just right-click anywhere on the canvas (nodes get deselected) and choose *paste* option from the left-click context menu. Please note that `ctr+v` key shortcut works only for pasting the nodes/subtrees to any part of the tree graph. To do it, just select an appropriate node and click *paste* or press `ctrl+v`. Copied subtree should be added to this node.
 
-# 8. <a name="SETTINGS"></>Customizing application to your needs
+# 8. <a name="SETTINGS"></a>Using your custom settings for tree visualisation
 
 ### Settings panel
 
