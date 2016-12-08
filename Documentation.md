@@ -200,8 +200,9 @@ Is shown only if floating text is selected.
 
 # 7. Formatting numbers and selecting colors
 <a name="SETTINGS"></a>
-### Settings panel
+### Settings panel overview
 
+When you click `SETTINGS` button in the top right corner the following options are available:
 - In `General` section font family and size as well as number format locale might be changed by typing values to suitable boxes. Try typing 'Arial black' to *font family* box and '9px' to *font size* box. See, the text on the tree has changed. *Number format locale* requires typing the *language tag* to adjust a desirable format. *Font weight* and *font size* might be changed by selecting one of the options from the context menu. 
 - In the next two sections the `Payoff number format`and `Probability number format` may be adjusted, including *number style*, *fractions digits* or *color*. For payoffs you can additionally change *grouping separators* and *currency* options including the way currency is displayed (symbol/code/name). Probability numbers may be displayed as decimals or percentages in different size or color.
 - `Node` part enables setting different graphical options for different nodes: decision ones, chance ones and terminal ones. Moreover, unique stroke width and color can be also adjusted for all the nodes on the optimal path.
@@ -210,25 +211,21 @@ Is shown only if floating text is selected.
 
 
 
-### Recommended settings for *chosen standard locales*
-[BCP 47 language tag](https://tools.ietf.org/html/rfc5646) is a locale implemented in SilverDecisions. Below there is a list of recommended language tags settings for certain countries:
+### Choosing language locale for number formatting
+In SilverDecisions number formatting is being configured by the choice of locales. More specifically 
+[Intl](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Intl#Locale_negotiation) object is used by the web browser to format numbers with a given locale. 
+A full [reference for available locales](https://tools.ietf.org/html/rfc5646) and hence we provide a table below for your convenience
 
-COUNTRY | LANGUAGE TAG
-:--------|:-------------:
-United States | US
-United Kingdom | UK
-Germany | DE
-France | FR
-Italy | IT
-Spain | ES 
-Poland | PL
-Russia | RU
-
-Language subtag registry may be found [here](http://www.iana.org/assignments/language-subtag-registry/language-subtag-registry). 
-More information on locales may be found on the following websides: 
-- [Choosing a Language Tag](https://www.w3.org/International/questions/qa-choosing-language-tags)
-- [Language tags in HTML and XML](https://www.w3.org/International/articles/language-tags/#language)
-- [Locale identification and negotiation](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Intl#Locale_identification_and_negotiation)
+COUNTRY | LANGUAGE TAG | SAMPLE FORMATTING
+:--------|:-------------:|:-------------:
+United States (default setting) | `en` | 2,121,000.25
+Germany | `de` | 2 121 000,25 
+France | `fr` | 2 122 000,25
+Ireland | `en-IE` | 2,121,000.25
+Italy | `it` | 2.121.000,25
+Netherlands | `nl`| 2.121.000,25
+Poland | `pl` | 2 121 000,25
+United Kingdom | `en-UK` | 2,121,000.25
 
 Please note that if a currency does not correspond to a chosen language tag, it might be not correctly displayed. What is more, *number format locale* settings refer only to text format displayed on the tree graph. In the left panel a dot `.` is an expected decimal separator regardless chosen standard locales.   
 
