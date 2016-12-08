@@ -5,10 +5,9 @@
 4. [Basic actions supported by SilverDecisions](https://github.com/bkamins/SilverDecisions/wiki/Documentation#4-basic-actions-supported-by-silverdecisions)
 5. [Actions in left panel](https://github.com/bkamins/SilverDecisions/wiki/Documentation#5-actions-in-left-panel)
 6. [Toolbar actions](https://github.com/bkamins/SilverDecisions/wiki/Documentation#6-toolbar-actions)
-7. [Working with SilverDecisions](https://github.com/bkamins/SilverDecisions/wiki/Documentation#7-working-with-SilverDecisions)
-8. [Custom settings for tree visualization](https://github.com/bkamins/SilverDecisions/wiki/Documentation#8-custom-settings-for-tree-visualization)
-9. [Tips and tricks](https://github.com/bkamins/SilverDecisions/wiki/Documentation#9-tips-and-tricks)
-10. [Known issues](https://github.com/bkamins/SilverDecisions/wiki/Documentation#10-known-issues)
+7. [Custom settings for tree visualization](https://github.com/bkamins/SilverDecisions/wiki/Documentation#7-custom-settings-for-tree-visualization)
+8. [Tips and tricks](https://github.com/bkamins/SilverDecisions/wiki/Documentation#8-tips-and-tricks)
+9. [Known issues](https://github.com/bkamins/SilverDecisions/wiki/Documentation#9-known-issues)
 
 # 1. How to start using SilverDecisions?
 Go to http://www.silverdecisions.pl/ and Run the application.
@@ -196,33 +195,10 @@ Is shown only if floating text is selected.
 [Back to top](https://github.com/bkamins/SilverDecisions/wiki/Documentation#table-of-contents)
    
 
-# 7. Working with SilverDecisions
 
 
-### Important note about saving files
-Saving diagram and export to PNG/SVG use default browser settings for saving files. The default saved file name format is `decisiontree@YYYY.MM.DD_HH.MM.SS.[JSON|PNG|SVG]`. If you want to change this name (_save as_ action) you have to adjust settings of your browser, e.g.:
-- Google Chrome: go to *Settings/Advanced settings/Downloads section* - box `Ask where to save each file before downloading` must be checked
-- Mozilla Firefox: go to *Options/General/Downloads section* and check the box `Always ask me where to save files` 
-- Microsoft Edge: go to *Settings/Advanced settings/Downloads section* and check the box `Ask me what to do before each download`
 
-The diagram name may be changed when `File download` dialog box appears after clicking on `save` button.
-
-**Note** that trees are saved in tree metadata with their layout mode and options. All the files are saved/exported to the default downloads repository set in your browser.
-
-### Error control
-- Parent nodes (decision nodes or chance nodes) without child nodes are marked with `!!`. This sign means, that the subsequent (child) nodes should be added.
-- Chance nodes with probabilities which do not sum up to 1 are also marked with `!!`.
-- Wrong number format: if the number in an input field is put in a wrong format (e.g. negative probability value or empty field left), red underline in input field appears, but no other error is shown globally. Note that after exiting the node edition dialog, the last correct value (the one before the error) is retained.
-- Errors within settings panel are not signified at all. If one puts a wrong value in any of settings' fields, it is silently replaced by default value or last correct value. Therefore, before making any settings' changes, make sure they are correct.
-
-### Selecting, copying and pasting the nodes
-- It is possible to move the whole tree or any of its nodes by simply selecting them and moving the mouse coursor.
-- To copy or paste the nodes you can use key shortcuts (`ctrl+c`/`ctrl+v`) or choose corresponding options from the right-click mouse context menu.
-- Any selected node gets copied along with all its subsequent nodes. This means that by copying any parent node, a whole its subtree gets copied. 
-- It is possible to copy and paste multiple disconnected subtrees.
-- Any selected nodes or subtrees can be copied both to canvas (as single nodes/subtrees) or to diagram structure. To paste copied nodes to canvas just right-click anywhere on the canvas (nodes get deselected) and choose *paste* option from the left-click context menu. Please note that `ctr+v` key shortcut works only for pasting the nodes/subtrees to any part of the tree graph. To do it, just select an appropriate node and click *paste* or press `ctrl+v`. Copied subtree should be added to this node.
-
-# 8. Custom settings for tree visualization
+# 7. Custom settings for tree visualization
 <a name="SETTINGS"></a>
 ### Settings panel
 
@@ -346,7 +322,32 @@ Notes on the diagram can be made in floating text boxes, which may be added by s
 
 [Back to top](https://github.com/bkamins/SilverDecisions/wiki/Documentation#table-of-contents)
 
-# 9. Tips and tricks
+# 8. Tips and tricks
+
+### Important note about saving files
+Saving diagram and export to PNG/SVG use default browser settings for saving files. The default saved file name format is `decisiontree@YYYY.MM.DD_HH.MM.SS.[JSON|PNG|SVG]`. If you want to change this name (_save as_ action) you have to adjust settings of your browser, e.g.:
+- Google Chrome: go to *Settings/Advanced settings/Downloads section* - box `Ask where to save each file before downloading` must be checked
+- Mozilla Firefox: go to *Options/General/Downloads section* and check the box `Always ask me where to save files` 
+- Microsoft Edge: go to *Settings/Advanced settings/Downloads section* and check the box `Ask me what to do before each download`
+
+The diagram name may be changed when `File download` dialog box appears after clicking on `save` button.
+
+**Note** that trees are saved in tree metadata with their layout mode and options. All the files are saved/exported to the default downloads repository set in your browser.
+
+### Error control
+- Parent nodes (decision nodes or chance nodes) without child nodes are marked with `!!`. This sign means, that the subsequent (child) nodes should be added.
+- Chance nodes with probabilities which do not sum up to 1 are also marked with `!!`.
+- Wrong number format: if the number in an input field is put in a wrong format (e.g. negative probability value or empty field left), red underline in input field appears, but no other error is shown globally. Note that after exiting the node edition dialog, the last correct value (the one before the error) is retained.
+- Errors within settings panel are not signified at all. If one puts a wrong value in any of settings' fields, it is silently replaced by default value or last correct value. Therefore, before making any settings' changes, make sure they are correct.
+
+### Selecting, copying and pasting the nodes
+- It is possible to move the whole tree or any of its nodes by simply selecting them and moving the mouse coursor.
+- To copy or paste the nodes you can use key shortcuts (`ctrl+c`/`ctrl+v`) or choose corresponding options from the right-click mouse context menu.
+- Any selected node gets copied along with all its subsequent nodes. This means that by copying any parent node, a whole its subtree gets copied. 
+- It is possible to copy and paste multiple disconnected subtrees.
+- Any selected nodes or subtrees can be copied both to canvas (as single nodes/subtrees) or to diagram structure. To paste copied nodes to canvas just right-click anywhere on the canvas (nodes get deselected) and choose *paste* option from the left-click context menu. Please note that `ctr+v` key shortcut works only for pasting the nodes/subtrees to any part of the tree graph. To do it, just select an appropriate node and click *paste* or press `ctrl+v`. Copied subtree should be added to this node.
+
+### Other tips & tricks
 - By default the diagram has a `TREE` layout. It is recommended to construct and develop the tree in this layout. In turn `MANUAL` layout is preferred when final corrections are made.
 - To add subsequent chance/decision nodes, one may right-click on the node and select a suitable option from the context menu or alternatively left-click on the node and use <kbd>ctrl</kbd> + <kbd>alt</kbd> + <kbd>c</kbd> *for chance node* or <kbd>d</kbd> *for decision node* key shortcuts, what speeds up editing the tree.
 - `UNDO` and `REDO` toolbar actions are also recommended in tree edition.
@@ -355,7 +356,7 @@ Notes on the diagram can be made in floating text boxes, which may be added by s
 
 [Back to top](https://github.com/bkamins/SilverDecisions/wiki/Documentation#table-of-contents)
 
-# 10. Known issues
+# 9. Known issues
 - Export to PNG is not supported in Internet Explorer, if you need it please use other browser.
 
 [Back to top](https://github.com/bkamins/SilverDecisions/wiki/Documentation#table-of-contents)
