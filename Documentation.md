@@ -5,7 +5,7 @@
 4. [Basic actions supported by SilverDecisions](https://github.com/bkamins/SilverDecisions/wiki/Documentation#4-basic-actions-supported-by-silverdecisions)
 5. [Actions in left panel](https://github.com/bkamins/SilverDecisions/wiki/Documentation#5-actions-in-left-panel)
 6. [Toolbar actions](https://github.com/bkamins/SilverDecisions/wiki/Documentation#6-toolbar-actions)
-7. [Custom settings for tree visualization](https://github.com/bkamins/SilverDecisions/wiki/Documentation#7-custom-settings-for-tree-visualization)
+7. [Formatting numbers and selecting colors](https://github.com/bkamins/SilverDecisions/wiki/Documentation#7-formatting-numbers-and-selecting-colors)
 8. [Tips and tricks](https://github.com/bkamins/SilverDecisions/wiki/Documentation#8-tips-and-tricks)
 9. [Known issues](https://github.com/bkamins/SilverDecisions/wiki/Documentation#9-known-issues)
 
@@ -198,7 +198,7 @@ Is shown only if floating text is selected.
 
 
 
-# 7. Custom settings for tree visualization
+# 7. Formatting numbers and selecting colors
 <a name="SETTINGS"></a>
 ### Settings panel
 
