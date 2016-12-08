@@ -89,7 +89,7 @@ Under each decision and chance node of the tree there is the number that represe
 
 Terminal nodes are annotated in a bit different way. On their right there are two values: the higher is an aggregate *payoff* of the whole path of the tree starting from the root, that would be collected if we end up in a given node (e.g. look at the third node from the top on our example tree: $200 would be the payoff if one ends up in this node). The lower value is the probability that we will actually end up in this particular terminal node. For instance the probability of 0.00 in the third node from the top means this is not the optimal path (it will never be selected because the upper branch of the tree is preferred). On the other hand the probabilities in upper two terminal nodes are positive as they lay on the *optimal path*.
 
-Finally there are the values on the edges. They represent respectively the payoff of selecting the given edge and the probability that the edge will be selected from its parent node. In chance nodes this value can be edited. In decision nodes this value is a result of optimization.
+Finally, there are the values on the edges. They represent respectively the payoff of selecting the given edge and the probability that the edge will be selected from its parent node. In chance nodes this value can be edited. In decision nodes this value is a result of optimization.
 
 **Notice**: If there are several branches coming out of a decision node that are equally good (have the same expected value) _all of them_ will be highlighted in green by default as optimal and _all of the edges_ coming out from this decision node that are on optimal path will have their probability set to 1.00.
 
@@ -323,9 +323,10 @@ Notes on the diagram can be made in floating text boxes, which may be added by s
 
 # 8. Linking to your decision tree
 
-SilverDecisions provides a mechanism to share your decision tree with others through an interactive link. Please look at the examples below
+SilverDecisions provides a mechanism to share your decision tree with others through an interactive link. Please look at the examples below:
  - open an editable tree [click](http://www.silverdecisions.pl/SilverDecisions.html?LOAD_SD_TREE_JSON=https://raw.githubusercontent.com/wiki/bkamins/SilverDecisions/examples/decisiontree@2016.11.20_12.25.44.json)
  - open a read-only (i.e. not editable) tree [click](http://www.silverdecisions.pl/SilverDecisions.html?LOAD_SD_TREE_JSON=https://raw.githubusercontent.com/wiki/bkamins/SilverDecisions/examples/decisiontree@2016.11.20_12.25.44.json&readonly=True)
+
 
 In order to accomplish such functionality the following steps need to be taken:
  - create a decision tree
@@ -336,17 +337,17 @@ In order to accomplish such functionality the following steps need to be taken:
     - `?LOAD_SD_TREE_JSON=`
     - address to the JSON file (e.g. `http://mydomain.com/trees/tree.json`)
 
-Finally the link should look following:
+Finally, the link should look following:
 
 `http://www.silverdecisions.pl/SilverDecisions.html?LOAD_SD_TREE_JSON=http://mydomain.com/trees/tree.json`
 
-Now you can share with others!
+Now the link can be shared with other people interested in the same decision tree. 
 
 If you want the link to be read-only append it with `&readonly=True`. In the above example the link will look following:
 
 `http://www.silverdecisions.pl/SilverDecisions.html?LOAD_SD_TREE_JSON=http://mydomain.com/trees/tree.json`
 
-Please note that while user can edit the tree, they cannot save it on your web page. They can only save the tree locally on their computers. If they want to share it with others they need to upload it to some hosting provider and construct the link again. 
+Please note that while user can edit the tree, they cannot save it on your web page. They can only save the tree locally on their computers. If they want to share it with others, they again need to follow the steps above (i.e. upload the file to some hosting website and construct the link again). 
 
 [Back to top](https://github.com/bkamins/SilverDecisions/wiki/Documentation#table-of-contents)
 
