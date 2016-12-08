@@ -107,12 +107,7 @@ There are three layout options on the right of the toolbar: `manual`, `tree` (de
 
 Some other layout options may be found on the left in `Layout` panel. You can change there the horizontal and vertical margin by simply left-clicking on the slider and moving it to the left or right. If you move the *horizontal margin* slider to the right you will see that the left canvas margin gets wider. Try moving the *vertical margin* slider to the right - see the top margin gets wider. Within layout panel *nodes' size* and *edges' slant* can be also controlled. By moving the *node size* slider you can scale the nodes and by moving the *edge slant* slider you may control the maximum slant for plotting the sloping part of the edge. For `TREE` and `CLUSTER` layout mode, you can also see tree high and width settings in `Layout` panel on the left.
 
-More advanced settings options may be found in `SETTINGS` panel in toolbar.
-- In `General` section font family and size as well as number format locale might be changed by typing values to suitable boxes. Try typing 'Arial black' to *font family* box and '9px' to *font size* box. See, the text on the tree has changed. *Number format locale* requires typing the *language tag* to adjust a desirable format. *Font weight* and *font size* might be changed by selecting one of the options from the context menu. 
-- In the next two sections the `Payoff number format`and `Probability number format` may be adjusted, including *number style*, *fractions digits* or *color*. For payoffs you can additionally change *grouping separators* and *currency* options including the way currency is displayed (symbol/code/name). Probability numbers may be displayed as decimals or percentages in different size or color.
-- `Node` part enables setting different graphical options for different nodes: decision ones, chance ones and terminal ones. Moreover, unique stroke width and color can be also adjusted for all the nodes on the optimal path.
-- In `Edge` section analogous modifications can be made.
-- Finally, the `Diagram title` includes the font, margin and subtitle options.
+Options regarding number formatting, currency type and colors can be found in [`SETTINGS`](#SETTINGS) panel in toolbar. 
 
 ## Tree export and import
 
@@ -200,9 +195,8 @@ Is shown only if floating text is selected.
 [Back to top](https://github.com/bkamins/SilverDecisions/wiki/Documentation#table-of-contents)
    
 
-# 7. Settings and options
+# 7. Working with SilverDecisions
 
-## SilverDecisions options and functionalities
 
 ### Important note about saving files
 Saving diagram and export to PNG/SVG use default browser settings for saving files. The default saved file name format is `decisiontree@YYYY.MM.DD_HH.MM.SS.[JSON|PNG|SVG]`. If you want to change this name (_save as_ action) you have to adjust settings of your browser, e.g.:
@@ -226,6 +220,18 @@ The diagram name may be changed when `File download` dialog box appears after cl
 - Any selected node gets copied along with all its subsequent nodes. This means that by copying any parent node, a whole its subtree gets copied. 
 - It is possible to copy and paste multiple disconnected subtrees.
 - Any selected nodes or subtrees can be copied both to canvas (as single nodes/subtrees) or to diagram structure. To paste copied nodes to canvas just right-click anywhere on the canvas (nodes get deselected) and choose *paste* option from the left-click context menu. Please note that `ctr+v` key shortcut works only for pasting the nodes/subtrees to any part of the tree graph. To do it, just select an appropriate node and click *paste* or press `ctrl+v`. Copied subtree should be added to this node.
+
+# 8. <a name="SETTINGS"></>Customizing application to your needs
+
+### Settings panel
+
+- In `General` section font family and size as well as number format locale might be changed by typing values to suitable boxes. Try typing 'Arial black' to *font family* box and '9px' to *font size* box. See, the text on the tree has changed. *Number format locale* requires typing the *language tag* to adjust a desirable format. *Font weight* and *font size* might be changed by selecting one of the options from the context menu. 
+- In the next two sections the `Payoff number format`and `Probability number format` may be adjusted, including *number style*, *fractions digits* or *color*. For payoffs you can additionally change *grouping separators* and *currency* options including the way currency is displayed (symbol/code/name). Probability numbers may be displayed as decimals or percentages in different size or color.
+- `Node` part enables setting different graphical options for different nodes: decision ones, chance ones and terminal ones. Moreover, unique stroke width and color can be also adjusted for all the nodes on the optimal path.
+- In `Edge` section analogous modifications can be made.
+- Finally, the `Diagram title` includes the font, margin and subtitle options.
+
+
 
 ### Recommended settings for *chosen standard locales*
 [BCP 47 language tag](https://tools.ietf.org/html/rfc5646) is a locale implemented in SilverDecisions. Below there is a list of recommended language tags settings for certain countries:
@@ -339,7 +345,7 @@ Notes on the diagram can be made in floating text boxes, which may be added by s
 
 [Back to top](https://github.com/bkamins/SilverDecisions/wiki/Documentation#table-of-contents)
 
-# 8. Tips and tricks
+# 9. Tips and tricks
 - By default the diagram has a `TREE` layout. It is recommended to construct and develop the tree in this layout. In turn `MANUAL` layout is preferred when final corrections are made.
 - To add subsequent chance/decision nodes, one may right-click on the node and select a suitable option from the context menu or alternatively left-click on the node and use <kbd>ctrl</kbd> + <kbd>alt</kbd> + <kbd>c</kbd> *for chance node* or <kbd>d</kbd> *for decision node* key shortcuts, what speeds up editing the tree.
 - `UNDO` and `REDO` toolbar actions are also recommended in tree edition.
@@ -348,7 +354,7 @@ Notes on the diagram can be made in floating text boxes, which may be added by s
 
 [Back to top](https://github.com/bkamins/SilverDecisions/wiki/Documentation#table-of-contents)
 
-# 9. Known issues
+# 10. Known issues
 - Export to PNG is not supported in Internet Explorer, if you need it please use other browser.
 
 [Back to top](https://github.com/bkamins/SilverDecisions/wiki/Documentation#table-of-contents)
