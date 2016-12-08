@@ -345,7 +345,7 @@ Now the link can be shared with other people interested in the same decision tre
 
 If you want the link to be read-only append it with `&readonly=True`. In the above example the link will look following:
 
-`http://www.silverdecisions.pl/SilverDecisions.html?LOAD_SD_TREE_JSON=http://mydomain.com/trees/tree.json`
+`http://www.silverdecisions.pl/SilverDecisions.html?LOAD_SD_TREE_JSON=http://mydomain.com/trees/tree.json&readonly=True`
 
 Please note that while user can edit the tree, they cannot save it on your web page. They can only save the tree locally on their computers. If they want to share it with others, they again need to follow the steps above (i.e. upload the file to some hosting website and construct the link again). 
 
