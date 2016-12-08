@@ -225,6 +225,7 @@ France | `fr` | 2 122 000,25
 Ireland | `en-IE` | 2,121,000.25
 Italy | `it` | 2.121.000,25
 Netherlands | `nl`| 2.121.000,25
+Russian Federation | `ru` | 2 121 000,25
 Poland | `pl` | 2 121 000,25
 United Kingdom | `en-UK` | 2,121,000.25
 
@@ -245,7 +246,7 @@ Notes on the diagram can be made in floating text boxes, which may be added by s
 ###Payoff number format
 - **Style**: *currency* (default) or *decimal* can be chosen
 - **Currency display**: currency *symbol* (default), *code* or *name* can be chosen
-- **Currency**: a specified currency may be set by typing the currency code, *USD* by default
+- **Currency**: a specified currency may be set by typing the currency code, *USD* by default (other typical currency codes are e.g.: *EUR*, *JPY*, *RUB*, *PLN*); display of currency symbol depends on chosen language locale
 - **Minimum fraction digits**: can be changed by typing the value or by clicking on the spinner on the right, *0* by default
 - **Maximum fraction digits**: can be changed by typing the value or by clicking on the spinner on the right, *2* by default
 - **Use grouping separators**: to remove the thousands separators just uncheck the box  
