@@ -327,23 +327,26 @@ SilverDecisions provides a mechanism to share your decision tree with others thr
  - open an editable tree [click](http://www.silverdecisions.pl/SilverDecisions.html?LOAD_SD_TREE_JSON=https://raw.githubusercontent.com/wiki/bkamins/SilverDecisions/examples/decisiontree@2016.11.20_12.25.44.json)
  - open a read-only (i.e. not editable) tree [click](http://www.silverdecisions.pl/SilverDecisions.html?LOAD_SD_TREE_JSON=https://raw.githubusercontent.com/wiki/bkamins/SilverDecisions/examples/decisiontree@2016.11.20_12.25.44.json&readonly=True)
 
-In order to accomplish such functionality the following steps need to be made:
+In order to accomplish such functionality the following steps need to be taken:
  - create a decision tree
  - export the decision tree as JSON file (use `Save current diagram` option)
- - upload the JSON file to the Internet. Let's assume it is available at http://mydomain.com/trees/tree.json
+ - upload the JSON file to the Internet. In this example let's assume that the uploaded tree is available at `http://mydomain.com/trees/tree.json`
  - Construct a link with the following parts: 
     - `http://www.silverdecisions.pl/SilverDecisions.html`
     - `?LOAD_SD_TREE_JSON=`
     - address to the JSON file (e.g. `http://mydomain.com/trees/tree.json`)
 
-Finally the link should look following
+Finally the link should look following:
+
 `http://www.silverdecisions.pl/SilverDecisions.html?LOAD_SD_TREE_JSON=http://mydomain.com/trees/tree.json`
-Now you can share with others. 
+
+Now you can share with others!
+
 If you want the link to be read-only append it with `&readonly=True`. In the above example the link will look following:
+
 `http://www.silverdecisions.pl/SilverDecisions.html?LOAD_SD_TREE_JSON=http://mydomain.com/trees/tree.json`
 
 Please note that while user can edit the tree, they cannot save it on your web page. They can only save the tree locally on their computers. If they want to share it with others they need to upload it to some hosting provider and construct the link again. 
-
 
 [Back to top](https://github.com/bkamins/SilverDecisions/wiki/Documentation#table-of-contents)
 
