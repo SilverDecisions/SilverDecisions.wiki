@@ -6,8 +6,9 @@
 5. [Actions in left panel](https://github.com/bkamins/SilverDecisions/wiki/Documentation#5-actions-in-left-panel)
 6. [Toolbar actions](https://github.com/bkamins/SilverDecisions/wiki/Documentation#6-toolbar-actions)
 7. [Formatting numbers and selecting colors](https://github.com/bkamins/SilverDecisions/wiki/Documentation#7-formatting-numbers-and-selecting-colors)
-8. [Tips and tricks](https://github.com/bkamins/SilverDecisions/wiki/Documentation#8-tips-and-tricks)
-9. [Known issues](https://github.com/bkamins/SilverDecisions/wiki/Documentation#9-known-issues)
+8. [Linking to your decision tree](https://github.com/bkamins/SilverDecisions/wiki/Documentation#8-linking-to-your-decision-tree)
+9. [Tips and tricks](https://github.com/bkamins/SilverDecisions/wiki/Documentation#9-tips-and-tricks)
+10. [Known issues](https://github.com/bkamins/SilverDecisions/wiki/Documentation#10-known-issues)
 
 # 1. How to start using SilverDecisions?
 Go to http://www.silverdecisions.pl/ and Run the application.
@@ -320,7 +321,33 @@ Notes on the diagram can be made in floating text boxes, which may be added by s
 
 [Back to top](https://github.com/bkamins/SilverDecisions/wiki/Documentation#table-of-contents)
 
-# 8. Tips and tricks
+# 8. Linking to your decision tree
+
+SilverDecisions provides a mechanism to share your decision tree with others through an interactive link. Please look at the examples below
+ - open an editable tree [click](http://www.silverdecisions.pl/SilverDecisions.html?LOAD_SD_TREE_JSON=https://raw.githubusercontent.com/wiki/bkamins/SilverDecisions/examples/decisiontree@2016.11.20_12.25.44.json)
+ - open a read-only (i.e. not editable) tree [click](http://www.silverdecisions.pl/SilverDecisions.html?LOAD_SD_TREE_JSON=https://raw.githubusercontent.com/wiki/bkamins/SilverDecisions/examples/decisiontree@2016.11.20_12.25.44.json&readonly=True)
+
+In order to accomplish such functionality the following steps need to be made:
+ - create a decision tree
+ - export the decision tree as JSON file (use `Save current diagram` option)
+ - upload the JSON file to the Internet. Let's assume it is available at http://mydomain.com/trees/tree.json
+ - Construct a link with the following parts: 
+    - `http://www.silverdecisions.pl/SilverDecisions.html`
+    - `?LOAD_SD_TREE_JSON=`
+    - address to the JSON file (e.g. `http://mydomain.com/trees/tree.json`)
+
+Finally the link should look following
+`http://www.silverdecisions.pl/SilverDecisions.html?LOAD_SD_TREE_JSON=http://mydomain.com/trees/tree.json`
+Now you can share with others. 
+If you want the link to be read-only append it with `&readonly=True`. In the above example the link will look following:
+`http://www.silverdecisions.pl/SilverDecisions.html?LOAD_SD_TREE_JSON=http://mydomain.com/trees/tree.json`
+
+Please note that while user can edit the tree, they cannot save it on your web page. They can only save the tree locally on their computers. If they want to share it with others they need to upload it to some hosting provider and construct the link again. 
+
+
+[Back to top](https://github.com/bkamins/SilverDecisions/wiki/Documentation#table-of-contents)
+
+# 9. Tips and tricks
 
 ### Important note about saving files
 Saving diagram and export to PNG/SVG use default browser settings for saving files. The default saved file name format is `decisiontree@YYYY.MM.DD_HH.MM.SS.[JSON|PNG|SVG]`. If you want to change this name (_save as_ action) you have to adjust settings of your browser, e.g.:
@@ -354,7 +381,7 @@ The diagram name may be changed when `File download` dialog box appears after cl
 
 [Back to top](https://github.com/bkamins/SilverDecisions/wiki/Documentation#table-of-contents)
 
-# 9. Known issues
+# 10. Known issues
 - Export to PNG is not supported in Internet Explorer, if you need it please use other browser.
 
 [Back to top](https://github.com/bkamins/SilverDecisions/wiki/Documentation#table-of-contents)
