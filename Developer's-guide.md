@@ -1,4 +1,4 @@
-SilverDecisions project is built with JavaScript ECMAScript 6 compiled to ES5 with [Babel](https://babeljs.io/), [npm](nodejs.org) and [gulp](gulpjs.com).
+SilverDecisions project is built with JavaScript ECMAScript 6 compiled to ES5 with [Babel](https://babeljs.io/), [npm](https://nodejs.org) and [gulp](https://gulpjs.com).
 
 Core dependencies are:
 * [D3.js](https://d3js.org/) v4
