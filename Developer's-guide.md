@@ -48,6 +48,12 @@ You can run `default`, `watch`, `build-js`, `build-css` tasks with `--dev` argum
  * `tree-designer` - decision tree designer files
  * `validation` - validators
  
+# Configuration
 
+//TODO
+
+# JSON file format
+
+//TODO
 
 SilverDecisions developer's guide is under construction.
