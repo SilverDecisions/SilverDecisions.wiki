@@ -1,4 +1,6 @@
-SilverDecisions developer's guide is under construction.
+SilverDecisions project is built with JavaScript ECMAScript 6 compiled to ES5 with [Babel](https://babeljs.io/), [npm](nodejs.org) and [gulp](gulpjs.com).
+
+
 
 # Quick start
 
@@ -40,3 +42,5 @@ You can run `default`, `watch`, `build-js`, `build-css` tasks with `--dev` argum
  * `tree-designer` - decision tree designer files
  * `validation` - validators
  
+
+SilverDecisions developer's guide is under construction.
