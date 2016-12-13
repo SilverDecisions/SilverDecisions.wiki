@@ -4,6 +4,7 @@ Core dependencies are:
 * [D3.js](https://d3js.org/) v4
 * [Math.js](http://mathjs.org/)
 * [i18next](http://i18next.com/)
+* [lodash](https://lodash.com/)
 
 All dependencies are imported as ES6 modules and are prepackaged in the distribution files.
 
