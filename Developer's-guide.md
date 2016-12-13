@@ -1,6 +1,11 @@
 SilverDecisions project is built with JavaScript ECMAScript 6 compiled to ES5 with [Babel](https://babeljs.io/), [npm](nodejs.org) and [gulp](gulpjs.com).
 
+Core dependencies are:
+* [D3.js](https://d3js.org/) v4
+* [Math.js](http://mathjs.org/)
+* [i18next](http://i18next.com/)
 
+All dependencies are imported as ES6 modules and are prepackaged in the distribution files.
 
 # Quick start
 
@@ -42,5 +47,6 @@ You can run `default`, `watch`, `build-js`, `build-css` tasks with `--dev` argum
  * `tree-designer` - decision tree designer files
  * `validation` - validators
  
+
 
 SilverDecisions developer's guide is under construction.
