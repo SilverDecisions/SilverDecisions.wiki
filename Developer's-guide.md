@@ -45,6 +45,7 @@ You can run `default`, `watch`, `build-js`, `build-css` tasks with `--dev` argum
  * `model` - data model implementation classes
  * `objective` - objective rules 
  * `styles` - scss styles source directory (sass-lang.com) 
+ * `templates` - HTML template partials
  * `tree-designer` - decision tree designer files
  * `validation` - validators
  
