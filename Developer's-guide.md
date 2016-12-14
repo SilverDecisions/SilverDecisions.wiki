@@ -34,9 +34,9 @@ You can run `default`, `watch`, `build-js`, `build-css` tasks with `--dev` argum
 
 # Project structure
 
-* `docs` - website of SilverDecisions
 * `demo` - demo usage of SilverDecisions
 * `dist` - distribution folder generated with gulp 
+* `docs` - website of SilverDecisions
 * `src` - source files directory
 * `test` - unit tests
 
@@ -44,7 +44,7 @@ You can run `default`, `watch`, `build-js`, `build-css` tasks with `--dev` argum
  * `i18n` - internationalization files (i18n is implemented using [i18next](http://i18next.com/))
  * `model` - data model implementation classes
  * `objective` - objective rules 
- * `styles` - scss styles source directory (sass-lang.com) 
+ * `styles` - css styles source directory (sass-lang.com) 
  * `templates` - HTML template partials
  * `tree-designer` - decision tree designer files
  * `validation` - validators
