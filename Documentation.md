@@ -388,6 +388,7 @@ The diagram name may be changed when `File download` dialog box appears after cl
 
 # 10. Known issues
 - Export to PNG is not supported in Internet Explorer, if you need it please use other browser.
+- Sometimes it is reported that the application has pauses in responsiveness under Internet Explorer; if the situation persists on your machine consider switching to other browser.
 
 [Back to top](https://github.com/bkamins/SilverDecisions/wiki/Documentation#table-of-contents)
 
