@@ -5,7 +5,7 @@
 4. [Basic actions supported by SilverDecisions](https://github.com/bkamins/SilverDecisions/wiki/Documentation#4-basic-actions-supported-by-silverdecisions)
 5. [Actions in left panel](https://github.com/bkamins/SilverDecisions/wiki/Documentation#5-actions-in-left-panel)
 6. [Toolbar actions](https://github.com/bkamins/SilverDecisions/wiki/Documentation#6-toolbar-actions)
-7. [Formatting numbers and selecting colors](https://github.com/bkamins/SilverDecisions/wiki/Documentation#7-formatting-numbers-and-selecting-colors)
+7. [Application settings](https://github.com/bkamins/SilverDecisions/wiki/Documentation#7-application-settings)
 8. [Linking to your decision tree](https://github.com/bkamins/SilverDecisions/wiki/Documentation#8-linking-to-your-decision-tree)
 9. [Tips and tricks](https://github.com/bkamins/SilverDecisions/wiki/Documentation#9-tips-and-tricks)
 10. [Known issues](https://github.com/bkamins/SilverDecisions/wiki/Documentation#10-known-issues)
@@ -199,7 +199,7 @@ Is shown only if floating text is selected.
 
 
 
-# 7. Formatting numbers and selecting colors
+# 7. Application settings
 <a name="SETTINGS"></a>
 ### Settings panel overview
 
