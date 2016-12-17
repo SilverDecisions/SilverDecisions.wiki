@@ -208,8 +208,8 @@ When you click `SETTINGS` button in the top right corner the following options a
 - In the next two sections the `Payoff number format`and `Probability number format` may be adjusted, including *number style*, *fractions digits* or *color*. For payoffs you can additionally change *grouping separators* and *currency* options including the way currency is displayed (symbol/code/name). Probability numbers may be displayed as decimals or percentages in different size or color.
 - `Node` part enables setting different graphical options for different nodes: decision ones, chance ones and terminal ones. Moreover, unique stroke width and color can be also adjusted for all the nodes on the optimal path.
 - In `Edge` section analogous modifications can be made.
-- Finally, the `Diagram title` includes the font, margin and subtitle options.
-
+- `Diagram title` section includes the font, margin and subtitle options.
+- `Other` options allow you to control how the tree is repainted (their main use is on system/browser configurations that have problems with correct handling of JavaScript repaint events)
 
 
 ### Choosing language locale for number formatting
