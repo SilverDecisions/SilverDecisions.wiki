@@ -1,4 +1,4 @@
-# Table of contents
+﻿# Table of contents
 1. [How to start using SilverDecisions?](https://github.com/bkamins/SilverDecisions/wiki/Documentation#1-how-to-start-using-silverdecisions)
 2. [What is a decision tree?](https://github.com/bkamins/SilverDecisions/wiki/Documentation#2-what-is-a-decision-tree)
 3. [Creating your first decision tree](https://github.com/bkamins/SilverDecisions/wiki/Documentation#3-creating-your-first-decision-tree)
@@ -20,6 +20,7 @@ To start creating the tree simply press right mouse button anywhere in the white
 In the next step try to add two *terminal nodes* for each chance node in an analogous way. When you finish, left-click on the first node - the `Decision node` dialog has appeared on the left. *Decision node* label, as well as *edges'* labels and payoffs may be changed there. Then left-click on any of the *chance nodes* to see its dialog on the left. Right now you can see a new option for edges to be changed: it's probability. The decision tree you have just created will find the optimal decision path as soon as all the necessary parameters are set.
 
 Fully detailed guide on creating decision trees with SilverDecisions including some advanced options may be found further in this documentation.
+
 
 # 2. What is a decision tree?
 
@@ -70,7 +71,7 @@ The software was tested under Windows, Linux and OS X and should work on them. T
 Here we describe basic steps that lead to creation of  _A Simple Investment Decision Model_ tree presented at the beginning of this guide.
 
 1. When you start the application the plotting canvas is empty.
-2. Press right mouse button anywhere in the plotting canvas. The context menu will pop-up. Choose _Add Decision Node_ option.
+2. Press right mouse button anywhere in the plotting canvas. The context menu will pop-up. Choose _Add Decision Node_ option. Note that context menu might be also opened by double-click anywhere on the canvas.
 3. Observe that there are `!!` marks at top-right side of the decision node. This means that the tree is not proper (it is not allowed to have decision node without child nodes).
 4. Select decision node by left-clicking on it. In left panel *Decision Node* dialog has appeared. Enter `Investment decision` text into it. Observe that you can press <kbd>Enter</kbd> after the word `Investment` to add a new line to the text.
 5. Now we will add tree title. Left-click on `Details` option in left panel and write text `A Simple Investment Decision Model` in the title box. A title of the decision tree appears in plotting canvas. Observe that now the decision node we have edited became deselected and its properties dialog has disappeared from the left panel.
@@ -124,7 +125,7 @@ In this section you have learned how to work with SilverDecisions. For further d
 ### Mouse actions:
 - **left mouse button**: node and edges selection (you can select multiple objects by left-clicking on the canvas and moving the mouse)
 - **right mouse button**: context menu (adding/manipulating nodes, copy-paste, adding text box)
-- **left mouse double click on a node**: select a subtree
+- **left mouse double click**:  context menu (adding/manipulating nodes, copy-paste, adding text box)
 
 ### Keyboard shortcuts
 - **Del**: delete selected nodes
@@ -201,6 +202,11 @@ Is shown only if floating text is selected.
 
 # 7. Application settings
 <a name="SETTINGS"></a>
+
+### Language selection
+Currently SilverDecisions is available in 2 languages: English and Polish. Language might be selected on the application [home page](http://www.silverdecisions.pl/).
+
+
 ### Settings panel overview
 
 When you click `SETTINGS` button in the top right corner the following options are available:
@@ -354,6 +360,15 @@ Please note that while user can edit the tree, they cannot save it on your web p
 
 # 9. Tips and tricks
 
+### Mobile/Tablet support
+SilverDecisions mobile/tablet functionality was tested on Chrome and it should work on it properly. 
+Please mind the following functionality disparities for mobile/tablet touch activities:
+- **Long press** on the canvas: open context menu (corresponds to **double left-click**/**right click** on PC)
+- **Double tapping** anywhere on the canvas/on the left panel/on the toolbar: zoom
+- **Long press and move**: selection brush (corresponds to region selection)
+- **Multitouch**: zoom. Please note, that when multitouch pinch is detected, selection brush gets disabled for a few seconds. Then it is possible to scroll or zoom the canvas.
+- **Tap and move**: scrolling. Please note that paning/scrolling the canvas is possible only when selection brush is disabled. It is marked with pop-up warining in the top left corner of the canvas.
+
 ### Important note about saving files
 Saving diagram and export to PNG/SVG use default browser settings for saving files. The default saved file name format is `decisiontree@YYYY.MM.DD_HH.MM.SS.[JSON|PNG|SVG]`. If you want to change this name (_save as_ action) you have to adjust settings of your browser, e.g.:
 - Google Chrome: go to *Settings/Advanced settings/Downloads section* - box `Ask where to save each file before downloading` must be checked
@@ -380,9 +395,12 @@ The diagram name may be changed when `File download` dialog box appears after cl
 ### Other tips & tricks
 - By default the diagram has a `TREE` layout. It is recommended to construct and develop the tree in this layout. In turn `MANUAL` layout is preferred when final corrections are made.
 - To add subsequent chance/decision nodes, one may right-click on the node and select a suitable option from the context menu or alternatively left-click on the node and use <kbd>ctrl</kbd> + <kbd>alt</kbd> + <kbd>c</kbd> *for chance node* or <kbd>d</kbd> *for decision node* key shortcuts, what speeds up editing the tree.
+- In the same way (by choosing a suitable option from the context menu or using key shortcuts) chance or decision nodes might be injected directly to the edge. To do so, a given edge must be *selected*. 
 - `UNDO` and `REDO` toolbar actions are also recommended in tree edition.
 - Diagram layout mode as well as layout parameters (e.g. margins) are saved in tree metadata.
 - Note that not only standard colors are available in color palette settings
+
+
 
 [Back to top](https://github.com/bkamins/SilverDecisions/wiki/Documentation#table-of-contents)
 
