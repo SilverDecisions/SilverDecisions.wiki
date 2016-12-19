@@ -366,7 +366,7 @@ Please mind the following functionality disparities between PC and mobile/tablet
 - **Long press** on the canvas: open context menu (corresponds to **double left-click**/**right click** on PC)
 - **Double tapping** anywhere on the canvas/on the left panel/on the toolbar: zoom
 - **Long press and move**: selection brush (corresponds to region selection)
-- **Multitouch**: zoom. Please note, that when multitouch pinch is detected, selection brush gets disabled for a few seconds. Then it is possible to scroll or zoom the canvas.
+- **Multitouch**: zoom. Please note, that when multitouch pinch is detected, selection brush gets disabled for a moment. Then it is possible to scroll or zoom the canvas.
 - **Tap and move**: scrolling. Please note that paning/scrolling the canvas is possible only when selection brush is disabled. It is marked with pop-up warining in the top left corner of the canvas.
 
 ### Important note about saving files
