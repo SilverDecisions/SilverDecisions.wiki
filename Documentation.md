@@ -362,7 +362,7 @@ Please note that while user can edit the tree, they cannot save it on your web p
 
 ### Mobile/Tablet support
 SilverDecisions mobile/tablet functionality was tested on Chrome and it should work on it properly. 
-Please mind the following functionality disparities for mobile/tablet touch activities:
+Please mind the following functionality disparities between PC and mobile/tablet touch activities:
 - **Long press** on the canvas: open context menu (corresponds to **double left-click**/**right click** on PC)
 - **Double tapping** anywhere on the canvas/on the left panel/on the toolbar: zoom
 - **Long press and move**: selection brush (corresponds to region selection)
