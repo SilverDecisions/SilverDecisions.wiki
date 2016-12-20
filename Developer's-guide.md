@@ -49,9 +49,57 @@ You can run `default`, `watch`, `build-js`, `build-css` tasks with `--dev` argum
  * `tree-designer` - decision tree designer files
  * `validation` - validators
  
+
+# Sample usage
+
+SilverDecisions application is created with a **SilverDecisions** constructor function:
+```javascript
+
+var container = "#app-container";
+var config = { //optional config object
+    ...
+};
+var data = { ... }; // optional object/json string with saved diagram
+
+var app = new SilverDecisions(container, config, data);  
+
+```
 # Configuration
 
-//TODO
+The **SilverDecisions** function takes 3 parameters:
+
+1. id, selector or DOM element of app container element
+2. optional config object
+3. optional object/json string with saved diagram 
+
+Configuration object properties:
+
+* **readOnly** - boolean (default: false)
+* **lng** - language key ('en')
+* **buttons** - an object with the toolbar buttons visibility configuration:
+    * **new** - new diagram button (true)
+    * **save** - save current diagram button (true)
+    * **open** - open existing diagram button (true)
+    * **exportToPng** - export to PNG button (true)
+    * **exportToSvg** - export to SVG button (true)
+* **rule** - default objective rule name ('expected-value-maximization')
+* **format** - an object with default [number format options](https://developer.mozilla.org/pl/docs/Web/JavaScript/Reference/Global_Objects/NumberFormat):
+    * **payoff** - payoff number format options:
+        * **style** - ('currency')
+        * **currency** - ('USD')
+        * **currencyDisplay** - ('symbol')
+        * **minimumFractionDigits** - (0)
+        * **maximumFractionDigits** - (2)
+        * **useGrouping** - (true)
+    * **probability** - probability number format options:
+        * **style** - ('decimal')
+        * **minimumFractionDigits** - (2)
+        * **maximumFractionDigits** - (3)
+        * **useGrouping** - (true)
+* **jsonFileDownload** - enable/disable json file download after the 'save' button is clicked (true)
+* **title** - default diagram title ('')
+* **description** - default diagram description ('')
+* **treeDesigner** - an object with the default tree designer options
 
 # JSON file format
 
