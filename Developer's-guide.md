@@ -75,7 +75,7 @@ The **SilverDecisions** function takes 3 parameters:
 Configuration object properties:
 
 * **readOnly** - boolean (default: false)
-* **lng** - language key ('en')
+* **lng** - GUI language key ('en')
 * **buttons** - an object with the toolbar buttons visibility configuration:
     * **new** - new diagram button (true)
     * **save** - save current diagram button (true)
