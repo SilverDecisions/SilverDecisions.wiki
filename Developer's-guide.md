@@ -82,6 +82,13 @@ Configuration object properties:
     * **open** - open existing diagram button (true)
     * **exportToPng** - export to PNG button (true)
     * **exportToSvg** - export to SVG button (true)
+* **exports** - an object with the diagram export options:
+    * **show** - show 'export' toolbar group (true)
+    * **serverUrl** - url of the export server ('http://export.highcharts.com')
+    * **pdf** - PDF export configuration object:
+        * **mode** - export mode, available values: 'client', 'server', 'fallback' ('server')
+    * **png** - PNG export configuration object:
+        * **mode** - export mode, available values: 'client', 'server', 'fallback' ('fallback')
 * **rule** - default objective rule name ('expected-value-maximization')
 * **format** - an object with default [number format options](https://developer.mozilla.org/pl/docs/Web/JavaScript/Reference/Global_Objects/NumberFormat):
     * **payoff** - payoff number format options:
