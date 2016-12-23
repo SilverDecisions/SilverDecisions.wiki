@@ -375,7 +375,7 @@ Please mind the following functionality disparities between PC and mobile/tablet
 **Note** that trees are saved in tree metadata with their layout mode and options. All the files are saved/exported to the default downloads repository set in your browser.
 
 #### File name
-Saving diagram and export to PNG/SVG/PDF use default browser settings for saving files. The default saved file name format is `decisiontree@YYYY.MM.DD_HH.MM.SS.[JSON|PNG|SVG]`. If you want to change this name (_save as_ action) you have to adjust settings of your browser, e.g.:
+Saving diagram and export to PNG/SVG/PDF use default browser settings for saving files. The default saved file name format is `decisiontree@YYYY.MM.DD_HH.MM.SS.[JSON|PNG|SVG|PDF]`. If you want to change this name (_save as_ action) you have to adjust settings of your browser, e.g.:
 - Google Chrome: go to *Settings/Advanced settings/Downloads section* - box `Ask where to save each file before downloading` must be checked
 - Mozilla Firefox: go to *Options/General/Downloads section* and check the box `Always ask me where to save files` 
 - Microsoft Edge: go to *Settings/Advanced settings/Downloads section* and check the box `Ask me what to do before each download`
@@ -384,7 +384,7 @@ The diagram name may be changed when `File download` dialog box appears after cl
 
 #### PNG/SVG/PDF export format
 - SVG is a recommended export format as it guarantees exactly the same image as seen in the browser and the fastest way of export. 
-- PDF export is performed via [external converter](http://export.highcharts.com). It is not guaranteed that exported diagram looks exactly the same like in the browser: fonts which are **not** included in PDF renderer will **not** be embedded in exported PDF file. 
+- PDF export is performed via [external converter](http://export.highcharts.com). It is not guaranteed that exported diagram looks exactly the same like in the browser: fonts which are **not** on PDF renderer server will **not** be substituted by alternatives in exported PDF file.
 - Export preserves selection: if the nodes or edges are selected at the time of exporting the diagram, they will also look like selected in the exported file. 
 
 
@@ -417,7 +417,7 @@ The diagram name may be changed when `File download` dialog box appears after cl
 - Sometimes it is reported that the application has pauses in responsiveness under Internet Explorer; if the situation persists on your machine consider switching to other browser.
 - Under some configurations (eg. Windows 7 and Internet Explorer 11) there is a problem with repainting of the tree; in such a case consider toggling options *Settings/Other/Disable animations* and *Settings/Other/Force full redraw of edges*; if the problem is not solved consider switching to other browser.
 - Under Linux <kbd>Ctrl-Alt-T</kbd> shortcut may conflict with *open terminal*;
-- Sometimes there might be some problems with application on iPad
+- Currently there are be some problems with application on iOS and OS X, we are working on fixing them
 
 [Back to top](https://github.com/bkamins/SilverDecisions/wiki/Documentation#table-of-contents)
 
