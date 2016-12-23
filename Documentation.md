@@ -409,6 +409,7 @@ The diagram name may be changed when `File download` dialog box appears after cl
 - Sometimes it is reported that the application has pauses in responsiveness under Internet Explorer; if the situation persists on your machine consider switching to other browser.
 - Under some configurations (eg. Windows 7 and Internet Explorer 11) there is a problem with repainting of the tree; in such a case consider toggling options *Settings/Other/Disable animations* and *Settings/Other/Force full redraw of edges*; if the problem is not solved consider switching to other browser.
 - Under Linux <kbd>Ctrl-Alt-T</kbd> shortcut may conflict with *open terminal*;
+- There might be some problems with application on iPad
 
 [Back to top](https://github.com/bkamins/SilverDecisions/wiki/Documentation#table-of-contents)
 
