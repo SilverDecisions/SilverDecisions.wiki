@@ -384,7 +384,7 @@ The diagram name may be changed when `File download` dialog box appears after cl
 
 #### PNG/SVG/PDF export format
 - SVG is a recommended export format as it guarantees exactly the same image as seen in the browser and the fastest way of export. 
-- PDF export is performed via [external converter](http://export.highcharts.com). It is not guaranteed that exported diagram looks exactly the same like in the browser: fonts which are **not** on PDF renderer server will **not** be substituted by alternatives in exported PDF file.
+- PDF export is performed via [external converter](http://export.highcharts.com). It is not guaranteed that exported diagram looks exactly the same like in the browser: fonts which are **not** on PDF renderer server will be substituted by alternatives in exported PDF file.
 - Export preserves selection: if the nodes or edges are selected at the time of exporting the diagram, they will also look like selected in the exported file. 
 
 
