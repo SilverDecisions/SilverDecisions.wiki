@@ -113,7 +113,7 @@ Options regarding number formatting, currency type and colors can be found in [`
 
 ## Tree export and import
 
-First few toolbar actions correspond to creating new diagram (note that this option clears the whole diagram), opening an existing diagram or saving the current one. By clicking on `Open an existing diagram` you can load an already created tree from your disk. Note that only files saved in [JSON](https://en.wikipedia.org/wiki/JSON) format might be loaded to the application. To save your tree just click on `Save current diagram` option - the tree is then automatically saved to disk in JSON format to a download folder set in your browser. The next toolbar panel enables exporting the graphical diagram to [PNG](https://en.wikipedia.org/wiki/Portable_Network_Graphics) or [SVG](https://en.wikipedia.org/wiki/Scalable_Vector_Graphics) format. Note that tree is saved in tree metadata in its layout mode and with its layout parameters.
+First few toolbar actions correspond to creating new diagram (note that this option clears the whole diagram), opening an existing diagram or saving the current one. By clicking on `Open an existing diagram` you can load an already created tree from your disk. Note that only files saved in [JSON](https://en.wikipedia.org/wiki/JSON) format might be loaded to the application. To save your tree just click on `Save current diagram` option - the tree is then automatically saved to disk in JSON format to a download folder set in your browser. The next toolbar panel enables exporting the graphical diagram to [PNG](https://en.wikipedia.org/wiki/Portable_Network_Graphics), [SVG](https://en.wikipedia.org/wiki/Scalable_Vector_Graphics) or [PDF](https://en.wikipedia.org/wiki/Portable_Document_Format) format. Note that tree is saved in tree metadata in its layout mode and with its layout parameters.
 
 In this section you have learned how to work with SilverDecisions. For further detailed information about all the application options and functionality please read the descriptions below. 
 
@@ -182,6 +182,7 @@ Is shown only if floating text is selected.
 - **Save current diagram**: saves current diagram to disk
 - **PNG**: saves current diagram in PNG format
 - **SVG**: saves current diagram in SVG format
+- **PDF**: saves current diagram in PDF format
 - **MANUAL**: allow manual positioning of nodes of the tree
 - **TREE**: default, automatic layout of nodes of the tree aligned to the left
 - **CLUSTER**: automatic layout of nodes of the tree aligned to the right
@@ -370,14 +371,22 @@ Please mind the following functionality disparities between PC and mobile/tablet
 - **Tap and move**: scrolling. Please note that paning/scrolling the canvas is possible only when selection brush is disabled. It is marked with pop-up warining in the top left corner of the canvas.
 
 ### Important note about saving files
-Saving diagram and export to PNG/SVG use default browser settings for saving files. The default saved file name format is `decisiontree@YYYY.MM.DD_HH.MM.SS.[JSON|PNG|SVG]`. If you want to change this name (_save as_ action) you have to adjust settings of your browser, e.g.:
+
+**Note** that trees are saved in tree metadata with their layout mode and options. All the files are saved/exported to the default downloads repository set in your browser.
+
+#### File name
+Saving diagram and export to PNG/SVG/PDF use default browser settings for saving files. The default saved file name format is `decisiontree@YYYY.MM.DD_HH.MM.SS.[JSON|PNG|SVG]`. If you want to change this name (_save as_ action) you have to adjust settings of your browser, e.g.:
 - Google Chrome: go to *Settings/Advanced settings/Downloads section* - box `Ask where to save each file before downloading` must be checked
 - Mozilla Firefox: go to *Options/General/Downloads section* and check the box `Always ask me where to save files` 
 - Microsoft Edge: go to *Settings/Advanced settings/Downloads section* and check the box `Ask me what to do before each download`
 
 The diagram name may be changed when `File download` dialog box appears after clicking on `save` button.
 
-**Note** that trees are saved in tree metadata with their layout mode and options. All the files are saved/exported to the default downloads repository set in your browser.
+#### PNG/SVG/PDF export format
+- SVG is a recommended export format as it guarantees exactly the same image as seen in the browser and the fastest way of export. 
+- PDF export is performed via [external converter](http://export.highcharts.com). It is not guaranteed that exported diagram looks exactly the same like in the browser: fonts which are **not** included in PDF renderer will **not** be embedded in exported PDF file. 
+- Export preserves selection: if the nodes or edges are selected at the time of exporting the diagram, they will also look like selected in the exported file. 
+
 
 ### Error control
 - Parent nodes (decision nodes or chance nodes) without child nodes are marked with `!!`. This sign means, that the subsequent (child) nodes should be added.
@@ -405,11 +414,10 @@ The diagram name may be changed when `File download` dialog box appears after cl
 [Back to top](https://github.com/bkamins/SilverDecisions/wiki/Documentation#table-of-contents)
 
 # 10. Known issues
-- Export to PNG is not supported in Internet Explorer, if you need it please use other browser.
 - Sometimes it is reported that the application has pauses in responsiveness under Internet Explorer; if the situation persists on your machine consider switching to other browser.
 - Under some configurations (eg. Windows 7 and Internet Explorer 11) there is a problem with repainting of the tree; in such a case consider toggling options *Settings/Other/Disable animations* and *Settings/Other/Force full redraw of edges*; if the problem is not solved consider switching to other browser.
 - Under Linux <kbd>Ctrl-Alt-T</kbd> shortcut may conflict with *open terminal*;
-- There might be some problems with application on iPad
+- Sometimes there might be some problems with application on iPad
 
 [Back to top](https://github.com/bkamins/SilverDecisions/wiki/Documentation#table-of-contents)
 
