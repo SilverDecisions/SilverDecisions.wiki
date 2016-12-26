@@ -1,4 +1,4 @@
-[**< Back to Documentation**](https://github.com/bkamins/SilverDecisions/wiki/Documentation)
+[**<** Back to **Documentation**](https://github.com/bkamins/SilverDecisions/wiki/Documentation)
 
 Sequentiality and uncertainty are inherent in practical decision making. The former means that decision makers have to consider multi-staged strategies, encompassing several actions following one another, rather than only a single action. The latter, that a decision makers' payoffs depend not only on actions but also on exogenous events (states of the world), which may often be perceived as random. The actions and reactions are usually intertwined, further complicating the picture. Decision trees are used as a model that helps to discover, understand and communicate the structure of such decision problems.
 
