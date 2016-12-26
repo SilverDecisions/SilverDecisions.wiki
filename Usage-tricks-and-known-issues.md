@@ -54,3 +54,8 @@ The diagram name may be changed when `File download` dialog box appears after cl
 - Under some configurations (eg. Windows 7 and Internet Explorer 11) there is a problem with repainting of the tree; in such a case consider toggling options *Settings/Other/Disable animations* and *Settings/Other/Force full redraw of edges*; if the problem is not solved consider switching to other browser.
 - Under Linux <kbd>Ctrl-Alt-T</kbd> shortcut may conflict with *open terminal*;
 - Currently there are be some problems with application on iOS and OS X, we are working on fixing them
+
+***
+The project is developed at [Decision Support and Analysis Division](http://kolegia.sgh.waw.pl/pl/kae/struktura/ie/struktura/zwiad/Strony/default.aspx), [Warsaw School of Economics](http://www.sgh.waw.pl/en/Pages/default.aspx) as a part of [ROUTE-TO-PA Project](http://routetopa.eu/) that has received funding from the European Union’s Horizon 2020 research and innovation programme under grant agreement No 645860.
+<p align = "center"><img src="http://routetopa.eu/wp-content/uploads/2015/06/LogoRtPA-150.png" height="85"> <img src="http://routetopa.eu/wp-content/uploads/2015/06/120x80xeu-flag.jpg.pagespeed.ic.1Y-bLkcGFb@2x.jpg">  </p>
+
