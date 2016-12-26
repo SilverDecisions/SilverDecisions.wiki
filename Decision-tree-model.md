@@ -30,3 +30,5 @@ The leftmost node is called **root node** and it is the first decision node (fir
 In SilverDecisions application the probabilities of events and the values associated with those events or decisions are defined in edges. Expected values calculated for every set of decisions-and-events are displayed in each decision/chance node, while terminal nodes show the outcomes and the probabilities that one end up in a specified terminal node. 
 
 Note, that each edge is combined with two nodes: the one on the left, from which the edge comes out is called **parent node** and the second one on the right is called **child node**. **Subtree** is an another term associated with decision trees - it represents that part of the tree which starts in any child node and all together with its descendants form a subtree. For instance, the subtree staring in the root node is the entire tree.
+
+[**>** Move on to **Create your first decision tree with SilverDecisions**](https://github.com/bkamins/SilverDecisions/wiki/Create-your-first-decision-tree-with-SilverDecisions)
