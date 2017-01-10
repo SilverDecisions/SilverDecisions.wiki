@@ -1,4 +1,6 @@
-SilverDecisions project is built with JavaScript ECMAScript 6 compiled to ES5 with [Babel](https://babeljs.io/), [npm](https://nodejs.org) and [gulp](https://gulpjs.com).
+SilverDecisions is a browser-based application. It can be used as a standalone webapp or it can be easily included in any HTML web page. 
+
+The project is built with JavaScript ECMAScript 6 compiled to ES5 with [Babel](https://babeljs.io/), [npm](https://nodejs.org) and [gulp](https://gulpjs.com).
 
 Core dependencies are:
 * [D3.js](https://d3js.org/) v4
@@ -106,6 +108,14 @@ Configuration object properties:
 * **title** - default diagram title ('')
 * **description** - default diagram description ('')
 * **treeDesigner** - an object with the default tree designer options
+
+# Custom javascript events
+* `SilverDecisionsSaveEvent` - an event fired after the 'save current diagram button' was clicked by the user. Event's `details` property value is set to a JSON string with saved diagram data. Example usage:
+```javascript
+document.addEventListener('SilverDecisionsSaveEvent', function(evt){
+    console.log(evt.detail);
+});
+```
 
 # JSON file format
 
