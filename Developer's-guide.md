@@ -41,7 +41,7 @@ You can run `default`, `watch`, `build-js`, `build-css` tasks with `--dev` argum
 * `test` - unit tests
 
 ## Source files directory structure
- * `i18n` - internationalization files (i18n is implemented using [i18next](http://i18next.com/))
+ * `i18n` - internationalization files (i18n is implemented using [i18next](http://i18next.com/)); there is a tool `check_trans.py` in this directory that checks if all internationalization files are valid and consistent
  * `model` - data model implementation classes
  * `objective` - objective rules 
  * `styles` - css styles source directory (sass-lang.com) 
@@ -49,7 +49,6 @@ You can run `default`, `watch`, `build-js`, `build-css` tasks with `--dev` argum
  * `tree-designer` - decision tree designer files
  * `validation` - validators
  
-
 # Sample usage
 
 SilverDecisions application is created with a **SilverDecisions** constructor function:
