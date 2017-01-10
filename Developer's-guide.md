@@ -8,7 +8,7 @@ Core dependencies are:
 * [i18next](http://i18next.com/)
 * [lodash](https://lodash.com/)
 
-All dependencies are imported as ES6 modules and are prepackaged in the distribution files.
+All javascript dependencies are imported as ES6 modules and are prepackaged in the distribution files.
 
 # Quick start
 
