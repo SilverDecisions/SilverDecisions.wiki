@@ -208,18 +208,18 @@ document.addEventListener('SilverDecisionsSaveEvent', function(evt){
 });
 ```
 
+
 # JSON file format
 
 SilverDecisions JSON object has following properties:
-* **SilverDecisions** - version of the SilverDecisions app used to save diagram file.
+* **SilverDecisions** - version of the SilverDecisions app used to save diagram file (**required**)
+* **trees** - decision trees data; list of the root nodes (**required**, may be an empty array)
 * **lng** - GUI language key
 * **title** - diagram title
 * **description** - diagram description
-* **format** - number format options (same as described in [Configuration section](#user-content-configuration))
-* **treeDesigner** - tree designer options (same as described in [Configuration section](#treedesigner-configuration-object-properties))
-* **trees** - decision trees data (described below)
+* **format** - number format options (same as described in the [Configuration section](#user-content-configuration))
+* **treeDesigner** - tree designer options (same as described in the [Configuration section](#treedesigner-configuration-object-properties))
 * **texts** - list of floating texts
-
 
 
 SilverDecisions developer's guide is under construction.
