@@ -46,7 +46,7 @@ You can run `default`, `watch`, `build-js`, `build-css` tasks with `--dev` argum
  * `i18n` - internationalization files (i18n is implemented using [i18next](http://i18next.com/)); there is a tool `check_trans.py` in this directory that checks if all internationalization files are valid and consistent
  * `model` - data model implementation classes
  * `objective` - objective rules 
- * `styles` - [Sass scss](sass-lang.com) styles source directory, compiled to css with [gulp-sass](https://github.com/dlmanning/gulp-sass) plugin 
+ * `styles` - [Sass scss](http://sass-lang.com) styles source directory, compiled to css with [gulp-sass](https://github.com/dlmanning/gulp-sass) plugin 
  * `templates` - HTML template partials, compiled with [lodash template function](https://lodash.com/docs/4.17.2#template)
  * `tree-designer` - decision tree designer files
  * `validation` - validators
