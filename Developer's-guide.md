@@ -8,7 +8,7 @@ Core dependencies are:
 * [i18next](http://i18next.com/)
 * [lodash](https://lodash.com/)
 
-All javascript dependencies are imported as ES6 modules and are prepackaged in the distribution files.
+All javascript dependencies are imported as ES6 modules and are prepackaged in the distribution files. List of all prepackaged dependencies may be found in `package.json` file.
 
 Icons used in the app come from [Material Icons](https://material.io/icons/) and are [included via Google Web Fonts](http://google.github.io/material-design-icons/#setup-method-1-using-via-google-web-fonts).
 
