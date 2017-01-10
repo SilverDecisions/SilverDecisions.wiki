@@ -109,10 +109,99 @@ Configuration object properties:
 * **jsonFileDownload** - enable/disable json file download after the 'save' button is clicked (true)
 * **title** - default diagram title ('')
 * **description** - default diagram description ('')
-* **treeDesigner** - an object with the default tree designer options
+* **treeDesigner** - an object with the default tree designer options, described below
+
+## treeDesigner configuration object properties
+* **margin** 
+    * **left** - (25)
+    * **right** - (25)
+    * **top** - (25)
+    * **bottom** - (25)
+* **layout** 
+    * **type** - available values: 'manual', 'tree', 'cluster' ('tree')
+    * **nodeSize** - (40)
+    * **gridHeight** - (75)
+    * **gridWidth** - (150)
+    * **edgeSlantWidthMax** - (20)    
+* **fontFamily** - ('sans-serif')
+* **fontSize** - ('12px')
+* **fontWeight** - ('normal')
+* **fontStyle** - ('normal')
+* **node** 
+    * **strokeWidth** - ('1px')
+    * **optimal** 
+        * **stroke** - ('#006f00')
+        * **strokeWidth** - ('1.5px')
+    * **label**
+        * **fontSize** - ('1em')
+        * **color** - ('black')
+    * **payoff** 
+        * **fontSize** - ('1em')
+        * **color** - ('black')   
+        * **negativeColor** - ('#b60000')   
+    * **decision** 
+        * **fill** - ('#ff7777')
+        * **stroke** - ('#660000')
+        * **selected** 
+            * **fill** - ('#aa3333')
+    * **chance**
+        * **fill** - ('#ffff44')
+        * **stroke** - ('#666600')
+        * **selected** 
+            * **fill** - ('#aaaa00') 
+    * **terminal** 
+        * **fill** - ('#44ff44')
+        * **stroke** - ('black')
+        * **selected** 
+            * **fill** - ('#00aa00')
+        * **payoff** 
+            * **fontSize** - ('1em')
+            * **color** - ('black')
+            * **negativeColor** - ('#b60000')
+* **edge** 
+    * **stroke** - ('#424242')
+    * **strokeWidth** - ('1.5')
+    * **optimal** 
+        * **stroke** - ('#006f00')
+        * **strokeWidth** - ('2.4')
+    * **selected** 
+        * **stroke** - ('#045ad1')
+        * **strokeWidth** - ('3.5')
+    * **label**
+        * **fontSize** - ('1em')
+        * **color** - ('black')
+    * **payoff** 
+        * **fontSize** - ('1em')
+        * **color** - ('black')   
+        * **negativeColor** - ('#b60000')   
+* **probability**
+    * **fontSize** - ('1em')
+    * **color** - ('#0000d7')
+* **title** - ('sans-serif')
+    * **fontSize** - ('16px')
+    * **fontWeight** - ('bold')
+    * **fontStyle** - ('normal')
+    * **color** - ('#000000')
+    * **margin** 
+        * **top** - (15)
+        * **bottom** - (10)
+* **description** - ('sans-serif')
+    * **show** - (true)
+    * **fontSize** - ('12px')
+    * **fontWeight** - ('bold')
+    * **fontStyle** - ('normal')
+    * **color** - ('#000000')
+    * **margin** 
+        * **top** - (5)
+        * **bottom** - (10)
+* **disableAnimations** - (false)
+* **forceFullEdgeRedraw** - (false)
+
+
+
 
 # Custom javascript events
-* `SilverDecisionsSaveEvent` - an event fired after the 'save current diagram button' was clicked by the user. Event's `details` property value is set to a JSON string with saved diagram data. Example usage:
+* `SilverDecisionsSaveEvent` - an event fired after the 'save current diagram button' was clicked by the user. Event object's `details` property value is set to a JSON string with saved diagram data. Example usage:
 ```javascript
 document.addEventListener('SilverDecisionsSaveEvent', function(evt){
     console.log(evt.detail);
