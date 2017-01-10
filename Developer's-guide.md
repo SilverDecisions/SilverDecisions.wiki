@@ -112,12 +112,12 @@ Configuration object properties:
 * **treeDesigner** - an object with the default tree designer options, described below
 
 ## treeDesigner configuration object properties
-* **margin** 
+* **margin** - an object containing default plotting canvas margins
     * **left** - (25)
     * **right** - (25)
     * **top** - (25)
     * **bottom** - (25)
-* **layout** 
+* **layout** - default layout settings
     * **type** - available values: 'manual', 'tree', 'cluster' ('tree')
     * **nodeSize** - (40)
     * **gridHeight** - (75)
@@ -127,10 +127,10 @@ Configuration object properties:
 * **fontSize** - ('12px')
 * **fontWeight** - ('normal')
 * **fontStyle** - ('normal')
-* **node** 
+* **node** - [node settings](https://github.com/bkamins/SilverDecisions/wiki/4.-Application-settings#user-content-node) 
     * **strokeWidth** - ('1px')
     * **optimal** 
-        * **stroke** - ('#006f00')
+        * **stroke** - stroke color ('#006f00')
         * **strokeWidth** - ('1.5px')
     * **label**
         * **fontSize** - ('1em')
@@ -140,7 +140,7 @@ Configuration object properties:
         * **color** - ('black')   
         * **negativeColor** - ('#b60000')   
     * **decision** 
-        * **fill** - ('#ff7777')
+        * **fill** - fill color ('#ff7777')
         * **stroke** - ('#660000')
         * **selected** 
             * **fill** - ('#aa3333')
@@ -158,7 +158,7 @@ Configuration object properties:
             * **fontSize** - ('1em')
             * **color** - ('black')
             * **negativeColor** - ('#b60000')
-* **edge** 
+* **edge** - [edge settings](https://github.com/bkamins/SilverDecisions/wiki/4.-Application-settings#user-content-edge) 
     * **stroke** - ('#424242')
     * **strokeWidth** - ('1.5')
     * **optimal** 
@@ -174,10 +174,10 @@ Configuration object properties:
         * **fontSize** - ('1em')
         * **color** - ('black')   
         * **negativeColor** - ('#b60000')   
-* **probability**
+* **probability** - probability font options
     * **fontSize** - ('1em')
     * **color** - ('#0000d7')
-* **title** - ('sans-serif')
+* **title** - diagram title settings
     * **fontSize** - ('16px')
     * **fontWeight** - ('bold')
     * **fontStyle** - ('normal')
@@ -185,7 +185,7 @@ Configuration object properties:
     * **margin** 
         * **top** - (15)
         * **bottom** - (10)
-* **description** - ('sans-serif')
+* **description** - diagram subtitle settings
     * **show** - (true)
     * **fontSize** - ('12px')
     * **fontWeight** - ('bold')
