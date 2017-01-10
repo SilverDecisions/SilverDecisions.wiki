@@ -222,4 +222,29 @@ SilverDecisions JSON object has following properties:
 * **texts** - list of floating texts
 
 
+#Data Model
+
+**Point**
+* **x**
+* **y**
+
+**Node**
+* **type** - 'decision', 'chance' or 'terminal'
+* **childEdges** - list of edges going out of the node
+* **name** - label of the node
+* **location** - point
+* **computed** - computed values
+
+**Edge**
+* **parentNode** - parent node
+* **childNode** - child node
+* **name** - edge label
+* **probability** 
+* **payoff** 
+* **computed** - computed values
+
+**Text** (floating text)
+* **value** - text value
+* **location** - point
+
 SilverDecisions developer's guide is under construction.
