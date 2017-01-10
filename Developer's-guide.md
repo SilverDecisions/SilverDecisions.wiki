@@ -201,7 +201,7 @@ Configuration object properties:
 
 
 # Custom javascript events
-* `SilverDecisionsSaveEvent` - an event fired after the 'save current diagram button' was clicked by the user. Event object's `details` property value is set to a JSON string with saved diagram data. Example usage:
+* `SilverDecisionsSaveEvent` - an event fired after the 'save current diagram button' was clicked by the user. Event object's `detail` property value is set to a JSON string with saved diagram data. Example usage:
 ```javascript
 document.addEventListener('SilverDecisionsSaveEvent', function(evt){
     console.log(evt.detail);
