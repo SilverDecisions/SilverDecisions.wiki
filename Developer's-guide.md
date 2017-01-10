@@ -10,6 +10,8 @@ Core dependencies are:
 
 All javascript dependencies are imported as ES6 modules and are prepackaged in the distribution files.
 
+Icons used in the app come from [Material Icons](https://material.io/icons/) and are [included via Google Web Fonts](http://google.github.io/material-design-icons/#setup-method-1-using-via-google-web-fonts).
+
 # Quick start
 
 1. Clone the repository
