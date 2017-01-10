@@ -210,6 +210,16 @@ document.addEventListener('SilverDecisionsSaveEvent', function(evt){
 
 # JSON file format
 
-//TODO
+SilverDecisions JSON object has following properties:
+* **SilverDecisions** - version of the SilverDecisions app used to save diagram file.
+* **lng** - GUI language key
+* **title** - diagram title
+* **description** - diagram description
+* **format** - number format options (same as described in [Configuration section](#user-content-configuration))
+* **treeDesigner** - tree designer options (same as described in [Configuration section](#treedesigner-configuration-object-properties))
+* **trees** - decision trees data (described below)
+* **texts** - list of floating texts
+
+
 
 SilverDecisions developer's guide is under construction.
