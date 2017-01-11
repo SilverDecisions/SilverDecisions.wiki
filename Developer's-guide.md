@@ -119,83 +119,83 @@ Configuration object properties:
     * **bottom** - (25)
 * **layout** - default layout settings
     * **type** - available values: 'manual', 'tree', 'cluster' ('tree')
-    * **nodeSize** - (40)
-    * **gridHeight** - (75)
-    * **gridWidth** - (150)
-    * **edgeSlantWidthMax** - (20)    
+    * **nodeSize** - node symbol size (40)
+    * **gridHeight** - grid height   (75)
+    * **gridWidth** - grid width (150)
+    * **edgeSlantWidthMax** - maximum slant for plotting the sloping part of the edge (20)    
 * **fontFamily** - ('sans-serif')
 * **fontSize** - ('12px')
 * **fontWeight** - ('normal')
 * **fontStyle** - ('normal')
 * **node** - [node settings](https://github.com/bkamins/SilverDecisions/wiki/4.-Application-settings#user-content-node) 
-    * **strokeWidth** - ('1px')
-    * **optimal** 
+    * **strokeWidth** - stroke width ('1px')
+    * **optimal** - settings for nodes that belong to an optimal path
         * **stroke** - stroke color ('#006f00')
-        * **strokeWidth** - ('1.5px')
+        * **strokeWidth** - stroke width ('1.5px')
     * **label**
-        * **fontSize** - ('1em')
-        * **color** - ('black')
-    * **payoff** 
-        * **fontSize** - ('1em')
-        * **color** - ('black')   
-        * **negativeColor** - ('#b60000')   
-    * **decision** 
+        * **fontSize** - label font size ('1em')
+        * **color** -  label font color ('black')
+    * **payoff** - settings for payoffs in nodes
+        * **fontSize** - font size ('1em')
+        * **color** - font color ('black')   
+        * **negativeColor** - font color for negative payoffs ('#b60000')   
+    * **decision** - settings for decision nodes
         * **fill** - fill color ('#ff7777')
-        * **stroke** - ('#660000')
-        * **selected** 
-            * **fill** - ('#aa3333')
-    * **chance**
-        * **fill** - ('#ffff44')
-        * **stroke** - ('#666600')
-        * **selected** 
-            * **fill** - ('#aaaa00') 
-    * **terminal** 
-        * **fill** - ('#44ff44')
-        * **stroke** - ('black')
-        * **selected** 
-            * **fill** - ('#00aa00')
-        * **payoff** 
-            * **fontSize** - ('1em')
-            * **color** - ('black')
-            * **negativeColor** - ('#b60000')
+        * **stroke** - stroke color ('#660000')
+        * **selected** - settings for selected decision nodes
+            * **fill** - fill color ('#aa3333')
+    * **chance** - settings for chance nodes
+        * **fill** - fill color ('#ffff44')
+        * **stroke** - stroke color ('#666600')
+        * **selected**  - settings for selected chance nodes
+            * **fill** - fill color ('#aaaa00') 
+    * **terminal** - settings for terminal nodes
+        * **fill** - fill color ('#44ff44')
+        * **stroke** - stroke color ('black')
+        * **selected**  - settings for selected terminal nodes
+            * **fill** - fill color ('#00aa00')
+        * **payoff**  settings for terminal nodes' payoffs
+            * **fontSize** - font size ('1em')
+            * **color** - font color ('black')
+            * **negativeColor** - font color for negative payoffs ('#b60000')
 * **edge** - [edge settings](https://github.com/bkamins/SilverDecisions/wiki/4.-Application-settings#user-content-edge) 
-    * **stroke** - ('#424242')
-    * **strokeWidth** - ('1.5')
-    * **optimal** 
+    * **stroke** - stroke color for the edges ('#424242')
+    * **strokeWidth** - stroke width ('1.5')
+    * **optimal** - settings for optimal edges
         * **stroke** - ('#006f00')
         * **strokeWidth** - ('2.4')
-    * **selected** 
-        * **stroke** - ('#045ad1')
-        * **strokeWidth** - ('3.5')
+    * **selected** - settings for selected edges
+        * **stroke** - stroke color ('#045ad1')
+        * **strokeWidth** - stroke width ('3.5')
     * **label**
-        * **fontSize** - ('1em')
-        * **color** - ('black')
-    * **payoff** 
-        * **fontSize** - ('1em')
-        * **color** - ('black')   
-        * **negativeColor** - ('#b60000')   
+        * **fontSize** - label font size ('1em')
+        * **color** - label font color ('black')
+    * **payoff** - settings for edges' payoffs
+        * **fontSize** - font size ('1em')
+        * **color** - font color ('black')   
+        * **negativeColor** - font color for negative edges' payoffs ('#b60000')   
 * **probability** - probability font options
-    * **fontSize** - ('1em')
-    * **color** - ('#0000d7')
+    * **fontSize** - font size ('1em')
+    * **color** - font color ('#0000d7')
 * **title** - diagram title settings
-    * **fontSize** - ('16px')
-    * **fontWeight** - ('bold')
-    * **fontStyle** - ('normal')
-    * **color** - ('#000000')
+    * **fontSize** - font size ('16px')
+    * **fontWeight** - font weight ('bold')
+    * **fontStyle** - font style ('normal')
+    * **color** - font color ('#000000')
     * **margin** 
-        * **top** - (15)
-        * **bottom** - (10)
+        * **top** - title top margin (15)
+        * **bottom** - title bottom margin (10)
 * **description** - diagram subtitle settings
-    * **show** - (true)
-    * **fontSize** - ('12px')
-    * **fontWeight** - ('bold')
-    * **fontStyle** - ('normal')
-    * **color** - ('#000000')
+    * **show** - show description on diagram as subtitle (true)
+    * **fontSize** - subtitle font size ('12px')
+    * **fontWeight** - subtitle font weight ('bold')
+    * **fontStyle** - subtitle font style ('normal')
+    * **color** - subtitle font color ('#000000')
     * **margin** 
-        * **top** - (5)
-        * **bottom** - (10)
-* **disableAnimations** - (false)
-* **forceFullEdgeRedraw** - (false)
+        * **top** - subtitle top margin (5)
+        * **bottom** - subtitle bottom margin (10)
+* **disableAnimations** - disable all diagram animations (false)
+* **forceFullEdgeRedraw** - force full redraw of edges (false)
 
 
 
