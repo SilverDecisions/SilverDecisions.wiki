@@ -53,6 +53,10 @@ You can run `default`, `watch`, `build-js`, `build-css` tasks with `--dev` argum
  * `tree-designer` - decision tree designer files
  * `validation` - validators
  
+## Main GIT repository branches:
+* `master` - contains current stable production version
+* `dev` - contains development version.
+
 # Sample usage
 
 SilverDecisions application is created with a **SilverDecisions** constructor function:
