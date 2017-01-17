@@ -5,6 +5,7 @@
   - [3. Actions supported by application](https://github.com/bkamins/SilverDecisions/wiki/3.-Actions-supported-by-application)
   - [4. Application settings](https://github.com/bkamins/SilverDecisions/wiki/4.-Application-settings)
   - [5. Usage tricks and known issues](https://github.com/bkamins/SilverDecisions/wiki/5.-Usage-tricks-and-known-issues)
+- [Community](https://github.com/bkamins/SilverDecisions/wiki/SilverDecisions-Community)
 - [Gallery](https://github.com/bkamins/SilverDecisions/wiki/Gallery)
 - [Developer's guide](https://github.com/bkamins/SilverDecisions/wiki/Developer's-guide)
 - [SilverDecisions in SPOD](https://github.com/bkamins/SilverDecisions/wiki/SilverDecisions-in-SPOD)
