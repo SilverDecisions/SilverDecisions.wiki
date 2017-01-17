@@ -255,5 +255,3 @@ SilverDecisions JSON object has following properties:
 **Text** (floating text)
 * **value** - text value
 * **location** - point
-
-SilverDecisions developer's guide is under construction.
