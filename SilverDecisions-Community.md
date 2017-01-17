@@ -1,15 +1,15 @@
-# SilverDecisions in the classroom
+## SilverDecisions in the classroom
 
 ... work in progress ...
 
-# SilverDecisions research
+## SilverDecisions research
 
 ... work in progress ...
 
-# SilverDecisions for public administration
+## SilverDecisions for public administration
 
 ... work in progress ...
 
-# SilverDecisions at work
+## SilverDecisions at work
 
 ... work in progress ...
