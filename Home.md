@@ -8,6 +8,8 @@ The fastest way to learn about it is to visit our [gallery of example decision t
 
 If you have any comments or questions please write an e-mail to `silverdecisions [@] sgh.waw.pl` or create an [issue](https://github.com/bkamins/SilverDecisions/issues).
 
+**SilverDecisions is a community-driven project, so if you use it for teaching, research or any other activity that you would be willing to share please let us know. We would be glad to add a link to your activities on [SilverDecisions Community](https://github.com/bkamins/SilverDecisions/wiki/SilverDecisions-Community) page.**
+
 If you find a bug or have a feature request please fill an [issue](https://github.com/bkamins/SilverDecisions/issues). Before reporting bugs please make sure that you are using the latest production version of Silver Decisions and refresh the application by pressing <kbd>Ctrl-F5</kbd>.
 
 The project is developed at [Decision Support and Analysis Division](http://kolegia.sgh.waw.pl/pl/kae/struktura/ie/struktura/zwiad/Strony/default.aspx), [Warsaw School of Economics](http://www.sgh.waw.pl/en/Pages/default.aspx).
