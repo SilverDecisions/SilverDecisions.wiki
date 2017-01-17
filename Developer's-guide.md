@@ -5,7 +5,7 @@ SilverDecisions is a browser-based application. It can be used as a standalone w
 The project is built with JavaScript ECMAScript 6 compiled to ES5 with [Babel](https://babeljs.io/), [npm](https://nodejs.org) and [gulp](https://gulpjs.com).
 
 ## Dependencies 
-SilverDecisions was created without using any heavy javascript and css frameworks (e.g Angular, Bootstrap) to ensure maximum portability and ease of use in existing web applications. 
+SilverDecisions was created without any heavy javascript and css frameworks (e.g Angular, Bootstrap) to ensure maximum portability and ease of use in existing web applications. 
 
 Core dependencies are:
 * [D3.js](https://d3js.org/) v4
