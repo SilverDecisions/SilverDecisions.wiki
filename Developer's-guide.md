@@ -36,7 +36,8 @@ You can run `default`, `watch`, `build-js`, `build-css` tasks with `--dev` argum
 
 `gulp watch --dev`
 
-# Project structure
+# Architecture
+## Project structure
 
 * `demo` - demo usage of SilverDecisions
 * `dist` - distribution folder generated with gulp 
@@ -44,7 +45,7 @@ You can run `default`, `watch`, `build-js`, `build-css` tasks with `--dev` argum
 * `src` - source files directory
 * `test` - unit tests
 
-## Source files directory structure
+### Source files directory structure
  * `i18n` - internationalization files (i18n is implemented using [i18next](http://i18next.com/)); there is a tool `check_trans.py` in this directory that checks if all internationalization files are valid and consistent
  * `model` - data model implementation classes
  * `objective` - objective rules 
@@ -53,7 +54,7 @@ You can run `default`, `watch`, `build-js`, `build-css` tasks with `--dev` argum
  * `tree-designer` - decision tree designer files
  * `validation` - validators
  
-## Main GIT repository branches:
+### Main GIT repository branches:
 * `master` - contains current stable production version
 * `dev` - contains development version.
 
