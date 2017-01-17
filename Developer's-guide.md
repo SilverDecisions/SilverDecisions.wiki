@@ -1,17 +1,3 @@
-SilverDecisions is a browser-based application. It can be used as a standalone webapp or it can be easily included in any HTML web page. 
-
-The project is built with JavaScript ECMAScript 6 compiled to ES5 with [Babel](https://babeljs.io/), [npm](https://nodejs.org) and [gulp](https://gulpjs.com).
-
-Core dependencies are:
-* [D3.js](https://d3js.org/) v4
-* [Math.js](http://mathjs.org/)
-* [i18next](http://i18next.com/)
-* [lodash](https://lodash.com/)
-
-All javascript dependencies are imported as ES6 modules and are prepackaged in the distribution files. List of all prepackaged dependencies may be found in `package.json` file.
-
-Icons used in the app come from [Material Icons](https://material.io/icons/) and are [included via Google Web Fonts](http://google.github.io/material-design-icons/#setup-method-1-using-via-google-web-fonts).
-
 # Quick start
 
 1. Clone the repository
@@ -37,6 +23,21 @@ You can run `default`, `watch`, `build-js`, `build-css` tasks with `--dev` argum
 `gulp watch --dev`
 
 # Architecture
+
+SilverDecisions is a browser-based application. It can be used as a standalone webapp or it can be easily included in any HTML web page. 
+
+The project is built with JavaScript ECMAScript 6 compiled to ES5 with [Babel](https://babeljs.io/), [npm](https://nodejs.org) and [gulp](https://gulpjs.com).
+
+Core dependencies are:
+* [D3.js](https://d3js.org/) v4
+* [Math.js](http://mathjs.org/)
+* [i18next](http://i18next.com/)
+* [lodash](https://lodash.com/)
+
+All javascript dependencies are imported as ES6 modules and are prepackaged in the distribution files. List of all prepackaged dependencies may be found in `package.json` file.
+
+Icons used in the app come from [Material Icons](https://material.io/icons/) and are [included via Google Web Fonts](http://google.github.io/material-design-icons/#setup-method-1-using-via-google-web-fonts).
+
 ## Project structure
 
 * `demo` - demo usage of SilverDecisions
