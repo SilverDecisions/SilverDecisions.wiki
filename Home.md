@@ -6,7 +6,7 @@ You can run SilverDecisions by visiting its [website](http://www.silverdecisions
 
 The fastest way to learn about it is to visit our [gallery of example decision trees](https://github.com/bkamins/SilverDecisions/wiki/Gallery).
 
-If you have any comments or questions please write an e-mail to `silverdecisions [@] sgh.waw.pl`.
+If you have any comments or questions please write an e-mail to [silverdecisions@sgh.waw.pl](mailto:silverdecisions@sgh.waw.pl).
 
 If you find a bug or have a feature request please fill an [issue](https://github.com/bkamins/SilverDecisions/issues). Before reporting bugs please make sure that you are using the latest production version of Silver Decisions and refresh the application by pressing <kbd>Ctrl-F5</kbd>.
 
