@@ -2,7 +2,9 @@ SilverDecisions is a community-driven project, so if you use it for teaching, re
 
 ## SilverDecisions in the classroom
 
-We use this software in MBA courses on the statistics and operations analysis in the CEMBA (http://cemba.pl/) and MBA-SGH (http://www.mba-sgh.pl/) programs in SGH Warsaw School of economics (http://www.sgh.waw.pl). Additionally, we use this software to illustrate decision trees in undergraduate program (Methods of Decision Analysis course).
+* [Warsaw School of Economics](www.sgh.waw.pl): SilverDecisions is taught to illustrate decision trees in undergraduate program during *Methods of Decision Analysis* course.
+* [Canadian Executive MBA] (http://cemba.pl/): SilverDecisions is used during *Statistics and Operations Analysis* course.
+* [MBA-SGH](http://www.mba-sgh.pl/): SilverDecisions is taught during *Statistics and Decision Analysis* course
 
 ## SilverDecisions research
 
