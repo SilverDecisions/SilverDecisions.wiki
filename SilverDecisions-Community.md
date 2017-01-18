@@ -4,7 +4,7 @@ SilverDecisions is a community-driven project, so if you use it for teaching, re
 
 * [Warsaw School of Economics](www.sgh.waw.pl): SilverDecisions is taught to illustrate decision trees in undergraduate program during *Methods of Decision Analysis* course.
 * [Canadian Executive MBA] (http://cemba.pl/): SilverDecisions is used during *Statistics and Operations Analysis* course.
-* [MBA-SGH](http://www.mba-sgh.pl/): SilverDecisions is taught during *Statistics and Decision Analysis* course
+* [MBA-SGH](http://www.mba-sgh.pl/): SilverDecisions is taught during *Statistics and Decision Analysis* course.
 
 ## SilverDecisions research
 
