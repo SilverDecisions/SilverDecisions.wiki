@@ -6,7 +6,7 @@ SilverDecisions is a community-driven project, so if you use it for teaching, re
 * [Canadian Executive MBA] (http://cemba.pl/): SilverDecisions is used during *Statistics and Operations Analysis* course.
 * [MBA-SGH](http://www.mba-sgh.pl/): SilverDecisions is taught during *Statistics and Decision Analysis* course.
 
-## SilverDecisions research
+## SilverDecisions in research
 
 ... work in progress ...
 
