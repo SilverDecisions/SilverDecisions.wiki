@@ -12,7 +12,7 @@ If you have any comments or questions please write an e-mail to `silverdecisions
 
 If you find a bug or have a feature request please fill an [issue](https://github.com/bkamins/SilverDecisions/issues). Before reporting bugs please make sure that you are using the latest production version of Silver Decisions and refresh the application by pressing <kbd>Ctrl-F5</kbd>.
 
-The project is developed at [Decision Support and Analysis Division](http://kolegia.sgh.waw.pl/pl/kae/struktura/ie/struktura/zwiad/Strony/default.aspx), [SGH Warsaw School of Economics](http://www.sgh.waw.pl/en/Pages/default.aspx).
+The project is developed at [Decision Analysis and Support Unit](http://kolegia.sgh.waw.pl/pl/kae/struktura/ie/struktura/zwiad/Strony/default.aspx), [SGH Warsaw School of Economics](http://www.sgh.waw.pl/en/Pages/default.aspx).
 
 This is a rewrite in JavaScript of old SilverDecisions that was developed using Microsoft Silverlight and is currently not maintained. If you liked the Silverlight version you can run it [here](http://www.silverdecisions.pl/SilverDecisionsSL.html) and its repository [here](https://bitbucket.org/bkamins/silverdecisions/).
 
