@@ -23,7 +23,7 @@ All the source files are licensed under the terms of the [GNU Lesser General Pub
 # Project team:
 * [Bogumił Kamiński](http://bogumilkaminski.pl) (project manager)
 * [Przemysław Szufel](https://szufel.pl/) (deputy project manager)
-* Michał Wasiluk (developer)
+* [Michał Wasiluk](https://github.com/mwasiluk) (developer)
 * [Michał Jakubczyk](http://www.michaljakubczyk.pl/) (designer)
 * Anna Wiertlewska (documentalist)
 * Marcin Czupryna (tester)
