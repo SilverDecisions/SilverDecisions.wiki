@@ -10,11 +10,11 @@ If you have any comments or questions please write an e-mail to `silverdecisions
 
 **SilverDecisions is a community-driven project, so if you use it for teaching, research or any other activity that you would be willing to share please let us know. We would be glad to add a link to your activities on [SilverDecisions Community](https://github.com/bkamins/SilverDecisions/wiki/SilverDecisions-Community) page.**
 
-If you find a bug or have a feature request please fill an [issue](https://github.com/bkamins/SilverDecisions/issues). Before reporting bugs please make sure that you are using the latest production version of SilverDecisions and refresh the application by pressing <kbd>Ctrl-F5</kbd>.
+If you find a bug or have a feature request, please fill an [issue](https://github.com/bkamins/SilverDecisions/issues). Before reporting bugs, please make sure that you are using the latest production version of SilverDecisions and refresh the application by pressing <kbd>Ctrl-F5</kbd>.
 
 The project is developed at [Decision Analysis and Support Unit](http://kolegia.sgh.waw.pl/pl/kae/struktura/ie/struktura/zwiad/Strony/default.aspx), [SGH Warsaw School of Economics](http://www.sgh.waw.pl/en/Pages/default.aspx).
 
-This is a rewrite in JavaScript of old SilverDecisions that was developed using Microsoft Silverlight and is currently not maintained. If you liked the Silverlight version you can run it [here](http://www.silverdecisions.pl/SilverDecisionsSL.html) and its repository [here](https://bitbucket.org/bkamins/silverdecisions/).
+This is a rewrite in JavaScript of old SilverDecisions that was developed using Microsoft Silverlight and is currently not maintained. If you liked the Silverlight version, you can run it [here](http://www.silverdecisions.pl/SilverDecisionsSL.html) and its repository [here](https://bitbucket.org/bkamins/silverdecisions/).
 
 The current JavaScript version is developed as a part of [ROUTE-TO-PA Project](http://routetopa.eu/) that has received funding from the European Union’s Horizon 2020 research and innovation programme under grant agreement No 645860. Its aim is to allow a transparent communication between public administration and citizens regarding public data about decision making processes performed by public administration.
 
@@ -29,7 +29,7 @@ All the source files are licensed under the terms of the [GNU Lesser General Pub
 * Anna Wiertlewska (documentalist)
 
 # Documentation
-If you are a user of SilverDecisions you can find documentation [here](https://github.com/bkamins/SilverDecisions/wiki/Documentation).
+If you are a user of SilverDecisions, you can find documentation [here](https://github.com/bkamins/SilverDecisions/wiki/Documentation).
 
 # Gallery
 [Here](https://github.com/bkamins/SilverDecisions/wiki/Gallery) you can find example SilverDecisions diagrams.
