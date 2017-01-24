@@ -24,6 +24,7 @@ Icons used in the app come from [Material Icons](https://material.io/icons/) and
 * `docs` - website of SilverDecisions
 * `src` - source files directory
 * `test` - unit tests
+* `test\trees` - full JSON trees used for regression testing. Filename format should be `[test name]_[pass|fail].json`, where `pass` means that the tree should produce no errors when loaded and `fail` means that there is some error in the tree that should be detected by SilverDecisions.
 
 ### Source files directory structure
  * `i18n` - internationalization files (i18n is implemented using [i18next](http://i18next.com/)); there is a tool `check_trans.py` in this directory that checks if all internationalization files are valid and consistent
