@@ -1,8 +1,8 @@
-SilverDecisions is a community-driven project, so if you use it for teaching, research or any other activity that you would be willing to share please let us know by e-mail to `silverdecisions [@] sgh.waw.pl` or create an [issue](https://github.com/bkamins/SilverDecisions/issues). We would be glad to add a link to your activities on this page.
+SilverDecisions is a community-driven project, so if you use it for teaching, research, or any other activity that you would be willing to share, please let us know by e-mail to `silverdecisions [@] sgh.waw.pl` or create an [issue](https://github.com/bkamins/SilverDecisions/issues). We would be glad to add a link to your activities on this page.
 
 ## SilverDecisions in the classroom
 
-* [Warsaw School of Economics](www.sgh.waw.pl): SilverDecisions is taught to illustrate decision trees in undergraduate program during *Methods of Decision Analysis* course.
+* [SGH Warsaw School of Economics](www.sgh.waw.pl): SilverDecisions is taught to illustrate decision trees in undergraduate program during *Methods of Decision Analysis* course.
 * [Canadian Executive MBA] (http://cemba.pl/): SilverDecisions is used during *Statistics and Operations Analysis* course.
 * [MBA-SGH](http://www.mba-sgh.pl/): SilverDecisions is taught during *Statistics and Decision Analysis* course.
 
