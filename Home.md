@@ -24,9 +24,9 @@ All the source files are licensed under the terms of the [GNU Lesser General Pub
 * [Bogumił Kamiński](http://bogumilkaminski.pl) (project manager)
 * [Przemysław Szufel](https://szufel.pl/) (deputy project manager)
 * Michał Wasiluk (developer)
-* Marcin Czupryna (tester)
-* [Michał Jakubczyk](http://www.michaljakubczyk.pl/) (tester)
+* [Michał Jakubczyk](http://www.michaljakubczyk.pl/) (designer)
 * Anna Wiertlewska (documentalist)
+* Marcin Czupryna (tester)
 
 # Documentation
 If you are a user of SilverDecisions, you can find documentation [here](https://github.com/bkamins/SilverDecisions/wiki/Documentation).
