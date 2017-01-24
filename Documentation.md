@@ -19,3 +19,4 @@ If you are a mobile/tablet user, please go to [Mobile/Tablet support](https://gi
 - [3. Actions supported by application](https://github.com/bkamins/SilverDecisions/wiki/3.-Actions-supported-by-application)
 - [4. Application settings](https://github.com/bkamins/SilverDecisions/wiki/4.-Application-settings)
 - [5. Usage tricks and known issues](https://github.com/bkamins/SilverDecisions/wiki/5.-Usage-tricks-and-known-issues)
+- [6. Working with variables](https://github.com/bkamins/SilverDecisions/wiki/6.-Working-with-variables)
