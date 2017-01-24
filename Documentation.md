@@ -2,11 +2,11 @@
 
 Go to http://www.silverdecisions.pl/ and Run the application.
 
-To start creating the tree simply press right mouse button anywhere in the white plotting canvas. Choose *Add Decision Node* option from the context menu and you will see the first node on the canvas. Then add two *chance nodes* by right-clicking on the *decision node* and choosing *Add Chance Node* option from the context menu. Now you should see the following graph:
+In order to start creating a tree, simply click the right mouse button anywhere in the white plotting canvas. Choose *Add Decision Node* option from the context menu and you will see the first node on the canvas. Then, add two *chance nodes* by right-clicking on the *decision node* and choosing *Add Chance Node* option from the context menu. Now, you should see the following graph:
 
 <p align = "center"><img src="https://github.com/bkamins/SilverDecisions/wiki/decisiontree@2016.11.20_23.47.33.png" height="160"></p>
 
-In the next step try to add two *terminal nodes* for each chance node in an analogous way. When you finish, left-click on the first node - the `Decision node` dialog has appeared on the left. *Decision node* label, as well as *edges'* labels and payoffs may be changed there. Then left-click on any of the *chance nodes* to see its dialog on the left. Right now you can see a new option for edges to be changed: it's probability. The decision tree you have just created will find the optimal decision path as soon as all the necessary parameters are set.
+In the next step, try to add two *terminal nodes* to each chance node in an analogous way. When you finish, left-click on the first node&mdash;the `Decision node` dialog has appeared on the left. *Decision node* label, as well as *edges'* labels and payoffs may be changed there. Then left-click on any of the *chance nodes* to see its dialog on the left. Right now you can see a new option for edges to be changed: it's probability. The decision tree you have just created will find the optimal decision path as soon as all the necessary parameters are set.
 
 Fully detailed guide on creating decision trees with SilverDecisions including some advanced options as well as application functionalities may be found further in this documentation. 
 
