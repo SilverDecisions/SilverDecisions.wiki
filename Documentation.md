@@ -6,11 +6,11 @@ In order to start creating a tree, simply click the right mouse button anywhere 
 
 <p align = "center"><img src="https://github.com/bkamins/SilverDecisions/wiki/decisiontree@2016.11.20_23.47.33.png" height="160"></p>
 
-In the next step, try to add two *terminal nodes* to each chance node in an analogous way. When you finish, left-click on the first node&mdash;the `Decision node` dialog has appeared on the left. *Decision node* label, as well as *edges'* labels and payoffs may be changed there. Then left-click on any of the *chance nodes* to see its dialog on the left. Right now you can see a new option for edges to be changed: it's probability. The decision tree you have just created will find the optimal decision path as soon as all the necessary parameters are set.
+In the next step, try to add two *terminal nodes* to each chance node in an analogous way. When you finish, left-click on the first node&mdash;the `Decision node` dialog will appear on the left. *Decision node* label, as well as *edges'* labels and payoffs, may be changed there. Next, left-click on any of the *chance nodes* to see its dialog on the left. Right now, you can see a new option for edges to be changed: probability. The decision tree you have just created will find the optimal decision path as soon as all the necessary parameters are set.
 
-Fully detailed guide on creating decision trees with SilverDecisions including some advanced options as well as application functionalities may be found further in this documentation. 
+A more detailed guide on creating decision trees with SilverDecisions, including some advanced options as well as application functionalities, may be found in the subsequent parts of this documentation. 
 
-If you are a mobile/tablet user please go to [Mobile/Tablet support](https://github.com/bkamins/SilverDecisions/wiki/5.-Usage-tricks-and-known-issues#mobiletablet-support) first to see how to start with SilverDecisions, as some basic actions may be different from the ones on the PC.
+If you are a mobile/tablet user, please go to [Mobile/Tablet support](https://github.com/bkamins/SilverDecisions/wiki/5.-Usage-tricks-and-known-issues#mobiletablet-support) first to see how to start with SilverDecisions, as some basic actions may be different from the ones on the PC.
 
 
 # Table of contents
