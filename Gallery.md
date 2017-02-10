@@ -30,5 +30,5 @@ Author: [Anna Wiertlewska](https://www.linkedin.com/in/anna-wiertlewska-987b5584
 publishing date: 2017/02/10,
 [open in SilverDecisions](http://silverdecisions.pl/SilverDecisions.html?LOAD_SD_TREE_JSON=https://raw.githubusercontent.com/wiki/bkamins/SilverDecisions/examples/RandD_project_tree.json)
 
-![Research and development project decision tree](https://github.com/bkamins/SilverDecisions/wiki/examples/RandD_project_tree.png)
+![Research and development project decision tree](https://github.com/bkamins/SilverDecisions/wiki/examples/RandD_project_tree2.png)
 
