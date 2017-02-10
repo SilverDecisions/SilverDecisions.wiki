@@ -24,13 +24,6 @@ publishing date: 2016/11/20,
 
 ![Charity fundraising event location](https://github.com/bkamins/SilverDecisions/wiki/examples/decisiontree@2016.11.20_23.32.55.png)
 
-### Research and development project decision tree
-Author: [Anna Wiertlewska](https://www.linkedin.com/in/anna-wiertlewska-987b5584),
-publishing date: 2016/11/20,
-[open in SilverDecisions](http://silverdecisions.pl/SilverDecisions.html?LOAD_SD_TREE_JSON=https://raw.githubusercontent.com/wiki/bkamins/SilverDecisions/examples/decisiontree%402016.11.20_23.38.29.json)
-
-![Research and development project decision tree](https://github.com/bkamins/SilverDecisions/wiki/examples/decisiontree@2016.11.20_23.38.25.png)
-
 
 ### Research and development project decision tree
 Author: [Anna Wiertlewska](https://www.linkedin.com/in/anna-wiertlewska-987b5584),
