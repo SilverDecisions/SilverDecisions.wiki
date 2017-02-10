@@ -1,10 +1,10 @@
 {
   "SilverDecisions": "0.6.0",
-  "savetime": "2017-02-10T06:22:07.810Z",
+  "savetime": "2017-02-10T09:49:35.026Z",
   "lng": "en",
   "rule": "expected-value-maximization",
   "title": "Research and development project decision tree",
-  "description": "Company X considers an investment in R&D project, which may generate extra profit. There are three alternatives: the first one is to delegate \nthe whole project to internal R&D department – it would cost 100 000 euro. Successful project with probability 50% would generate income of €400 000, \nwhile the failure results in no investment profit. The second alternative is to outsource R&D project with extra analysis for bordering countries for €500 000. \nThe outsourcing company is more efficient –the success with probability 70%  generates €800 000 income on domestic market. In case of success Company X \nfor another €500 000 may expand the business abroad. If the demand there is high (50% of chance) then extra income on external market would be €1 000 000. \nIf it’s low – the income there is only €300 000. Finally, the company may not invest in R&D project at all and no extra profit or cost is generated. \n",
+  "description": "The management board of a certain company is considering two R&D investment options, both of which may generate profits. The following options are considered:\nAn R&D project conducted by an internal R&D department with an estimated cost of €100 000. A successful project would generate income of €800 000 on the domestic market, \nwhile failure would result in no investment profit whatsoever. The likelihood of success is estimated at 50%. The second alternative is to outsource R&D activities \n– such services are more expensive and cost €500 000 but they are more efficient too: the probability of a successful project generating €800 000 on the domestic market is estimated at 70%. \nIn the case of success, the company may expand the outsourced R&D project abroad for another €500 000. High demand on the external market, with a probability of 50%, \nwould generate an additional €1 200 000. If demand on the external market is low, the income generated abroad would only be €300 000.",
   "format": {
     "locales": "en",
     "payoff": {
