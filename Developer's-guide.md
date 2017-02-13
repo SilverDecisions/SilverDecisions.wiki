@@ -247,6 +247,8 @@ SilverDecisions JSON object has following properties:
 * **childEdges** - list of edges going out of the node
 * **name** - label of the node
 * **location** - point
+* **code** - code defined in this node
+* **expressionScope** - object with local expression scope
 * **computed** - computed values
 
 **Edge**
