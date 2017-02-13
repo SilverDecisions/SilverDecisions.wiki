@@ -232,6 +232,8 @@ SilverDecisions JSON object has following properties:
 * **format** - number format options (same as described in the [Configuration section](#user-content-configuration))
 * **treeDesigner** - tree designer options (same as described in the [Configuration section](#treedesigner-configuration-object-properties))
 * **texts** - list of floating texts
+* **expressionScope** - object with global expression scope
+* **code** - global code
 
 
 #Data Model
