@@ -223,6 +223,8 @@ document.addEventListener('SilverDecisionsSaveEvent', function(evt){
 
 SilverDecisions JSON object has following properties:
 * **SilverDecisions** - version of the SilverDecisions app used to save diagram file (**required**)
+* **buildTimestamp** - build timestamp (unix timestamp)
+* **savetime** - diagram save time in ISO 8601 UTC time format
 * **trees** - decision trees data; list of the root nodes (**required**, may be an empty array)
 * **lng** - GUI language key
 * **title** - diagram title
