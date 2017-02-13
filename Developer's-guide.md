@@ -206,9 +206,10 @@ Configuration object properties:
         * **bottom** - subtitle bottom margin (10)
 * **disableAnimations** - disable all diagram animations (false)
 * **forceFullEdgeRedraw** - force full redraw of edges (false)
-
-
-
+* **hideLabels** - do not show labels when drawing tree
+* **hidePayoffs** - do not show payoffs when drawing tree
+* **hideProbabilities** - do not show probabilities when drawing tree
+* **raw** - show unevaluated payoffs and probabilities (raw code input is shown)
 
 # Custom javascript events
 * `SilverDecisionsSaveEvent` - an event fired after the 'save current diagram button' was clicked by the user. Event object's `detail` property value is set to a JSON string with saved diagram data. Example usage:
