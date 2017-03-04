@@ -4,13 +4,13 @@ SilverDecisions is a software for creating and analysing [decision trees](http:/
 
 You can run SilverDecisions by visiting its [website](http://www.silverdecisions.pl).
 
-The fastest way to learn about it is to visit our [gallery of example decision trees](https://github.com/bkamins/SilverDecisions/wiki/Gallery).
+The fastest way to learn about it is to visit our [gallery of example decision trees](https://github.com/SilverDecisions/SilverDecisions/wiki/Gallery).
 
-If you have any comments or questions please write an e-mail to `silverdecisions [@] sgh.waw.pl` or create an [issue](https://github.com/bkamins/SilverDecisions/issues).
+If you have any comments or questions please write an e-mail to `silverdecisions [@] sgh.waw.pl` or create an [issue](https://github.com/SilverDecisions/SilverDecisions/issues).
 
-**SilverDecisions is a community-driven project, so if you use it for teaching, research or any other activity that you would be willing to share please let us know. We would be glad to add a link to your activities on [SilverDecisions Community](https://github.com/bkamins/SilverDecisions/wiki/SilverDecisions-Community) page.**
+**SilverDecisions is a community-driven project, so if you use it for teaching, research or any other activity that you would be willing to share please let us know. We would be glad to add a link to your activities on [SilverDecisions Community](https://github.com/SilverDecisions/SilverDecisions/wiki/SilverDecisions-Community) page.**
 
-If you find a bug or have a feature request, please fill an [issue](https://github.com/bkamins/SilverDecisions/issues). Before reporting bugs, please make sure that you are using the latest production version of SilverDecisions and refresh the application by pressing <kbd>Ctrl-F5</kbd>.
+If you find a bug or have a feature request, please fill an [issue](https://github.com/SilverDecisions/SilverDecisions/issues). Before reporting bugs, please make sure that you are using the latest production version of SilverDecisions and refresh the application by pressing <kbd>Ctrl-F5</kbd>.
 
 The project is developed at [Decision Analysis and Support Unit](http://kolegia.sgh.waw.pl/pl/kae/struktura/ie/struktura/zwiad/Strony/default.aspx), [SGH Warsaw School of Economics](http://www.sgh.waw.pl/en/Pages/default.aspx).
 
@@ -29,14 +29,14 @@ All the source files are licensed under the terms of the [GNU Lesser General Pub
 * Marcin Czupryna (tester)
 
 # Documentation
-If you are a user of SilverDecisions, you can find documentation [here](https://github.com/bkamins/SilverDecisions/wiki/Documentation).
+If you are a user of SilverDecisions, you can find documentation [here](https://github.com/SilverDecisions/SilverDecisions/wiki/Documentation).
 
 # Gallery
-[Here](https://github.com/bkamins/SilverDecisions/wiki/Gallery) you can find example SilverDecisions diagrams.
+[Here](https://github.com/SilverDecisions/SilverDecisions/wiki/Gallery) you can find example SilverDecisions diagrams.
 
 
 # Developer's guide
-[Here](https://github.com/bkamins/SilverDecisions/wiki/Developer's-guide) is a guide for SilverDecisions developers.
+[Here](https://github.com/SilverDecisions/SilverDecisions/wiki/Developer's-guide) is a guide for SilverDecisions developers.
 
 # SilverDecisions in SPOD
-[Here](https://github.com/bkamins/SilverDecisions/wiki/SilverDecisions-in-SPOD) you can find information about how SilverDecisions can be used in [SPOD](http://spod.routetopa.eu/).
+[Here](https://github.com/SilverDecisions/SilverDecisions/wiki/SilverDecisions-in-SPOD) you can find information about how SilverDecisions can be used in [SPOD](http://spod.routetopa.eu/).
