@@ -137,7 +137,7 @@ Configuration object properties:
 * **fontSize** - ('12px')
 * **fontWeight** - ('normal')
 * **fontStyle** - ('normal')
-* **node** - [node settings](https://github.com/bkamins/SilverDecisions/wiki/4.-Application-settings#user-content-node) 
+* **node** - [node settings](https://github.com/SilverDecisions/SilverDecisions/wiki/4.-Application-settings#user-content-node) 
     * **strokeWidth** - stroke width ('1px')
     * **optimal** - settings for nodes that belong to an optimal path
         * **stroke** - stroke color ('#006f00')
@@ -168,7 +168,7 @@ Configuration object properties:
             * **fontSize** - font size ('1em')
             * **color** - font color ('black')
             * **negativeColor** - font color for negative payoffs ('#b60000')
-* **edge** - [edge settings](https://github.com/bkamins/SilverDecisions/wiki/4.-Application-settings#user-content-edge) 
+* **edge** - [edge settings](https://github.com/SilverDecisions/SilverDecisions/wiki/4.-Application-settings#user-content-edge) 
     * **stroke** - stroke color for the edges ('#424242')
     * **strokeWidth** - stroke width ('1.5')
     * **optimal** - settings for optimal edges
