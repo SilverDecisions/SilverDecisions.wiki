@@ -1,0 +1,707 @@
+{
+  "SilverDecisions": "0.6.1",
+  "buildTimestamp": 1487022064577,
+  "savetime": "2017-03-02T23:36:25.728Z",
+  "lng": "en",
+  "rule": "expected-value-maximization",
+  "title": "English training programme",
+  "description": "",
+  "format": {
+    "locales": "en",
+    "payoff": {
+      "style": "currency",
+      "currency": "PLN",
+      "currencyDisplay": "code",
+      "minimumFractionDigits": 0,
+      "maximumFractionDigits": 2,
+      "useGrouping": true
+    },
+    "probability": {
+      "style": "decimal",
+      "minimumFractionDigits": 2,
+      "maximumFractionDigits": 3,
+      "useGrouping": true
+    }
+  },
+  "treeDesigner": {
+    "margin": {
+      "left": 25,
+      "right": 25,
+      "top": 25,
+      "bottom": 25
+    },
+    "layout": {
+      "type": "tree",
+      "nodeSize": 40,
+      "limitNodePositioning": true,
+      "gridHeight": 75,
+      "gridWidth": 205,
+      "edgeSlantWidthMax": 15
+    },
+    "fontFamily": "sans-serif",
+    "fontSize": "12px",
+    "fontWeight": "normal",
+    "fontStyle": "normal",
+    "node": {
+      "strokeWidth": "1px",
+      "optimal": {
+        "stroke": "#006f00",
+        "strokeWidth": "1.5px"
+      },
+      "label": {
+        "fontSize": "1em",
+        "color": "black"
+      },
+      "payoff": {
+        "fontSize": "1em",
+        "color": "black",
+        "negativeColor": "#b60000"
+      },
+      "decision": {
+        "fill": "#ff7777",
+        "stroke": "#660000",
+        "selected": {
+          "fill": "#aa3333"
+        }
+      },
+      "chance": {
+        "fill": "#ffff44",
+        "stroke": "#666600",
+        "selected": {
+          "fill": "#aaaa00"
+        }
+      },
+      "terminal": {
+        "fill": "#44ff44",
+        "stroke": "black",
+        "selected": {
+          "fill": "#00aa00"
+        },
+        "payoff": {
+          "fontSize": "1em",
+          "color": "black",
+          "negativeColor": "#b60000"
+        }
+      }
+    },
+    "edge": {
+      "stroke": "#424242",
+      "strokeWidth": "1.5",
+      "optimal": {
+        "stroke": "#006f00",
+        "strokeWidth": "2.4"
+      },
+      "selected": {
+        "stroke": "#045ad1",
+        "strokeWidth": "3.5"
+      },
+      "label": {
+        "fontSize": "1em",
+        "color": "back"
+      },
+      "payoff": {
+        "fontSize": "1em",
+        "color": "black",
+        "negativeColor": "#b60000"
+      }
+    },
+    "probability": {
+      "fontSize": "1em",
+      "color": "#0000d7"
+    },
+    "title": {
+      "fontSize": "16px",
+      "fontWeight": "bold",
+      "fontStyle": "normal",
+      "color": "#000000",
+      "margin": {
+        "top": 15,
+        "bottom": 10
+      }
+    },
+    "description": {
+      "show": true,
+      "fontSize": "12px",
+      "fontWeight": "bold",
+      "fontStyle": "normal",
+      "color": "#000000",
+      "margin": {
+        "top": 5,
+        "bottom": 10
+      }
+    },
+    "disableAnimations": false,
+    "forceFullEdgeRedraw": false,
+    "hideLabels": false,
+    "hidePayoffs": false,
+    "hideProbabilities": false,
+    "raw": false
+  },
+  "trees": [
+    {
+      "computed": {
+        "expected-value-maximization": {
+          "childrenPayoff": "-6",
+          "payoff": "-6",
+          "optimal": true
+        },
+        "expected-value-minimization": {
+          "childrenPayoff": "-6 2/5",
+          "payoff": "-6 2/5",
+          "optimal": true
+        },
+        "maxi-min": {
+          "childrenPayoff": "-8",
+          "payoff": "-8",
+          "optimal": true
+        },
+        "maxi-max": {
+          "childrenPayoff": "-3",
+          "payoff": "-3",
+          "optimal": true
+        },
+        "mini-min": {
+          "childrenPayoff": "-12",
+          "payoff": "-12",
+          "optimal": true
+        },
+        "mini-max": {
+          "childrenPayoff": "-4",
+          "payoff": "-4",
+          "optimal": true
+        }
+      },
+      "childEdges": [
+        {
+          "computed": {
+            "payoff": "0",
+            "expected-value-maximization": {
+              "probability": 0,
+              "optimal": false
+            },
+            "expected-value-minimization": {
+              "probability": 1,
+              "optimal": true
+            },
+            "maxi-min": {
+              "probability": 0,
+              "optimal": false
+            },
+            "maxi-max": {
+              "probability": 0,
+              "optimal": false
+            },
+            "mini-min": {
+              "probability": 1,
+              "optimal": true
+            },
+            "mini-max": {
+              "probability": 1,
+              "optimal": true
+            }
+          },
+          "name": "not to subsidise",
+          "payoff": 0,
+          "childNode": {
+            "computed": {
+              "expected-value-maximization": {
+                "childrenPayoff": "-6 2/5",
+                "payoff": "-6 2/5"
+              },
+              "expected-value-minimization": {
+                "childrenPayoff": "-6 2/5",
+                "payoff": "-6 2/5",
+                "optimal": true
+              },
+              "maxi-min": {
+                "childrenPayoff": "-12",
+                "payoff": "-12"
+              },
+              "maxi-max": {
+                "childrenPayoff": "-4",
+                "payoff": "-4"
+              },
+              "mini-min": {
+                "childrenPayoff": "-12",
+                "payoff": "-12",
+                "optimal": true
+              },
+              "mini-max": {
+                "childrenPayoff": "-4",
+                "payoff": "-4",
+                "optimal": true
+              }
+            },
+            "childEdges": [
+              {
+                "computed": {
+                  "payoff": "-4",
+                  "probability": "2/5",
+                  "expected-value-maximization": {
+                    "probability": "2/5"
+                  },
+                  "expected-value-minimization": {
+                    "probability": "2/5",
+                    "optimal": true
+                  },
+                  "maxi-min": {
+                    "probability": 0
+                  },
+                  "maxi-max": {
+                    "probability": 1
+                  },
+                  "mini-min": {
+                    "probability": 0,
+                    "optimal": false
+                  },
+                  "mini-max": {
+                    "probability": 1,
+                    "optimal": true
+                  }
+                },
+                "name": "subsidized employment",
+                "probability": "0.4",
+                "payoff": "-4",
+                "childNode": {
+                  "computed": {
+                    "expected-value-maximization": {
+                      "aggregatedPayoff": "-4",
+                      "probabilityToEnter": 0,
+                      "payoff": "-4"
+                    },
+                    "expected-value-minimization": {
+                      "aggregatedPayoff": "-4",
+                      "probabilityToEnter": "2/5",
+                      "payoff": "-4",
+                      "optimal": true
+                    },
+                    "maxi-min": {
+                      "aggregatedPayoff": "-4",
+                      "probabilityToEnter": 0,
+                      "payoff": "-4"
+                    },
+                    "maxi-max": {
+                      "aggregatedPayoff": "-4",
+                      "probabilityToEnter": 0,
+                      "payoff": "-4"
+                    },
+                    "mini-min": {
+                      "aggregatedPayoff": "-4",
+                      "probabilityToEnter": 0,
+                      "payoff": "-4"
+                    },
+                    "mini-max": {
+                      "aggregatedPayoff": "-4",
+                      "probabilityToEnter": "1",
+                      "payoff": "-4",
+                      "optimal": true
+                    }
+                  },
+                  "childEdges": [],
+                  "name": "",
+                  "code": "",
+                  "expressionScope": {},
+                  "location": {
+                    "x": 430,
+                    "y": 20
+                  },
+                  "type": "terminal"
+                }
+              },
+              {
+                "computed": {
+                  "payoff": "-6",
+                  "probability": "2/5",
+                  "expected-value-maximization": {
+                    "probability": "2/5"
+                  },
+                  "expected-value-minimization": {
+                    "probability": "2/5",
+                    "optimal": true
+                  },
+                  "maxi-min": {
+                    "probability": 0
+                  },
+                  "maxi-max": {
+                    "probability": 0
+                  },
+                  "mini-min": {
+                    "probability": 0,
+                    "optimal": false
+                  },
+                  "mini-max": {
+                    "probability": 0,
+                    "optimal": false
+                  }
+                },
+                "name": "unemployment benefits",
+                "probability": "0.4",
+                "payoff": "-6",
+                "childNode": {
+                  "computed": {
+                    "expected-value-maximization": {
+                      "aggregatedPayoff": "-6",
+                      "probabilityToEnter": 0,
+                      "payoff": "-6"
+                    },
+                    "expected-value-minimization": {
+                      "aggregatedPayoff": "-6",
+                      "probabilityToEnter": "2/5",
+                      "payoff": "-6",
+                      "optimal": true
+                    },
+                    "maxi-min": {
+                      "aggregatedPayoff": "-6",
+                      "probabilityToEnter": 0,
+                      "payoff": "-6"
+                    },
+                    "maxi-max": {
+                      "aggregatedPayoff": "-6",
+                      "probabilityToEnter": 0,
+                      "payoff": "-6"
+                    },
+                    "mini-min": {
+                      "aggregatedPayoff": "-6",
+                      "probabilityToEnter": 0,
+                      "payoff": "-6"
+                    },
+                    "mini-max": {
+                      "aggregatedPayoff": "-6",
+                      "probabilityToEnter": 0,
+                      "payoff": "-6"
+                    }
+                  },
+                  "childEdges": [],
+                  "name": "",
+                  "code": "",
+                  "expressionScope": {},
+                  "location": {
+                    "x": 430,
+                    "y": 95
+                  },
+                  "type": "terminal"
+                }
+              },
+              {
+                "computed": {
+                  "payoff": "-12",
+                  "probability": "1/5",
+                  "expected-value-maximization": {
+                    "probability": "1/5"
+                  },
+                  "expected-value-minimization": {
+                    "probability": "1/5",
+                    "optimal": true
+                  },
+                  "maxi-min": {
+                    "probability": 1
+                  },
+                  "maxi-max": {
+                    "probability": 0
+                  },
+                  "mini-min": {
+                    "probability": 1,
+                    "optimal": true
+                  },
+                  "mini-max": {
+                    "probability": 0,
+                    "optimal": false
+                  }
+                },
+                "name": "subsidized employment\n& unemployment benefits",
+                "probability": "#",
+                "payoff": "-12",
+                "childNode": {
+                  "computed": {
+                    "expected-value-maximization": {
+                      "aggregatedPayoff": "-12",
+                      "probabilityToEnter": 0,
+                      "payoff": "-12"
+                    },
+                    "expected-value-minimization": {
+                      "aggregatedPayoff": "-12",
+                      "probabilityToEnter": "1/5",
+                      "payoff": "-12",
+                      "optimal": true
+                    },
+                    "maxi-min": {
+                      "aggregatedPayoff": "-12",
+                      "probabilityToEnter": 0,
+                      "payoff": "-12"
+                    },
+                    "maxi-max": {
+                      "aggregatedPayoff": "-12",
+                      "probabilityToEnter": 0,
+                      "payoff": "-12"
+                    },
+                    "mini-min": {
+                      "aggregatedPayoff": "-12",
+                      "probabilityToEnter": "1",
+                      "payoff": "-12",
+                      "optimal": true
+                    },
+                    "mini-max": {
+                      "aggregatedPayoff": "-12",
+                      "probabilityToEnter": 0,
+                      "payoff": "-12"
+                    }
+                  },
+                  "childEdges": [],
+                  "name": "",
+                  "code": "",
+                  "expressionScope": {},
+                  "location": {
+                    "x": 430,
+                    "y": 170
+                  },
+                  "type": "terminal"
+                }
+              }
+            ],
+            "name": "",
+            "code": "",
+            "expressionScope": {},
+            "location": {
+              "x": 225,
+              "y": 95
+            },
+            "type": "chance"
+          }
+        },
+        {
+          "computed": {
+            "payoff": "-3",
+            "expected-value-maximization": {
+              "probability": 1,
+              "optimal": true
+            },
+            "expected-value-minimization": {
+              "probability": 0,
+              "optimal": false
+            },
+            "maxi-min": {
+              "probability": 1,
+              "optimal": true
+            },
+            "maxi-max": {
+              "probability": 1,
+              "optimal": true
+            },
+            "mini-min": {
+              "probability": 0,
+              "optimal": false
+            },
+            "mini-max": {
+              "probability": 0,
+              "optimal": false
+            }
+          },
+          "name": "subsidise",
+          "payoff": "-3",
+          "childNode": {
+            "computed": {
+              "expected-value-maximization": {
+                "childrenPayoff": "-3",
+                "payoff": "-6",
+                "optimal": true
+              },
+              "expected-value-minimization": {
+                "childrenPayoff": "-3",
+                "payoff": "-6"
+              },
+              "maxi-min": {
+                "childrenPayoff": "-5",
+                "payoff": "-8",
+                "optimal": true
+              },
+              "maxi-max": {
+                "childrenPayoff": "0",
+                "payoff": "-3",
+                "optimal": true
+              },
+              "mini-min": {
+                "childrenPayoff": "-5",
+                "payoff": "-8"
+              },
+              "mini-max": {
+                "childrenPayoff": "0",
+                "payoff": "-3"
+              }
+            },
+            "childEdges": [
+              {
+                "computed": {
+                  "payoff": "0",
+                  "probability": "2/5",
+                  "expected-value-maximization": {
+                    "probability": "2/5",
+                    "optimal": true
+                  },
+                  "expected-value-minimization": {
+                    "probability": "2/5"
+                  },
+                  "maxi-min": {
+                    "probability": 0,
+                    "optimal": false
+                  },
+                  "maxi-max": {
+                    "probability": 1,
+                    "optimal": true
+                  },
+                  "mini-min": {
+                    "probability": 0
+                  },
+                  "mini-max": {
+                    "probability": 1
+                  }
+                },
+                "name": "no significant\nemigration",
+                "probability": "#",
+                "payoff": 0,
+                "childNode": {
+                  "computed": {
+                    "expected-value-maximization": {
+                      "aggregatedPayoff": "-3",
+                      "probabilityToEnter": "2/5",
+                      "payoff": "0",
+                      "optimal": true
+                    },
+                    "expected-value-minimization": {
+                      "aggregatedPayoff": "-3",
+                      "probabilityToEnter": 0,
+                      "payoff": "0"
+                    },
+                    "maxi-min": {
+                      "aggregatedPayoff": "-3",
+                      "probabilityToEnter": 0,
+                      "payoff": "0"
+                    },
+                    "maxi-max": {
+                      "aggregatedPayoff": "-3",
+                      "probabilityToEnter": "1",
+                      "payoff": "0",
+                      "optimal": true
+                    },
+                    "mini-min": {
+                      "aggregatedPayoff": "-3",
+                      "probabilityToEnter": 0,
+                      "payoff": "0"
+                    },
+                    "mini-max": {
+                      "aggregatedPayoff": "-3",
+                      "probabilityToEnter": 0,
+                      "payoff": "0"
+                    }
+                  },
+                  "childEdges": [],
+                  "name": "",
+                  "code": "",
+                  "expressionScope": {},
+                  "location": {
+                    "x": 430,
+                    "y": 260
+                  },
+                  "type": "terminal"
+                }
+              },
+              {
+                "computed": {
+                  "payoff": "-5",
+                  "probability": "3/5",
+                  "expected-value-maximization": {
+                    "probability": "3/5",
+                    "optimal": true
+                  },
+                  "expected-value-minimization": {
+                    "probability": "3/5"
+                  },
+                  "maxi-min": {
+                    "probability": 1,
+                    "optimal": true
+                  },
+                  "maxi-max": {
+                    "probability": 0,
+                    "optimal": false
+                  },
+                  "mini-min": {
+                    "probability": 1
+                  },
+                  "mini-max": {
+                    "probability": 0
+                  }
+                },
+                "name": "significant\nemigration",
+                "probability": "0.6",
+                "payoff": "-5",
+                "childNode": {
+                  "computed": {
+                    "expected-value-maximization": {
+                      "aggregatedPayoff": "-8",
+                      "probabilityToEnter": "3/5",
+                      "payoff": "-5",
+                      "optimal": true
+                    },
+                    "expected-value-minimization": {
+                      "aggregatedPayoff": "-8",
+                      "probabilityToEnter": 0,
+                      "payoff": "-5"
+                    },
+                    "maxi-min": {
+                      "aggregatedPayoff": "-8",
+                      "probabilityToEnter": "1",
+                      "payoff": "-5",
+                      "optimal": true
+                    },
+                    "maxi-max": {
+                      "aggregatedPayoff": "-8",
+                      "probabilityToEnter": 0,
+                      "payoff": "-5"
+                    },
+                    "mini-min": {
+                      "aggregatedPayoff": "-8",
+                      "probabilityToEnter": 0,
+                      "payoff": "-5"
+                    },
+                    "mini-max": {
+                      "aggregatedPayoff": "-8",
+                      "probabilityToEnter": 0,
+                      "payoff": "-5"
+                    }
+                  },
+                  "childEdges": [],
+                  "name": "",
+                  "code": "",
+                  "expressionScope": {},
+                  "location": {
+                    "x": 430,
+                    "y": 335
+                  },
+                  "type": "terminal"
+                }
+              }
+            ],
+            "name": "",
+            "code": "",
+            "expressionScope": {},
+            "location": {
+              "x": 225,
+              "y": 297.5
+            },
+            "type": "chance"
+          }
+        }
+      ],
+      "name": "English \ntraining \nprogramme",
+      "code": "",
+      "expressionScope": {},
+      "location": {
+        "x": 20,
+        "y": 196.25
+      },
+      "type": "decision"
+    }
+  ],
+  "texts": [],
+  "expressionScope": {},
+  "code": ""
+}

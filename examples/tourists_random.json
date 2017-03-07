@@ -1,0 +1,897 @@
+{
+  "SilverDecisions": "0.6.1",
+  "buildTimestamp": 1487022064577,
+  "savetime": "2017-03-03T17:14:31.165Z",
+  "lng": "en",
+  "rule": "expected-value-maximization",
+  "title": "How to increase the number of tourists coming to the city?",
+  "description": "",
+  "format": {
+    "locales": "en",
+    "payoff": {
+      "style": "currency",
+      "currency": "EUR",
+      "currencyDisplay": "symbol",
+      "minimumFractionDigits": 0,
+      "maximumFractionDigits": 2,
+      "useGrouping": true
+    },
+    "probability": {
+      "style": "decimal",
+      "minimumFractionDigits": 2,
+      "maximumFractionDigits": 3,
+      "useGrouping": true
+    }
+  },
+  "treeDesigner": {
+    "margin": {
+      "left": 150,
+      "right": 150,
+      "top": 25,
+      "bottom": 25
+    },
+    "layout": {
+      "type": "tree",
+      "nodeSize": 40,
+      "limitNodePositioning": true,
+      "gridHeight": 90,
+      "gridWidth": 250,
+      "edgeSlantWidthMax": 40
+    },
+    "fontFamily": "sans-serif",
+    "fontSize": "12px",
+    "fontWeight": "normal",
+    "fontStyle": "normal",
+    "node": {
+      "strokeWidth": "1px",
+      "optimal": {
+        "stroke": "#006f00",
+        "strokeWidth": "1.5px"
+      },
+      "label": {
+        "fontSize": "1em",
+        "color": "back"
+      },
+      "payoff": {
+        "fontSize": "1em",
+        "color": "black",
+        "negativeColor": "#b60000"
+      },
+      "decision": {
+        "fill": "#ff7777",
+        "stroke": "#660000",
+        "selected": {
+          "fill": "#aa3333"
+        }
+      },
+      "chance": {
+        "fill": "#ffff44",
+        "stroke": "#666600",
+        "selected": {
+          "fill": "#aaaa00"
+        }
+      },
+      "terminal": {
+        "fill": "#44ff44",
+        "stroke": "black",
+        "selected": {
+          "fill": "#00aa00"
+        },
+        "payoff": {
+          "fontSize": "1em",
+          "color": "black",
+          "negativeColor": "#b60000"
+        }
+      }
+    },
+    "edge": {
+      "stroke": "#424242",
+      "strokeWidth": "1.5",
+      "optimal": {
+        "stroke": "#006f00",
+        "strokeWidth": "2.4"
+      },
+      "selected": {
+        "stroke": "#045ad1",
+        "strokeWidth": "3.5"
+      },
+      "label": {
+        "fontSize": "1em",
+        "color": "back"
+      },
+      "payoff": {
+        "fontSize": "1em",
+        "color": "black",
+        "negativeColor": "#b60000"
+      }
+    },
+    "probability": {
+      "fontSize": "1em",
+      "color": "#0000d7"
+    },
+    "title": {
+      "fontSize": "16px",
+      "fontWeight": "bold",
+      "fontStyle": "normal",
+      "color": "#000000",
+      "margin": {
+        "top": 15,
+        "bottom": 10
+      }
+    },
+    "description": {
+      "show": true,
+      "fontSize": "12px",
+      "fontWeight": "bold",
+      "fontStyle": "normal",
+      "color": "#000000",
+      "margin": {
+        "top": 5,
+        "bottom": 10
+      }
+    },
+    "disableAnimations": false,
+    "forceFullEdgeRedraw": false,
+    "hideLabels": false,
+    "hidePayoffs": false,
+    "hideProbabilities": false,
+    "raw": false
+  },
+  "trees": [
+    {
+      "computed": {
+        "expected-value-maximization": {
+          "childrenPayoff": "3437 73353826401/660992592679",
+          "payoff": "3437 73353826401/660992592679",
+          "optimal": true
+        },
+        "expected-value-minimization": {
+          "childrenPayoff": "1112 164427455327/660992592679",
+          "payoff": "1112 164427455327/660992592679",
+          "optimal": true
+        },
+        "maxi-min": {
+          "childrenPayoff": "-3050 66950/367151",
+          "payoff": "-3050 66950/367151",
+          "optimal": true
+        },
+        "maxi-max": {
+          "childrenPayoff": "13599 975929/1800329",
+          "payoff": "13599 975929/1800329",
+          "optimal": true
+        },
+        "mini-min": {
+          "childrenPayoff": "-9050 66950/367151",
+          "payoff": "-9050 66950/367151",
+          "optimal": true
+        },
+        "mini-max": {
+          "childrenPayoff": "7599 975929/1800329",
+          "payoff": "7599 975929/1800329",
+          "optimal": true
+        }
+      },
+      "childEdges": [
+        {
+          "computed": {
+            "payoff": "-10000",
+            "expected-value-maximization": {
+              "probability": 0,
+              "optimal": false
+            },
+            "expected-value-minimization": {
+              "probability": 1,
+              "optimal": true
+            },
+            "maxi-min": {
+              "probability": 1,
+              "optimal": true
+            },
+            "maxi-max": {
+              "probability": 1,
+              "optimal": true
+            },
+            "mini-min": {
+              "probability": 0,
+              "optimal": false
+            },
+            "mini-max": {
+              "probability": 0,
+              "optimal": false
+            }
+          },
+          "name": "traditional",
+          "payoff": "-10000",
+          "childNode": {
+            "computed": {
+              "expected-value-maximization": {
+                "childrenPayoff": "11112 164427455327/660992592679",
+                "payoff": "1112 164427455327/660992592679"
+              },
+              "expected-value-minimization": {
+                "childrenPayoff": "11112 164427455327/660992592679",
+                "payoff": "1112 164427455327/660992592679",
+                "optimal": true
+              },
+              "maxi-min": {
+                "childrenPayoff": "6949 300201/367151",
+                "payoff": "-3050 66950/367151",
+                "optimal": true
+              },
+              "maxi-max": {
+                "childrenPayoff": "23599 975929/1800329",
+                "payoff": "13599 975929/1800329",
+                "optimal": true
+              },
+              "mini-min": {
+                "childrenPayoff": "6949 300201/367151",
+                "payoff": "-3050 66950/367151"
+              },
+              "mini-max": {
+                "childrenPayoff": "23599 975929/1800329",
+                "payoff": "13599 975929/1800329"
+              }
+            },
+            "childEdges": [
+              {
+                "computed": {
+                  "payoff": "23599 975929/1800329",
+                  "probability": "1/4",
+                  "expected-value-maximization": {
+                    "probability": "1/4"
+                  },
+                  "expected-value-minimization": {
+                    "probability": "1/4",
+                    "optimal": true
+                  },
+                  "maxi-min": {
+                    "probability": 0,
+                    "optimal": false
+                  },
+                  "maxi-max": {
+                    "probability": 1,
+                    "optimal": true
+                  },
+                  "mini-min": {
+                    "probability": 0
+                  },
+                  "mini-max": {
+                    "probability": 1
+                  }
+                },
+                "name": "increase of 10%-30%",
+                "probability": "#",
+                "payoff": "increase*t2",
+                "childNode": {
+                  "computed": {
+                    "expected-value-maximization": {
+                      "aggregatedPayoff": "13599 975929/1800329",
+                      "probabilityToEnter": 0,
+                      "payoff": "23599 975929/1800329"
+                    },
+                    "expected-value-minimization": {
+                      "aggregatedPayoff": "13599 975929/1800329",
+                      "probabilityToEnter": "1/4",
+                      "payoff": "23599 975929/1800329",
+                      "optimal": true
+                    },
+                    "maxi-min": {
+                      "aggregatedPayoff": "13599 975929/1800329",
+                      "probabilityToEnter": 0,
+                      "payoff": "23599 975929/1800329"
+                    },
+                    "maxi-max": {
+                      "aggregatedPayoff": "13599 975929/1800329",
+                      "probabilityToEnter": "1",
+                      "payoff": "23599 975929/1800329",
+                      "optimal": true
+                    },
+                    "mini-min": {
+                      "aggregatedPayoff": "13599 975929/1800329",
+                      "probabilityToEnter": 0,
+                      "payoff": "23599 975929/1800329"
+                    },
+                    "mini-max": {
+                      "aggregatedPayoff": "13599 975929/1800329",
+                      "probabilityToEnter": 0,
+                      "payoff": "23599 975929/1800329"
+                    }
+                  },
+                  "childEdges": [],
+                  "name": "",
+                  "code": "",
+                  "expressionScope": {
+                    "cost": 1.1905820808961036,
+                    "t1": 0.06949817649958914,
+                    "t2": 0.2359954208369748,
+                    "increase": 100000
+                  },
+                  "location": {
+                    "x": 520,
+                    "y": 19.99999999999997
+                  },
+                  "type": "terminal"
+                }
+              },
+              {
+                "computed": {
+                  "payoff": "6949 300201/367151",
+                  "probability": "3/4",
+                  "expected-value-maximization": {
+                    "probability": "3/4"
+                  },
+                  "expected-value-minimization": {
+                    "probability": "3/4",
+                    "optimal": true
+                  },
+                  "maxi-min": {
+                    "probability": 1,
+                    "optimal": true
+                  },
+                  "maxi-max": {
+                    "probability": 0,
+                    "optimal": false
+                  },
+                  "mini-min": {
+                    "probability": 1
+                  },
+                  "mini-max": {
+                    "probability": 0
+                  }
+                },
+                "name": "increase of 5%-15%",
+                "probability": "3/4",
+                "payoff": "increase*t1",
+                "childNode": {
+                  "computed": {
+                    "expected-value-maximization": {
+                      "aggregatedPayoff": "-3050 66950/367151",
+                      "probabilityToEnter": 0,
+                      "payoff": "6949 300201/367151"
+                    },
+                    "expected-value-minimization": {
+                      "aggregatedPayoff": "-3050 66950/367151",
+                      "probabilityToEnter": "3/4",
+                      "payoff": "6949 300201/367151",
+                      "optimal": true
+                    },
+                    "maxi-min": {
+                      "aggregatedPayoff": "-3050 66950/367151",
+                      "probabilityToEnter": "1",
+                      "payoff": "6949 300201/367151",
+                      "optimal": true
+                    },
+                    "maxi-max": {
+                      "aggregatedPayoff": "-3050 66950/367151",
+                      "probabilityToEnter": 0,
+                      "payoff": "6949 300201/367151"
+                    },
+                    "mini-min": {
+                      "aggregatedPayoff": "-3050 66950/367151",
+                      "probabilityToEnter": 0,
+                      "payoff": "6949 300201/367151"
+                    },
+                    "mini-max": {
+                      "aggregatedPayoff": "-3050 66950/367151",
+                      "probabilityToEnter": 0,
+                      "payoff": "6949 300201/367151"
+                    }
+                  },
+                  "childEdges": [],
+                  "name": "",
+                  "code": "",
+                  "expressionScope": {
+                    "cost": 1.1905820808961036,
+                    "t1": 0.06949817649958914,
+                    "t2": 0.2359954208369748,
+                    "increase": 100000
+                  },
+                  "location": {
+                    "x": 520,
+                    "y": 109.99999999999997
+                  },
+                  "type": "terminal"
+                }
+              }
+            ],
+            "name": "effect",
+            "code": "",
+            "expressionScope": {
+              "cost": 1.1905820808961036,
+              "t1": 0.06949817649958914,
+              "t2": 0.2359954208369748,
+              "increase": 100000
+            },
+            "location": {
+              "x": 270,
+              "y": 64.99999999999997
+            },
+            "type": "chance"
+          }
+        },
+        {
+          "computed": {
+            "payoff": "-13000",
+            "expected-value-maximization": {
+              "probability": 0,
+              "optimal": false
+            },
+            "expected-value-minimization": {
+              "probability": 0,
+              "optimal": false
+            },
+            "maxi-min": {
+              "probability": 0,
+              "optimal": false
+            },
+            "maxi-max": {
+              "probability": 0,
+              "optimal": false
+            },
+            "mini-min": {
+              "probability": 0,
+              "optimal": false
+            },
+            "mini-max": {
+              "probability": 0,
+              "optimal": false
+            }
+          },
+          "name": "digital",
+          "payoff": "-13000",
+          "childNode": {
+            "computed": {
+              "expected-value-maximization": {
+                "childrenPayoff": "16107 109783277971/660992592679",
+                "payoff": "3107 109783277971/660992592679"
+              },
+              "expected-value-minimization": {
+                "childrenPayoff": "16107 109783277971/660992592679",
+                "payoff": "3107 109783277971/660992592679"
+              },
+              "maxi-min": {
+                "childrenPayoff": "6949 300201/367151",
+                "payoff": "-6050 66950/367151"
+              },
+              "maxi-max": {
+                "childrenPayoff": "23599 975929/1800329",
+                "payoff": "10599 975929/1800329"
+              },
+              "mini-min": {
+                "childrenPayoff": "6949 300201/367151",
+                "payoff": "-6050 66950/367151"
+              },
+              "mini-max": {
+                "childrenPayoff": "23599 975929/1800329",
+                "payoff": "10599 975929/1800329"
+              }
+            },
+            "childEdges": [
+              {
+                "computed": {
+                  "payoff": "23599 975929/1800329",
+                  "probability": "11/20",
+                  "expected-value-maximization": {
+                    "probability": "11/20"
+                  },
+                  "expected-value-minimization": {
+                    "probability": "11/20"
+                  },
+                  "maxi-min": {
+                    "probability": 0
+                  },
+                  "maxi-max": {
+                    "probability": 1
+                  },
+                  "mini-min": {
+                    "probability": 0
+                  },
+                  "mini-max": {
+                    "probability": 1
+                  }
+                },
+                "name": "increase of 10%-30%",
+                "probability": "#",
+                "payoff": "increase*t2",
+                "childNode": {
+                  "computed": {
+                    "expected-value-maximization": {
+                      "aggregatedPayoff": "10599 975929/1800329",
+                      "probabilityToEnter": 0,
+                      "payoff": "23599 975929/1800329"
+                    },
+                    "expected-value-minimization": {
+                      "aggregatedPayoff": "10599 975929/1800329",
+                      "probabilityToEnter": 0,
+                      "payoff": "23599 975929/1800329"
+                    },
+                    "maxi-min": {
+                      "aggregatedPayoff": "10599 975929/1800329",
+                      "probabilityToEnter": 0,
+                      "payoff": "23599 975929/1800329"
+                    },
+                    "maxi-max": {
+                      "aggregatedPayoff": "10599 975929/1800329",
+                      "probabilityToEnter": 0,
+                      "payoff": "23599 975929/1800329"
+                    },
+                    "mini-min": {
+                      "aggregatedPayoff": "10599 975929/1800329",
+                      "probabilityToEnter": 0,
+                      "payoff": "23599 975929/1800329"
+                    },
+                    "mini-max": {
+                      "aggregatedPayoff": "10599 975929/1800329",
+                      "probabilityToEnter": 0,
+                      "payoff": "23599 975929/1800329"
+                    }
+                  },
+                  "childEdges": [],
+                  "name": "",
+                  "code": "",
+                  "expressionScope": {
+                    "cost": 1.1905820808961036,
+                    "t1": 0.06949817649958914,
+                    "t2": 0.2359954208369748,
+                    "increase": 100000
+                  },
+                  "location": {
+                    "x": 520,
+                    "y": 218
+                  },
+                  "type": "terminal"
+                }
+              },
+              {
+                "computed": {
+                  "payoff": "6949 300201/367151",
+                  "probability": "9/20",
+                  "expected-value-maximization": {
+                    "probability": "9/20"
+                  },
+                  "expected-value-minimization": {
+                    "probability": "9/20"
+                  },
+                  "maxi-min": {
+                    "probability": 1
+                  },
+                  "maxi-max": {
+                    "probability": 0
+                  },
+                  "mini-min": {
+                    "probability": 1
+                  },
+                  "mini-max": {
+                    "probability": 0
+                  }
+                },
+                "name": "increase of 5%-15%",
+                "probability": "0.45",
+                "payoff": "increase*t1",
+                "childNode": {
+                  "computed": {
+                    "expected-value-maximization": {
+                      "aggregatedPayoff": "-6050 66950/367151",
+                      "probabilityToEnter": 0,
+                      "payoff": "6949 300201/367151"
+                    },
+                    "expected-value-minimization": {
+                      "aggregatedPayoff": "-6050 66950/367151",
+                      "probabilityToEnter": 0,
+                      "payoff": "6949 300201/367151"
+                    },
+                    "maxi-min": {
+                      "aggregatedPayoff": "-6050 66950/367151",
+                      "probabilityToEnter": 0,
+                      "payoff": "6949 300201/367151"
+                    },
+                    "maxi-max": {
+                      "aggregatedPayoff": "-6050 66950/367151",
+                      "probabilityToEnter": 0,
+                      "payoff": "6949 300201/367151"
+                    },
+                    "mini-min": {
+                      "aggregatedPayoff": "-6050 66950/367151",
+                      "probabilityToEnter": 0,
+                      "payoff": "6949 300201/367151"
+                    },
+                    "mini-max": {
+                      "aggregatedPayoff": "-6050 66950/367151",
+                      "probabilityToEnter": 0,
+                      "payoff": "6949 300201/367151"
+                    }
+                  },
+                  "childEdges": [],
+                  "name": "",
+                  "code": "",
+                  "expressionScope": {
+                    "cost": 1.1905820808961036,
+                    "t1": 0.06949817649958914,
+                    "t2": 0.2359954208369748,
+                    "increase": 100000
+                  },
+                  "location": {
+                    "x": 520,
+                    "y": 308
+                  },
+                  "type": "terminal"
+                }
+              }
+            ],
+            "name": "effect",
+            "code": "",
+            "expressionScope": {
+              "cost": 1.1905820808961036,
+              "t1": 0.06949817649958914,
+              "t2": 0.2359954208369748,
+              "increase": 100000
+            },
+            "location": {
+              "x": 270,
+              "y": 263
+            },
+            "type": "chance"
+          }
+        },
+        {
+          "computed": {
+            "payoff": "-16000",
+            "expected-value-maximization": {
+              "probability": 1,
+              "optimal": true
+            },
+            "expected-value-minimization": {
+              "probability": 0,
+              "optimal": false
+            },
+            "maxi-min": {
+              "probability": 0,
+              "optimal": false
+            },
+            "maxi-max": {
+              "probability": 0,
+              "optimal": false
+            },
+            "mini-min": {
+              "probability": 1,
+              "optimal": true
+            },
+            "mini-max": {
+              "probability": 1,
+              "optimal": true
+            }
+          },
+          "name": "mixed",
+          "payoff": "-16000",
+          "childNode": {
+            "computed": {
+              "expected-value-maximization": {
+                "childrenPayoff": "19437 73353826401/660992592679",
+                "payoff": "3437 73353826401/660992592679",
+                "optimal": true
+              },
+              "expected-value-minimization": {
+                "childrenPayoff": "19437 73353826401/660992592679",
+                "payoff": "3437 73353826401/660992592679"
+              },
+              "maxi-min": {
+                "childrenPayoff": "6949 300201/367151",
+                "payoff": "-9050 66950/367151"
+              },
+              "maxi-max": {
+                "childrenPayoff": "23599 975929/1800329",
+                "payoff": "7599 975929/1800329"
+              },
+              "mini-min": {
+                "childrenPayoff": "6949 300201/367151",
+                "payoff": "-9050 66950/367151",
+                "optimal": true
+              },
+              "mini-max": {
+                "childrenPayoff": "23599 975929/1800329",
+                "payoff": "7599 975929/1800329",
+                "optimal": true
+              }
+            },
+            "childEdges": [
+              {
+                "computed": {
+                  "payoff": "23599 975929/1800329",
+                  "probability": "3/4",
+                  "expected-value-maximization": {
+                    "probability": "3/4",
+                    "optimal": true
+                  },
+                  "expected-value-minimization": {
+                    "probability": "3/4"
+                  },
+                  "maxi-min": {
+                    "probability": 0
+                  },
+                  "maxi-max": {
+                    "probability": 1
+                  },
+                  "mini-min": {
+                    "probability": 0,
+                    "optimal": false
+                  },
+                  "mini-max": {
+                    "probability": 1,
+                    "optimal": true
+                  }
+                },
+                "name": "increase of 10%-30%",
+                "probability": "#",
+                "payoff": "increase*t2",
+                "childNode": {
+                  "computed": {
+                    "expected-value-maximization": {
+                      "aggregatedPayoff": "7599 975929/1800329",
+                      "probabilityToEnter": "3/4",
+                      "payoff": "23599 975929/1800329",
+                      "optimal": true
+                    },
+                    "expected-value-minimization": {
+                      "aggregatedPayoff": "7599 975929/1800329",
+                      "probabilityToEnter": 0,
+                      "payoff": "23599 975929/1800329"
+                    },
+                    "maxi-min": {
+                      "aggregatedPayoff": "7599 975929/1800329",
+                      "probabilityToEnter": 0,
+                      "payoff": "23599 975929/1800329"
+                    },
+                    "maxi-max": {
+                      "aggregatedPayoff": "7599 975929/1800329",
+                      "probabilityToEnter": 0,
+                      "payoff": "23599 975929/1800329"
+                    },
+                    "mini-min": {
+                      "aggregatedPayoff": "7599 975929/1800329",
+                      "probabilityToEnter": 0,
+                      "payoff": "23599 975929/1800329"
+                    },
+                    "mini-max": {
+                      "aggregatedPayoff": "7599 975929/1800329",
+                      "probabilityToEnter": "1",
+                      "payoff": "23599 975929/1800329",
+                      "optimal": true
+                    }
+                  },
+                  "childEdges": [],
+                  "name": "",
+                  "code": "",
+                  "expressionScope": {
+                    "cost": 1.1905820808961036,
+                    "t1": 0.06949817649958914,
+                    "t2": 0.2359954208369748,
+                    "increase": 100000
+                  },
+                  "location": {
+                    "x": 520,
+                    "y": 416
+                  },
+                  "type": "terminal"
+                }
+              },
+              {
+                "computed": {
+                  "payoff": "6949 300201/367151",
+                  "probability": "1/4",
+                  "expected-value-maximization": {
+                    "probability": "1/4",
+                    "optimal": true
+                  },
+                  "expected-value-minimization": {
+                    "probability": "1/4"
+                  },
+                  "maxi-min": {
+                    "probability": 1
+                  },
+                  "maxi-max": {
+                    "probability": 0
+                  },
+                  "mini-min": {
+                    "probability": 1,
+                    "optimal": true
+                  },
+                  "mini-max": {
+                    "probability": 0,
+                    "optimal": false
+                  }
+                },
+                "name": "increase of 5%-15%",
+                "probability": "1/4",
+                "payoff": "increase*t1",
+                "childNode": {
+                  "computed": {
+                    "expected-value-maximization": {
+                      "aggregatedPayoff": "-9050 66950/367151",
+                      "probabilityToEnter": "1/4",
+                      "payoff": "6949 300201/367151",
+                      "optimal": true
+                    },
+                    "expected-value-minimization": {
+                      "aggregatedPayoff": "-9050 66950/367151",
+                      "probabilityToEnter": 0,
+                      "payoff": "6949 300201/367151"
+                    },
+                    "maxi-min": {
+                      "aggregatedPayoff": "-9050 66950/367151",
+                      "probabilityToEnter": 0,
+                      "payoff": "6949 300201/367151"
+                    },
+                    "maxi-max": {
+                      "aggregatedPayoff": "-9050 66950/367151",
+                      "probabilityToEnter": 0,
+                      "payoff": "6949 300201/367151"
+                    },
+                    "mini-min": {
+                      "aggregatedPayoff": "-9050 66950/367151",
+                      "probabilityToEnter": "1",
+                      "payoff": "6949 300201/367151",
+                      "optimal": true
+                    },
+                    "mini-max": {
+                      "aggregatedPayoff": "-9050 66950/367151",
+                      "probabilityToEnter": 0,
+                      "payoff": "6949 300201/367151"
+                    }
+                  },
+                  "childEdges": [],
+                  "name": "",
+                  "code": "",
+                  "expressionScope": {
+                    "cost": 1.1905820808961036,
+                    "t1": 0.06949817649958914,
+                    "t2": 0.2359954208369748,
+                    "increase": 100000
+                  },
+                  "location": {
+                    "x": 520,
+                    "y": 506
+                  },
+                  "type": "terminal"
+                }
+              }
+            ],
+            "name": "effect",
+            "code": "",
+            "expressionScope": {
+              "cost": 1.1905820808961036,
+              "t1": 0.06949817649958914,
+              "t2": 0.2359954208369748,
+              "increase": 100000
+            },
+            "location": {
+              "x": 270,
+              "y": 461
+            },
+            "type": "chance"
+          }
+        }
+      ],
+      "name": "Strategy \nto choose",
+      "code": "",
+      "expressionScope": {
+        "cost": 1.1905820808961036,
+        "t1": 0.06949817649958914,
+        "t2": 0.2359954208369748,
+        "increase": 100000
+      },
+      "location": {
+        "x": 20,
+        "y": 263
+      },
+      "type": "decision"
+    }
+  ],
+  "texts": [],
+  "expressionScope": {
+    "cost": 1.1905820808961036,
+    "t1": 0.06949817649958914,
+    "t2": 0.2359954208369748,
+    "increase": 100000
+  },
+  "code": "cost=random(1,1.5)\nt1=random(0.05,0.15)\nt2=random(0.10,0.30)\nincrease = 100000"
+}
