@@ -58,7 +58,7 @@ City council needs a new software system for effective schedule and employees ma
 Author: [Anna Wiertlewska](https://www.linkedin.com/in/anna-wiertlewska-987b5584),
 publishing date: 2017/03/07,
 [open in SilverDecisions](http://silverdecisions.pl/SilverDecisions.html?LOAD_SD_TREE_JSON=https://raw.githubusercontent.com/wiki/SilverDecisions/SilverDecisions/examples/internet _infrastructure_investment.json)  
-*based on talks with PA Pilots*
+*based on talks with ROUTE-TO-PA Public Administration Pilots*
 
 **Decision problem description:**   
 The population of a certain Dutch town declines and consequently the healthcare services, education quality as well as living conditions little by little get worse there. What’s more there are no optical fiber cables available as the providers are not willing to invest in that region. Fast Internet is crucial for both: the companies and the people living there. With no fast Internet there might be no new investments in the town at all. And no new companies’ investments means no job for the citizens. Should the Public Administration participate in the Internet infrastructure investment to make the town more attractive for the companies and citizens?  
@@ -91,7 +91,7 @@ There are no additional costs of project failure, unsuccessful implementation or
 Author: [Anna Wiertlewska](https://www.linkedin.com/in/anna-wiertlewska-987b5584),
 publishing date: 2017/03/07,
 [open in SilverDecisions](http://silverdecisions.pl/SilverDecisions.html?LOAD_SD_TREE_JSON=https://raw.githubusercontent.com/wiki/SilverDecisions/SilverDecisions/examples/green_economy.json)  
-*based on talks with PA Pilots*
+*based on talks with ROUTE-TO-PA Public Administration Pilots*
 
 **Decision problem description:**   
 Local government needs to reduce the greenhouse gases in the region by at least 15% in 2 years time. Naturally, the greater the emissions reductions, the better. The specificity of the region enables considering three alternatives.   
