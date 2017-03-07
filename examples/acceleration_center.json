@@ -1,10 +1,10 @@
 {
   "SilverDecisions": "0.6.1",
-  "buildTimestamp": 1487022064577,
-  "savetime": "2017-02-28T20:14:59.437Z",
+  "buildTimestamp": 1488632654336,
+  "savetime": "2017-03-07T21:56:30.641Z",
   "lng": "en",
   "rule": "expected-value-maximization",
-  "title": "Acceleration center for programmes",
+  "title": "Acceleration center for programmers",
   "description": "",
   "format": {
     "locales": "en",
@@ -146,8 +146,8 @@
           "optimal": true
         },
         "expected-value-minimization": {
-          "childrenPayoff": "32 148682588660/315593914339",
-          "payoff": "32 148682588660/315593914339",
+          "childrenPayoff": "32 72087376325/270173479173",
+          "payoff": "32 72087376325/270173479173",
           "optimal": true
         },
         "maxi-min": {
@@ -156,13 +156,13 @@
           "optimal": true
         },
         "maxi-max": {
-          "childrenPayoff": "79 2970487/3381297",
-          "payoff": "79 2970487/3381297",
+          "childrenPayoff": "80 999240/4776227",
+          "payoff": "80 999240/4776227",
           "optimal": true
         },
         "mini-min": {
-          "childrenPayoff": "17 1507/77249",
-          "payoff": "17 1507/77249",
+          "childrenPayoff": "16 855836/983139",
+          "payoff": "16 855836/983139",
           "optimal": true
         },
         "mini-max": {
@@ -205,41 +205,41 @@
           "childNode": {
             "computed": {
               "expected-value-maximization": {
-                "childrenPayoff": "49 4122752538399587/6781623710354221",
-                "payoff": "49 4122752538399587/6781623710354221"
+                "childrenPayoff": "49 1556980623874367/1734150401161425",
+                "payoff": "49 1556980623874367/1734150401161425"
               },
               "expected-value-minimization": {
-                "childrenPayoff": "49 4122752538399587/6781623710354221",
-                "payoff": "49 4122752538399587/6781623710354221"
+                "childrenPayoff": "49 1556980623874367/1734150401161425",
+                "payoff": "49 1556980623874367/1734150401161425"
               },
               "maxi-min": {
-                "childrenPayoff": "22 1132048/1286191",
-                "payoff": "22 1132048/1286191"
+                "childrenPayoff": "28 1322318/2712819",
+                "payoff": "28 1322318/2712819"
               },
               "maxi-max": {
-                "childrenPayoff": "79 2970487/3381297",
-                "payoff": "79 2970487/3381297",
+                "childrenPayoff": "80 999240/4776227",
+                "payoff": "80 999240/4776227",
                 "optimal": true
               },
               "mini-min": {
-                "childrenPayoff": "22 1132048/1286191",
-                "payoff": "22 1132048/1286191"
+                "childrenPayoff": "28 1322318/2712819",
+                "payoff": "28 1322318/2712819"
               },
               "mini-max": {
-                "childrenPayoff": "79 2970487/3381297",
-                "payoff": "79 2970487/3381297"
+                "childrenPayoff": "80 999240/4776227",
+                "payoff": "80 999240/4776227"
               }
             },
             "childEdges": [
               {
                 "computed": {
-                  "payoff": "22 1132048/1286191",
-                  "probability": "3887369/7319769",
+                  "payoff": "28 1322318/2712819",
+                  "probability": "4353497/7428584",
                   "expected-value-maximization": {
-                    "probability": "3887369/7319769"
+                    "probability": "4353497/7428584"
                   },
                   "expected-value-minimization": {
-                    "probability": "3887369/7319769"
+                    "probability": "4353497/7428584"
                   },
                   "maxi-min": {
                     "probability": 1
@@ -261,34 +261,34 @@
                 "childNode": {
                   "computed": {
                     "expected-value-maximization": {
-                      "aggregatedPayoff": "22 1132048/1286191",
+                      "aggregatedPayoff": "28 1322318/2712819",
                       "probabilityToEnter": 0,
-                      "payoff": "22 1132048/1286191"
+                      "payoff": "28 1322318/2712819"
                     },
                     "expected-value-minimization": {
-                      "aggregatedPayoff": "22 1132048/1286191",
+                      "aggregatedPayoff": "28 1322318/2712819",
                       "probabilityToEnter": 0,
-                      "payoff": "22 1132048/1286191"
+                      "payoff": "28 1322318/2712819"
                     },
                     "maxi-min": {
-                      "aggregatedPayoff": "22 1132048/1286191",
+                      "aggregatedPayoff": "28 1322318/2712819",
                       "probabilityToEnter": 0,
-                      "payoff": "22 1132048/1286191"
+                      "payoff": "28 1322318/2712819"
                     },
                     "maxi-max": {
-                      "aggregatedPayoff": "22 1132048/1286191",
+                      "aggregatedPayoff": "28 1322318/2712819",
                       "probabilityToEnter": 0,
-                      "payoff": "22 1132048/1286191"
+                      "payoff": "28 1322318/2712819"
                     },
                     "mini-min": {
-                      "aggregatedPayoff": "22 1132048/1286191",
+                      "aggregatedPayoff": "28 1322318/2712819",
                       "probabilityToEnter": 0,
-                      "payoff": "22 1132048/1286191"
+                      "payoff": "28 1322318/2712819"
                     },
                     "mini-max": {
-                      "aggregatedPayoff": "22 1132048/1286191",
+                      "aggregatedPayoff": "28 1322318/2712819",
                       "probabilityToEnter": 0,
-                      "payoff": "22 1132048/1286191"
+                      "payoff": "28 1322318/2712819"
                     }
                   },
                   "childEdges": [],
@@ -304,13 +304,13 @@
               },
               {
                 "computed": {
-                  "payoff": "79 2970487/3381297",
-                  "probability": "3432400/7319769",
+                  "payoff": "80 999240/4776227",
+                  "probability": "3075087/7428584",
                   "expected-value-maximization": {
-                    "probability": "3432400/7319769"
+                    "probability": "3075087/7428584"
                   },
                   "expected-value-minimization": {
-                    "probability": "3432400/7319769"
+                    "probability": "3075087/7428584"
                   },
                   "maxi-min": {
                     "probability": 0
@@ -332,35 +332,35 @@
                 "childNode": {
                   "computed": {
                     "expected-value-maximization": {
-                      "aggregatedPayoff": "79 2970487/3381297",
+                      "aggregatedPayoff": "80 999240/4776227",
                       "probabilityToEnter": 0,
-                      "payoff": "79 2970487/3381297"
+                      "payoff": "80 999240/4776227"
                     },
                     "expected-value-minimization": {
-                      "aggregatedPayoff": "79 2970487/3381297",
+                      "aggregatedPayoff": "80 999240/4776227",
                       "probabilityToEnter": 0,
-                      "payoff": "79 2970487/3381297"
+                      "payoff": "80 999240/4776227"
                     },
                     "maxi-min": {
-                      "aggregatedPayoff": "79 2970487/3381297",
+                      "aggregatedPayoff": "80 999240/4776227",
                       "probabilityToEnter": 0,
-                      "payoff": "79 2970487/3381297"
+                      "payoff": "80 999240/4776227"
                     },
                     "maxi-max": {
-                      "aggregatedPayoff": "79 2970487/3381297",
+                      "aggregatedPayoff": "80 999240/4776227",
                       "probabilityToEnter": "1",
-                      "payoff": "79 2970487/3381297",
+                      "payoff": "80 999240/4776227",
                       "optimal": true
                     },
                     "mini-min": {
-                      "aggregatedPayoff": "79 2970487/3381297",
+                      "aggregatedPayoff": "80 999240/4776227",
                       "probabilityToEnter": 0,
-                      "payoff": "79 2970487/3381297"
+                      "payoff": "80 999240/4776227"
                     },
                     "mini-max": {
-                      "aggregatedPayoff": "79 2970487/3381297",
+                      "aggregatedPayoff": "80 999240/4776227",
                       "probabilityToEnter": 0,
-                      "payoff": "79 2970487/3381297"
+                      "payoff": "80 999240/4776227"
                     }
                   },
                   "childEdges": [],
@@ -418,36 +418,36 @@
           "childNode": {
             "computed": {
               "expected-value-maximization": {
-                "childrenPayoff": "32 148682588660/315593914339",
-                "payoff": "32 148682588660/315593914339"
+                "childrenPayoff": "32 72087376325/270173479173",
+                "payoff": "32 72087376325/270173479173"
               },
               "expected-value-minimization": {
-                "childrenPayoff": "32 148682588660/315593914339",
-                "payoff": "32 148682588660/315593914339",
+                "childrenPayoff": "32 72087376325/270173479173",
+                "payoff": "32 72087376325/270173479173",
                 "optimal": true
               },
               "maxi-min": {
-                "childrenPayoff": "17 1507/77249",
-                "payoff": "17 1507/77249"
+                "childrenPayoff": "16 855836/983139",
+                "payoff": "16 855836/983139"
               },
               "maxi-max": {
-                "childrenPayoff": "68 2144352/4085411",
-                "payoff": "68 2144352/4085411"
+                "childrenPayoff": "68 52634/274807",
+                "payoff": "68 52634/274807"
               },
               "mini-min": {
-                "childrenPayoff": "17 1507/77249",
-                "payoff": "17 1507/77249",
+                "childrenPayoff": "16 855836/983139",
+                "payoff": "16 855836/983139",
                 "optimal": true
               },
               "mini-max": {
-                "childrenPayoff": "68 2144352/4085411",
-                "payoff": "68 2144352/4085411"
+                "childrenPayoff": "68 52634/274807",
+                "payoff": "68 52634/274807"
               }
             },
             "childEdges": [
               {
                 "computed": {
-                  "payoff": "17 1507/77249",
+                  "payoff": "16 855836/983139",
                   "probability": "7/10",
                   "expected-value-maximization": {
                     "probability": "7/10"
@@ -476,36 +476,36 @@
                 "childNode": {
                   "computed": {
                     "expected-value-maximization": {
-                      "aggregatedPayoff": "17 1507/77249",
+                      "aggregatedPayoff": "16 855836/983139",
                       "probabilityToEnter": 0,
-                      "payoff": "17 1507/77249"
+                      "payoff": "16 855836/983139"
                     },
                     "expected-value-minimization": {
-                      "aggregatedPayoff": "17 1507/77249",
+                      "aggregatedPayoff": "16 855836/983139",
                       "probabilityToEnter": "7/10",
-                      "payoff": "17 1507/77249",
+                      "payoff": "16 855836/983139",
                       "optimal": true
                     },
                     "maxi-min": {
-                      "aggregatedPayoff": "17 1507/77249",
+                      "aggregatedPayoff": "16 855836/983139",
                       "probabilityToEnter": 0,
-                      "payoff": "17 1507/77249"
+                      "payoff": "16 855836/983139"
                     },
                     "maxi-max": {
-                      "aggregatedPayoff": "17 1507/77249",
+                      "aggregatedPayoff": "16 855836/983139",
                       "probabilityToEnter": 0,
-                      "payoff": "17 1507/77249"
+                      "payoff": "16 855836/983139"
                     },
                     "mini-min": {
-                      "aggregatedPayoff": "17 1507/77249",
+                      "aggregatedPayoff": "16 855836/983139",
                       "probabilityToEnter": "1",
-                      "payoff": "17 1507/77249",
+                      "payoff": "16 855836/983139",
                       "optimal": true
                     },
                     "mini-max": {
-                      "aggregatedPayoff": "17 1507/77249",
+                      "aggregatedPayoff": "16 855836/983139",
                       "probabilityToEnter": 0,
-                      "payoff": "17 1507/77249"
+                      "payoff": "16 855836/983139"
                     }
                   },
                   "childEdges": [],
@@ -521,7 +521,7 @@
               },
               {
                 "computed": {
-                  "payoff": "68 2144352/4085411",
+                  "payoff": "68 52634/274807",
                   "probability": "3/10",
                   "expected-value-maximization": {
                     "probability": "3/10"
@@ -550,35 +550,35 @@
                 "childNode": {
                   "computed": {
                     "expected-value-maximization": {
-                      "aggregatedPayoff": "68 2144352/4085411",
+                      "aggregatedPayoff": "68 52634/274807",
                       "probabilityToEnter": 0,
-                      "payoff": "68 2144352/4085411"
+                      "payoff": "68 52634/274807"
                     },
                     "expected-value-minimization": {
-                      "aggregatedPayoff": "68 2144352/4085411",
+                      "aggregatedPayoff": "68 52634/274807",
                       "probabilityToEnter": "3/10",
-                      "payoff": "68 2144352/4085411",
+                      "payoff": "68 52634/274807",
                       "optimal": true
                     },
                     "maxi-min": {
-                      "aggregatedPayoff": "68 2144352/4085411",
+                      "aggregatedPayoff": "68 52634/274807",
                       "probabilityToEnter": 0,
-                      "payoff": "68 2144352/4085411"
+                      "payoff": "68 52634/274807"
                     },
                     "maxi-max": {
-                      "aggregatedPayoff": "68 2144352/4085411",
+                      "aggregatedPayoff": "68 52634/274807",
                       "probabilityToEnter": 0,
-                      "payoff": "68 2144352/4085411"
+                      "payoff": "68 52634/274807"
                     },
                     "mini-min": {
-                      "aggregatedPayoff": "68 2144352/4085411",
+                      "aggregatedPayoff": "68 52634/274807",
                       "probabilityToEnter": 0,
-                      "payoff": "68 2144352/4085411"
+                      "payoff": "68 52634/274807"
                     },
                     "mini-max": {
-                      "aggregatedPayoff": "68 2144352/4085411",
+                      "aggregatedPayoff": "68 52634/274807",
                       "probabilityToEnter": 0,
-                      "payoff": "68 2144352/4085411"
+                      "payoff": "68 52634/274807"
                     }
                   },
                   "childEdges": [],
