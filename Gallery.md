@@ -186,6 +186,7 @@ According to the latest research and touristic market trends (the number of tour
 Author: [Kacper Szczurek](https://www.linkedin.com/in/kacper-szczurek-491b1ba2),
 publishing date: 2017/03/07,
 [open in SilverDecisions](http://silverdecisions.pl/SilverDecisions.html?LOAD_SD_TREE_JSON=https://raw.githubusercontent.com/wiki/SilverDecisions/SilverDecisions/examples/innovation_support.json)  
+
 **Decision problem description:**   
 There are several ways Public Administration may support innovation of enterprises. Each of them has different costs and may result in different efficiency of innovations implementation. 
 Firstly, PA may simply introduce tax relief for R&D which would cost EUR 0.5 bn as the result of lower CIT income. But the PA expects that the innovations will increase by 20% with the probability of 70%. Secondly, PA may directly support innovative companies through grants and credits for R&D and innovation projects, what would cost EUR 1 bn and here it can expect the increase of innovation by 25% with the probability of 80%. Finally, grants may be obtained by the companies indirectly through vehicles specialized in investing in innovative projects. The public administration may co-fund their investments which would cost EUR 0,75 bn and may result in the raise of innovation implementation by 30% with the probability of 75%.
