@@ -1,10 +1,10 @@
 {
   "SilverDecisions": "0.6.1",
-  "buildTimestamp": 1487022064577,
-  "savetime": "2017-03-03T17:14:31.165Z",
+  "buildTimestamp": 1488632654336,
+  "savetime": "2017-03-07T22:11:46.068Z",
   "lng": "en",
   "rule": "expected-value-maximization",
-  "title": "How to increase the number of tourists coming to the city?",
+  "title": "How to make the city more attractive for tourists?",
   "description": "",
   "format": {
     "locales": "en",
