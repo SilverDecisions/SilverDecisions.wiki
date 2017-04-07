@@ -20,3 +20,4 @@ If you are a mobile/tablet user, please go to [Mobile/Tablet support](https://gi
 - [4. Application settings](https://github.com/SilverDecisions/SilverDecisions/wiki/4.-Application-settings)
 - [5. Usage tricks and known issues](https://github.com/SilverDecisions/SilverDecisions/wiki/5.-Usage-tricks-and-known-issues)
 - [6. Working with variables](https://github.com/SilverDecisions/SilverDecisions/wiki/6.-Working-with-variables)
+- [7. Sensitivity analysis](https://github.com/SilverDecisions/SilverDecisions/wiki/7.-Sensitivity-analysis)
