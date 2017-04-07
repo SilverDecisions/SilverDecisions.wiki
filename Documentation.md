@@ -21,3 +21,4 @@ If you are a mobile/tablet user, please go to [Mobile/Tablet support](https://gi
 - [5. Usage tricks and known issues](https://github.com/SilverDecisions/SilverDecisions/wiki/5.-Usage-tricks-and-known-issues)
 - [6. Working with variables](https://github.com/SilverDecisions/SilverDecisions/wiki/6.-Working-with-variables)
 - [7. Sensitivity analysis](https://github.com/SilverDecisions/SilverDecisions/wiki/7.-Sensitivity-analysis)
+- [8. Multiple-criteria decision analysis](https://github.com/SilverDecisions/SilverDecisions/wiki/8.-Multiple-criteria-decision-analysis)
