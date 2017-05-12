@@ -3,7 +3,7 @@ Before every release the following tests should be performed:
 * Platforms:
     - Windows: latest Chrome, latest FireFox, latest Edge, latest IE
     - Ubuntu: latest Chrome, latest FireFox
-    - OS X: latest Chrome, latest FireFox
+    - OS X: latest Chrome, latest FireFox, latest Safari
     - Android: latest Chrome on tablet and on smartphone
 * Functionalities:
     - save/load (check if everything is restored)
