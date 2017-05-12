@@ -1,3 +1,25 @@
+# Pre-release testing
+Before every release the following tests should be performed:
+* Platforms:
+    - Windows: latest Chrome, latest FireFox, latest Edge, latest IE
+    - Ubuntu: latest Chrome, latest FireFox
+    - OS X: latest Chrome, latest FireFox
+    - Android: latest Chrome on tablet and on smartphone
+* Functionalities:
+    - save/load (check if everything is restored)
+    - build tree functionalities
+    - export to PNG/SVG/PDF
+    - changing layout in left pane and toolbar
+    - changing details in left pane and toolbar
+    - undo/redo
+    - defining and recomputing variables
+    - changing optimization rule (single criteria)
+    - sensitivity analysis all options and reports (visual and CSV)
+    - information button
+    - changing settings
+    - changing to multiple-criteria, generating league table report, changing parametrization in left pane and changing appropriate settings
+    - switching between one and two criteria both ways
+
 # Architecture
 
 SilverDecisions is a browser-based application. It can be used as a standalone webapp or it can be easily included in any HTML web page. 
