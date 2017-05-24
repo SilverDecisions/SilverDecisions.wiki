@@ -4,6 +4,10 @@ SilverDecisions is a software for creating and analysing [decision trees](http:/
 
 You can run SilverDecisions by visiting its [website](http://www.silverdecisions.pl).
 
+Citation: 
+B. Kamiński, M. Jakubczyk, P. Szufel: A framework for sensitivity analysis of decision trees, Central European Journal of Operations Research (2017).
+[doi:10.1007/s10100-017-0479-6](https://link.springer.com/article/10.1007/s10100-017-0479-6)
+
 The fastest way to learn about it is to visit our [gallery of example decision trees](https://github.com/SilverDecisions/SilverDecisions/wiki/Gallery).
 
 If you have any comments or questions please write an e-mail to `silverdecisions [@] sgh.waw.pl` or create an [issue](https://github.com/SilverDecisions/SilverDecisions/issues).
