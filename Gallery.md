@@ -57,7 +57,7 @@ City council needs a new software system for effective schedule and employees ma
 ## Internet infrastructure investments
 Author: [Anna Wiertlewska](https://www.linkedin.com/in/anna-wiertlewska-987b5584),
 publishing date: 2017/03/07,
-[open in SilverDecisions](http://silverdecisions.pl/SilverDecisions.html?LOAD_SD_TREE_JSON=https://raw.githubusercontent.com/wiki/SilverDecisions/SilverDecisions/examples/internet _infrastructure_investment.json)  
+[open in SilverDecisions](http://silverdecisions.pl/SilverDecisions.html?LOAD_SD_TREE_JSON=https://raw.githubusercontent.com/wiki/SilverDecisions/SilverDecisions/examples/internet_infrastructure_investment.json)  
 *based on talks with ROUTE-TO-PA Public Administration Pilots*
 
 **Decision problem description:**   
