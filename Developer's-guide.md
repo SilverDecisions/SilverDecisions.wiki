@@ -284,21 +284,29 @@ document.addEventListener('SilverDecisionsSaveEvent', function(evt){
 # JSON file format
 
 SilverDecisions JSON object has following properties:
+
 * **SilverDecisions** - version of the SilverDecisions app used to save diagram file (**required**)
 * **buildTimestamp** - build timestamp (unix timestamp)
 * **savetime** - diagram save time in ISO 8601 UTC time format
-* **trees** - decision trees data; list of the root nodes (**required**, may be an empty array)
 * **lng** - GUI language key
+* **viewMode** - view mode (`criterion1`, `criterion2`, `twoCriteria`)
+* **rule** - objective rule name
 * **title** - diagram title
 * **description** - diagram description
 * **format** - number format options (same as described in the [Configuration section](#user-content-configuration))
 * **treeDesigner** - tree designer options (same as described in the [Configuration section](#treedesigner-configuration-object-properties))
-* **texts** - list of floating texts
-* **expressionScope** - object with global expression scope
-* **code** - global code
+* **data** - saved data model object:
+    * **trees** - decision trees data; list of the root nodes (**required**, may be an empty array)
+    * **texts** - list of floating texts
+    * **expressionScope** - object with global expression scope
+    * **code** - global code
+    * **payoffNames** - payoff names (MCDM)
+    * **defaultCriterion1Weight** - default criterion1 weight (MCDM)
+    * **weightLowerBound** - weight lower bound (MCDM)
+    * **weightUpperBound** - weight upper Bound (MCDM)
+* **sensitivityAnalysis** - saved sensitivity analysis parameters
 
-
-#Data Model
+# Data Model
 
 **Point**
 * **x**
