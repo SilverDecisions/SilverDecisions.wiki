@@ -123,6 +123,10 @@ The **SilverDecisions.App** function takes 3 parameters:
 Configuration object properties:
 
 * **readOnly** - boolean (default: false)
+* **logLevel** - logging level (default: 'warn')
+* **workerUrl** - computations web worker URL
+* **jobRepositoryType** - job repository type (default: 'idb' - IndexedDB)
+* **clearRepository ** - clear job repository on initialization, boolean (default: false)
 * **lng** - GUI language key ('en')
 * **buttons** - an object with the toolbar buttons visibility configuration:
     * **new** - new diagram button (true)
