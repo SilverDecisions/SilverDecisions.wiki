@@ -41,6 +41,17 @@ Icons used in the app come from [Material Icons](https://material.io/icons/) and
 
 ## Project structure
 
+The project is divided into [the main application module](https://github.com/SilverDecisions/SilverDecisions) and 6 separate submodules:
+
+* [sd-tree-designer](https://github.com/SilverDecisions/sd-tree-designer) - decision tree designer module, responsible for tree visualisation and construction
+* [sd-computations](https://github.com/SilverDecisions/sd-computations) - module responsible for all more complex computations (e.g. objective rules, sensitivity analysis)
+* [sd-model](https://github.com/SilverDecisions/sd-model) - data model representation and simple operations on the decision tree model 
+* [sd-expression-engine](https://github.com/SilverDecisions/sd-expression-engine) - expression engine implementation (based mainly on Math.js)
+* [sd-utils](https://github.com/SilverDecisions/sd-utils) - shared utils module
+* [sd-random](https://github.com/SilverDecisions/sd-random) - tools for generating random numbers from various distributions
+
+### Main application project structure
+
 * `demo` - demo usage of SilverDecisions
 * `dist` - distribution folder generated with gulp 
 * `docs` - website of SilverDecisions
@@ -48,16 +59,18 @@ Icons used in the app come from [Material Icons](https://material.io/icons/) and
 * `test` - unit tests
 * `test\trees` - full JSON trees used for regression testing. Filename format should be `[test name]_[pass|fail|fail_hard].json`, where `pass` means that the tree should produce no errors when loaded and `fail` means that there is some error in the tree that should be detected by SilverDecisions. A special case of fail is `fail_hard` which indicated a file that is malformed (was not properly generated using SilverDecisions).
 
-### Source files directory structure
+#### Source files directory structure
+
+ * `dialogs` - dialog popups 
+ * `form` - html form utils 
+ * `jobs` - files responsible for sensitivity analysis jobs handling and plotting
+ * `league-table` - files related with MCDM league table
  * `i18n` - internationalization files (i18n is implemented using [i18next](http://i18next.com/)); there is a tool `check_trans.py` in this directory that checks if all internationalization files are valid and consistent
- * `model` - data model implementation classes
- * `objective` - objective rules 
  * `styles` - [Sass scss](http://sass-lang.com) styles source directory, compiled to css with [gulp-sass](https://github.com/dlmanning/gulp-sass) plugin 
  * `templates` - HTML template partials, compiled with [lodash template function](https://lodash.com/docs/4.17.2#template)
- * `tree-designer` - decision tree designer files
  * `validation` - validators
  
-### Main GIT repository branches:
+#### Main GIT repository branches:
 * `master` - contains current stable production version
 * `dev` - contains development version.
 
