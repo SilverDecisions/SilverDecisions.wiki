@@ -143,8 +143,15 @@ Configuration object properties:
         * **mode** - export mode, available values: 'client', 'server', 'fallback' ('fallback')
 * **rule** - default objective rule name ('expected-value-maximization')
 * **format** - an object with default [number format options](https://developer.mozilla.org/pl/docs/Web/JavaScript/Reference/Global_Objects/NumberFormat):
-    * **payoff** - payoff number format options:
+    * **payoff1** - payoff 1 number format options:
         * **style** - ('currency')
+        * **currency** - ('USD')
+        * **currencyDisplay** - ('symbol')
+        * **minimumFractionDigits** - (0)
+        * **maximumFractionDigits** - (2)
+        * **useGrouping** - (true)
+    * **payoff2** - payoff 2 number format options:
+        * **style** - ('decimal')
         * **currency** - ('USD')
         * **currencyDisplay** - ('symbol')
         * **minimumFractionDigits** - (0)
@@ -158,7 +165,22 @@ Configuration object properties:
 * **jsonFileDownload** - enable/disable json file download after the 'save' button is clicked (true)
 * **title** - default diagram title ('')
 * **description** - default diagram description ('')
+* **leagueTable** - default league table options:
+    * **plot** - plot options:
+        * **maxWidth** - max width ('800px')
+        * **groups** - legend groups config:
+            * **highlighted** - highlighted group
+                * **color** - color ('#008000')
+            * **highlighted-default** - highlighted-default group
+                * **color** - color ('#00bd00')
+            * **extended-dominated** - extended-dominated group
+                * **color** - color ('#ffa500')
+            * **dominated** - dominated group
+                * **color** - color ('#ff0000')
+            * **default** - default group
+                * **color** - color ('#000000')
 * **treeDesigner** - an object with the default tree designer options, described below
+
 
 ## treeDesigner configuration object properties
 * **margin** - an object containing default plotting canvas margins
