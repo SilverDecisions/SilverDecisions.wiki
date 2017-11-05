@@ -100,7 +100,7 @@ You can run `default`, `watch`, `build-js`, `build-css` tasks with `--dev` argum
 
 # Sample usage
 
-SilverDecisions application is created with a **SilverDecisions** constructor function:
+SilverDecisions application is created with a **SilverDecisions.App** constructor function:
 ```javascript
 
 var container = "#app-container";
@@ -109,12 +109,12 @@ var config = { //optional config object
 };
 var data = { ... }; // optional object/json string with saved diagram
 
-var app = new SilverDecisions(container, config, data);  
+var app = new SilverDecisions.App(container, config, data);  
 
 ```
 # Configuration
 
-The **SilverDecisions** function takes 3 parameters:
+The **SilverDecisions.App** function takes 3 parameters:
 
 1. id, selector or DOM element of app container element
 2. optional config object
