@@ -1,4 +1,5 @@
-# Pre-release testing
+# Testing
+## Pre-release testing
 Before every release the following tests should be performed:
 * Platforms:
     - Windows: latest Chrome, latest FireFox, latest Edge, latest IE
@@ -19,6 +20,14 @@ Before every release the following tests should be performed:
     - changing settings
     - changing to multiple-criteria, generating league table report, changing parametrization in left pane and changing appropriate settings
     - switching between one and two criteria both ways
+
+## Automated tests and CI
+Automated unit test are implemented using [Jasmine.js](https://jasmine.github.io/) and  [Karma Test Runner](https://karma-runner.github.io).
+
+Additionally [Travis-CI](https://travis-ci.org/) is used to automatically build and run unit tests on each module after every push to GitHub repository. It also automatically uploads code coverage reports to [codecov.io](https://codecov.io/)
+
+
+
 
 # Architecture
 
