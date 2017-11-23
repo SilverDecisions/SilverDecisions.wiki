@@ -35,9 +35,9 @@ Tests can be run using following gulp commands:
 * `gulp test` - run tests in the single run mode
 * `gulp test-watch` - run tests in the continuous mode, watching for changes and reruning tests automatically. 
 
-Tests for the main application module use prebuilt distribution files of SilverDecision app, and are written in the Javascript ES5.
+Tests for the main application module use prebuilt distribution files of the SilverDecision app, and are written in the Javascript ES5.
 
-Test for all the submodules import code from source and are written in the Javascript ES6. If you aren’t familiar with ES6 yet, Babel has a great rundown of its features [here](https://babeljs.io/learn-es2015/).
+Tests for all the submodules import code from source and are written in the Javascript ES6. If you aren’t familiar with ES6 yet, Babel has a great rundown of its features [here](https://babeljs.io/learn-es2015/).
 
 #### Controlling which tests to run
 If you want to exclude a specific test, simply use `xit()`  instead of `it()`. 
