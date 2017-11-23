@@ -46,6 +46,79 @@ The x means exclude, you can find more about this topic [here](https://jasmine.g
 
 If you want to run a specific test or suite, use `fit()` or `fdescribe()`. The f stands for focus.
 
+#### Simple example
+Lets write a simple test for the `ComputationsManager` in the `sd-computations` module.
+
+First you need to create a new specification file in the `test/specs` directory, e.g. `simple-test.spec.js` . 
+
+Next you need to import some code, in this case `ComputationsManager` from source and `DataModel` and `domain` from `sd-model` module:
+
+```javascript
+import {ComputationsManager} from '../../src/computations-manager'
+import {DataModel, domain} from "sd-model";
+```
+
+Then you can define test suite using describe block, e.g:
+```javascript
+
+describe("ComputationsManager",  function() {
+  let dataModel;
+  let computationsManager;
+  let ruleName = "expected-value-maximization";
+
+  //beforeEach function is called once before each spec in the describe in which it is called
+  beforeEach(function () {
+        dataModel = new DataModel(); 
+        computationsManager = new ComputationsManager({ruleName: ruleName}, dataModel); 
+
+        dataModel.code = 'a = 1 \nb=2'; //set global expression code
+
+        //Create root node
+        let root = new domain.DecisionNode();
+        root.code = 'c = a + b + 1'; //set some expression code for node
+        dataModel.addNode(root);
+
+        //Next lets add some child nodes
+        let node2 = new domain.ChanceNode();
+        let edge = dataModel.addNode(node2, root);
+        edge.setPayoff('c');  // equivalent to edge.setPayoff('c', 0) - 0 - index
+
+        let node3 = new domain.TerminalNode();
+        edge = dataModel.addNode(node3, node2);
+        edge.setPayoff(1); 
+  });
+
+  // Calls to beforeAll, afterAll, beforeEach, afterEach, and it can take an optional single argument 
+  // that should be called when the async work is complete.
+  it("should recompute tree correctly", function(done)  {
+
+        // recompute function is async and returns ES6 Promise
+        computationsManager.recompute(false, true).then(() => { 
+
+            //We expect the defined tree to be valid
+            expect(computationsManager.isValid()).toBeTruthy();
+
+            let root = dataModel.getRoots()[0]
+            let payoff = root.computedValue(ruleName, 'payoff[0]');
+
+            //We expect payoff to be equal 5
+            expect(payoff.valueOf()).toEqual(5);
+  
+            // The done callback function call indicates that the 'it' spec has completed.
+            done();
+        }).catch(e=>{
+            // The done.fail function fails the spec and indicates that it has completed.
+            done.fail(e);
+        });
+    });
+
+}
+```
+
+
+
+
+
 # Architecture
 
 SilverDecisions is a browser-based application. It can be used as a standalone webapp or it can be easily included in any HTML web page. 
