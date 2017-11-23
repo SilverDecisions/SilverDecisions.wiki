@@ -35,8 +35,12 @@ Tests can be run using following gulp commands:
 * `gulp test` - run tests in the single run mode
 * `gulp test-watch` - run tests in the continuous mode, watching for changes and reruning tests automatically. 
 
+#### Controlling which tests to run
+If you want to exclude a specific test, simply use `xit()`  instead of `it()`. 
+If you want to exclude an entire describe block, use `xdescribe()` instead of `describe()`.
+The x means exclude, you can find more about this topic [here](https://jasmine.github.io/edge/introduction#section-Disabling_Suites).
 
-
+If you want to run a specific test or suite, use `fit()` or `fdescribe()`. The f stands for focus.
 
 # Architecture
 
