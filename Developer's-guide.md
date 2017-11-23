@@ -26,7 +26,9 @@ Automated unit test are implemented using [Jasmine.js](https://jasmine.github.io
 
 Additionally [Travis-CI](https://travis-ci.org/) is used to automatically build and run unit tests on each module after every push to GitHub repository. It also automatically uploads code coverage reports to [codecov.io](https://codecov.io/)
 
+### Writing unit test
 
+Unit tests are located in `*.spec.js` files in the `test` directory
 
 
 # Architecture
@@ -341,3 +343,16 @@ SilverDecisions JSON object has following properties:
 **Text** (floating text)
 * **value** - text value
 * **location** - point
+
+
+# Writing unit tests
+
+Unit tests are located in `*.spec.js` files in the `test` directory. Test specifications are implemented using [Jasmine.js](https://jasmine.github.io/). 
+An introduction to the Jasmine.js test framework can be found [here](https://jasmine.github.io/edge/introduction)
+
+Tests can be run using following gulp commands:
+* `gulp test` - run tests in the single run mode
+* `gulp test-watch` - run tests in the continuous mode, watching for changes and reruning tests automatically. 
+
+
+
