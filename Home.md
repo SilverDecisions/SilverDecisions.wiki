@@ -29,7 +29,7 @@ All the source files are licensed under the terms of the [GNU Lesser General Pub
 * [Przemysław Szufel](https://szufel.pl/) (deputy project manager)
 * [Michał Wasiluk](https://github.com/mwasiluk) (developer)
 * [Michał Jakubczyk](http://www.michaljakubczyk.pl/) (designer)
-* Anna Wiertlewska (documentalist)
+* Anna Szczurek (documentalist)
 * Marcin Czupryna (tester)
 
 # Documentation
