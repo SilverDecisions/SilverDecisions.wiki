@@ -9,7 +9,7 @@ SilverDecisions is a community-driven project, so if you use it for teaching, re
 * [MBA-SGH](http://www.mba-sgh.pl/): SilverDecisions is taught during *Statistics and Decision Analysis* course.
 * University Teknologi Petronas
 * FernUniversität in Hagen
-* Poznań University of Economics and Business: *Decision Analysis* course
+* Poznań University of Economics and Business: *Decision Analysis* and *Project Management* courses
 
 ## SilverDecisions in research
 
