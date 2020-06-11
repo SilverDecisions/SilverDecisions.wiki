@@ -10,6 +10,7 @@ SilverDecisions is a community-driven project, so if you use it for teaching, re
 * University Teknologi Petronas
 * FernUniversität in Hagen
 * Poznań University of Economics and Business: *Decision Analysis* and *Project Management* courses
+* Agronomy Faculty of The University of Buenos Aires: *Statistics* classes in the Master in Agribusiness
 
 ## SilverDecisions in research
 
