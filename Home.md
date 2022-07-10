@@ -30,6 +30,8 @@ This is a rewrite in JavaScript of old SilverDecisions that was developed using 
 
 The current JavaScript version is developed as a part of [ROUTE-TO-PA Project](http://routetopa.eu/) that has received funding from the European Union’s Horizon 2020 research and innovation programme under grant agreement No 645860. Its aim is to allow a transparent communication between public administration and citizens regarding public data about decision making processes performed by public administration.
 
+Further development of the software was supported by the Polish Agency for Academic Exchange grant.
+
 All the source files are licensed under the terms of the [GNU Lesser General Public License version 3](https://www.gnu.org/licenses/lgpl-3.0.html).
 
 # Project team:
