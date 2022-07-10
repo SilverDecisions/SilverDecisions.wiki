@@ -1,5 +1,9 @@
 # Welcome!
 
+|🔥🔥🔥 A new book about SilverDecisions 🔥🔥🔥|
+|:---:|
+|**[Modeling Decision Trees with SilverDecisions](https://ssl-administracja.sgh.waw.pl/pl/OW/publikacje/Documents/ModellingDecisionTreesWithSilverDecisions20220518_PRINT%20NEW_CMYK.pdf)**|
+
 SilverDecisions is a software for creating and analysing [decision trees](http://en.wikipedia.org/wiki/Decision_tree).
 
 You can run SilverDecisions by visiting its [website](http://www.silverdecisions.pl).
@@ -10,17 +14,9 @@ B. Kamiński, M. Jakubczyk, P. Szufel: A framework for sensitivity analysis of d
 
 The fastest way to learn about it is to visit our [gallery of example decision trees](https://github.com/SilverDecisions/SilverDecisions/wiki/Gallery).
 
----
-
-> **NEW**
-> 
-> A comprehensive manual to SilverDecisions is available at [Modeling Decision Trees with SilverDecisions](https://ssl-administracja.sgh.waw.pl/pl/OW/publikacje/Documents/ModellingDecisionTreesWithSilverDecisions20220518_PRINT%20NEW_CMYK.pdf).
-
----
-
 If you have any comments or questions please write an e-mail to `silverdecisions [@] sgh.waw.pl` or create an [issue](https://github.com/SilverDecisions/SilverDecisions/issues).
 
-**SilverDecisions is a community-driven project, so if you use it for teaching, research or any other activity that you would be willing to share please let us know. We would be glad to add a link to your activities on [SilverDecisions Community](https://github.com/SilverDecisions/SilverDecisions/wiki/SilverDecisions-Community) page.**
+SilverDecisions is a community-driven project, so if you use it for teaching, research or any other activity that you would be willing to share please let us know. We would be glad to add a link to your activities on [SilverDecisions Community](https://github.com/SilverDecisions/SilverDecisions/wiki/SilverDecisions-Community) page.
 
 If you find a bug or have a feature request, please fill an [issue](https://github.com/SilverDecisions/SilverDecisions/issues). Before reporting bugs, please make sure that you are using the latest production version of SilverDecisions and refresh the application by pressing <kbd>Ctrl-F5</kbd>.
 
