@@ -10,6 +10,14 @@ B. Kamiński, M. Jakubczyk, P. Szufel: A framework for sensitivity analysis of d
 
 The fastest way to learn about it is to visit our [gallery of example decision trees](https://github.com/SilverDecisions/SilverDecisions/wiki/Gallery).
 
+---
+
+> **NEW**
+> 
+> A comprehensive manual to SilverDecisions is available at [Modeling Decision Trees with SilverDecisions](https://ssl-administracja.sgh.waw.pl/pl/OW/publikacje/Documents/ModellingDecisionTreesWithSilverDecisions20220518_PRINT%20NEW_CMYK.pdf).
+
+---
+
 If you have any comments or questions please write an e-mail to `silverdecisions [@] sgh.waw.pl` or create an [issue](https://github.com/SilverDecisions/SilverDecisions/issues).
 
 **SilverDecisions is a community-driven project, so if you use it for teaching, research or any other activity that you would be willing to share please let us know. We would be glad to add a link to your activities on [SilverDecisions Community](https://github.com/SilverDecisions/SilverDecisions/wiki/SilverDecisions-Community) page.**
