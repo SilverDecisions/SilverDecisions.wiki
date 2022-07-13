@@ -2,7 +2,7 @@
 
 |🔥🔥🔥 A new book about SilverDecisions 🔥🔥🔥|
 |:---:|
-|**[Modeling Decision Trees with SilverDecisions](http://bogumilkaminski.pl/files/SilverDecisionsBook.pdf)**|
+|**[Modeling Decision Trees with SilverDecisions](https://szufel.pl/Modeling_Decision_Trees_with_SilverDecisions_2022_edited_by_P_Szufel_M_Jakubczyk_B_Kaminski.pdf)**|
 
 SilverDecisions is a software for creating and analysing [decision trees](http://en.wikipedia.org/wiki/Decision_tree).
 
